@@ -3,7 +3,7 @@
 import { DEPARTMENTS, getCategory, SIGNATURE_CATEGORIES, type Department } from '@/catalog'
 import config from '@/config/site'
 import { cn } from '@/lib/utils'
-import { ArrowUp, ArrowUpRight, Facebook, Instagram, Mail, MapPin, Phone, Sparkle } from 'lucide-react'
+import { ArrowUp, ArrowUpRight, Facebook, Instagram, Mail, MapPin, Phone, Sparkle, Star } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 
@@ -170,6 +170,7 @@ const CONTACT_LINES = [
    { icon: WhatsAppIcon, label: 'WhatsApp us', href: config.whatsappUrl, hint: '', external: true },
    { icon: Mail, label: config.adminEmail, href: `mailto:${config.adminEmail}`, hint: '', external: false },
    { icon: Mail, label: config.email, href: `mailto:${config.email}`, hint: '', external: false },
+   { icon: Star, label: 'Review us on Google', href: config.googleReviewUrl, hint: '', external: true },
 ]
 
 export function SiteFooter() {

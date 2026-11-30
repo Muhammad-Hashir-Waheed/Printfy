@@ -457,11 +457,15 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    bags: {
+      title: 'Printed & Personalised Bags in Pakistan',
+      description:
+         'Affordable printed and personalised bags delivered across Pakistan: paper, kraft, non-woven, cotton and jute bags with your logo. From 50 bags, made in Lahore.',
       heading: 'Personalised bags printed in Lahore, delivered across Pakistan',
       paragraphs: [
          'From boutique shopping bags to event giveaways, Joji Arts prints personalised bags for shops, brands, restaurants and events. Choose [paper shopping bags](/shop/bags/paper-bags) with twisted paper, rope or ribbon handles, eco [kraft bags](/shop/bags/kraft-bags), reusable [canvas, cotton, jute and non-woven bags](/shop/bags/fabric-bags), or printed [stand-up pouches and mailers](/shop/bags/pouches).',
          'Paper bags use 120–250 gsm paper with reinforced handles and can be printed with a 1-colour logo, full colour or full colour with foil. Fabric bags can be screen printed, printed in full colour (DTF) or embroidered. Paper and kraft bags start from 100 bags and fabric bags from 50, with production in 10–14 business days after proof approval.',
-         'Customers order from all over Pakistan, from Lahore to Dera Ghazi Khan, Mandi Bahauddin and Karachi. Every order gets a free artwork check and proof, and delivery to your city is included in the quote.',
+         '**Looking for affordable printed bags?** The most economical options are [non-woven bags](/shop/bags/fabric-bags/non-woven-bag) from 50 pieces and flat-handle [kraft bags](/shop/bags/kraft-bags) from 100, printed with a simple 1-colour logo. Larger quantities bring the price per bag down further, and every quantity tier is priced in your quote.',
+         'We print every order at our studio in Lahore and deliver across Pakistan, including Karachi, Islamabad, Rawalpindi, Faisalabad, Multan, Sukkur, Quetta, Peshawar, Dera Ghazi Khan, Jhang, Gojra, Jaranwala, Mian Channu, Melsi, Chichawatni, Manga Mandi, Daharki and Khuzdar. Every order gets a free artwork check and proof, and delivery to your city is included in the quote.',
       ],
       faqs: [
          {
@@ -471,6 +475,10 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
          {
             q: 'Which bag is best for a clothing or gift shop?',
             a: 'Laminated paper bags with rope or ribbon handles give a premium boutique feel. For everyday retail, twisted-handle kraft or white paper bags are economical, and reusable non-woven or canvas totes work well for loyal customers and events.',
+         },
+         {
+            q: 'What are the cheapest printed bags you make?',
+            a: 'Non-woven bags (from 50 pieces) and flat-handle kraft paper bags (from 100) with a 1-colour logo are the most economical. Tell us your budget and quantity, and we will suggest the best-value option in your quote.',
          },
          {
             q: 'How long do printed bags take?',
