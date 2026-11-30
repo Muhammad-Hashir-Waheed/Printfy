@@ -366,7 +366,7 @@ function AcrylicSpotlight() {
                   </p>
                   <div className="mt-6 flex flex-wrap gap-3">
                      {dept.categories.map((c) => (
-                        <Link key={c.slug} href={c.href} className="inline-flex items-center gap-2 rounded-full bg-[#0E9FC4] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#0b86a5]">
+                        <Link key={c.slug} href={c.href} className="inline-flex items-center gap-2 rounded-full bg-[#087A96] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#066a83]">
                            {c.name} <ArrowRight className="h-4 w-4" />
                         </Link>
                      ))}
@@ -574,7 +574,7 @@ function KineticBand() {
                      </span>
                      <span className="block h-2.5" style={{ backgroundColor: accent }} />
                      <span className="block px-3 pb-3 pt-2">
-                        <span className="block font-mono text-[10px] font-semibold tracking-[0.12em] text-ink/50">JA {101 + i} C</span>
+                        <span className="block font-mono text-[10px] font-semibold tracking-[0.12em] text-ink/70">JA {101 + i} C</span>
                         <span className="mt-0.5 block truncate text-[13px] font-bold text-ink sm:text-sm">{c.name}</span>
                      </span>
                   </Link>

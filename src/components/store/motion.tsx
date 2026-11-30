@@ -334,6 +334,7 @@ export function Marquee({
             <div
                key={copy}
                aria-hidden={copy === 1}
+               inert={copy === 1}
                className="marquee-track flex shrink-0 items-center group-hover/marquee:[animation-play-state:paused]"
                style={{ animation: `marquee-x ${speed}s linear infinite${reverse ? ' reverse' : ''}` }}
             >

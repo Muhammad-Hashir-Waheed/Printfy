@@ -225,7 +225,7 @@ export function HeroVideo({ className }: { className?: string }) {
                <source srcSet={`${DIR}/poster.avif`} type="image/avif" />
                <source srcSet={`${DIR}/poster.webp`} type="image/webp" />
                {/* eslint-disable-next-line @next/next/no-img-element -- static poster with art-directed sources; it is the LCP image */}
-               <img src={`${DIR}/poster.jpg`} alt="" width={1920} height={1080} fetchPriority="high" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+               <img src={`${DIR}/poster.jpg`} alt="" width={1920} height={1080} fetchPriority="high" decoding="sync" className="absolute inset-0 h-full w-full object-cover" />
             </picture>
             {[0, 1].map((layer) => (
                <video
