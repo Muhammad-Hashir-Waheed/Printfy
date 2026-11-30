@@ -7,6 +7,8 @@ import {
    startingUnitPrice,
 } from '@/catalog'
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion'
+import { SeoContentSection } from '@/components/store/seo-content'
+import { seoContentFor } from '@/catalog/seo-content'
 import { Breadcrumbs } from '@/components/store/breadcrumbs'
 import { PriceTag, ProductCard, SectionHeading } from '@/components/store/cards'
 import { Configurator } from '@/components/store/configurator'
@@ -44,9 +46,12 @@ export async function generateMetadata(props: Params): Promise<Metadata> {
    const params = await props.params
    const product = getProduct(params.department, params.category, params.product)
    if (!product) return {}
+   const seo = seoContentFor(params.department, params.category, params.product)
    return {
-      title: productTitle(product.name),
-      description: `${product.summary} Custom ${product.name.toLowerCase()} printed in Lahore by ${config.name} — ${product.preset.leadTime} production.`,
+      title: seo?.title ?? productTitle(product.name),
+      description:
+         seo?.description ??
+         `${product.summary} Custom ${product.name.toLowerCase()} printed in Lahore by ${config.name} — ${product.preset.leadTime} production.`,
       openGraph: product.image ? { images: [{ url: `${product.image.src}?auto=compress&w=1200` }] } : undefined,
    }
 }
@@ -75,6 +80,7 @@ export default async function ProductPage(props: Params) {
         )
       : undefined
    const { preset } = product
+   const productSeo = seoContentFor(params.department, params.category, params.product)
 
    // Google requires offers, reviews or a rating on Product structured data; without them every
    // product page is reported as an invalid "Product snippet". Prices are hidden while showPrices
@@ -195,6 +201,8 @@ export default async function ProductPage(props: Params) {
             </div>
          </section>
          </ProductFinishProvider>
+
+         {productSeo ? <SeoContentSection content={productSeo} dark={dept.dark} /> : null}
 
          {related.length ? (
             <section className="page-shell mt-20 sm:mt-28">

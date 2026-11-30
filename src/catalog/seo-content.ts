@@ -29,6 +29,146 @@ const DELIVERY: SeoFaq = {
 
 /** Keyed by department slug, or `department/category` for a category page. */
 export const SEO_CONTENT: Record<string, SeoContent> = {
+   // ── Product pages (keyed department/category/product) ──────────────────────
+   'bags/pouches/custom-poly-mailer': {
+      title: 'Custom Poly Mailers in Pakistan',
+      description:
+         'Custom printed poly mailer bags in Pakistan: waterproof, full-colour courier bags with your logo for online stores. From 100 mailers, printed in Lahore.',
+      heading: 'Custom printed poly mailers for online stores',
+      paragraphs: [
+         'Poly mailers are the lightest, most economical way to ship clothing, scarves, accessories and other soft goods. A custom poly mailer is waterproof and tear-resistant, protects orders on the way from Lahore to Karachi or Quetta, and turns every parcel into an advert for your brand the moment it arrives.',
+         'Joji Arts prints poly mailers in full colour with your logo, pattern or social handles, using digital printing, so there are no plate costs and even a first order of 100 mailers stays affordable. Production takes 10–12 business days after you approve the free proof, and we deliver across Pakistan.',
+         'For heavier or fragile items, choose a [branded bubble mailer](/shop/bags/pouches/branded-bubble-mailer) or a [mailer box](/shop/packaging/mailer-boxes); for an eco look, a [kraft paper mailer](/shop/bags/pouches/kraft-paper-mailer). Seal them with a [custom sticker](/shop/labels-stickers/stickers) and read our [e-commerce packaging guide](/blog/ecommerce-packaging-pakistan) for more ideas.',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for custom poly mailers?',
+            a: '100 mailers per design. Because they are digitally printed, there are no plate or setup costs, so small first runs stay affordable.',
+         },
+         {
+            q: 'Are poly mailers waterproof?',
+            a: 'Yes. Poly mailers are made from plastic film that keeps out rain and moisture, which makes them ideal for courier deliveries.',
+         },
+         {
+            q: 'How long do printed poly mailers take?',
+            a: '10–12 business days after you approve your proof, plus delivery time to your city.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'labels-stickers/product-labels/roll-labels': {
+      title: 'Custom Roll Labels in Pakistan',
+      description:
+         'Custom roll labels in Pakistan: waterproof BOPP, paper, kraft and metallic labels on machine-ready rolls or sheets. From 250 labels, printed in 4–6 days.',
+      heading: 'Custom roll labels for products and packaging',
+      paragraphs: [
+         'Roll labels are the fastest way to label jars, bottles, pouches and boxes, by hand or on a labelling machine. Joji Arts prints custom roll labels for food, sauces, honey, oils, cosmetics, candles, drinks and supplements, with your logo, ingredients, barcode and batch details.',
+         'Choose white paper, waterproof white BOPP, clear BOPP for a "no-label" look on glass, kraft paper or metallic, with permanent, removable or freezer adhesive. Standard sizes run from 25 × 25 mm to 100 × 150 mm, and labels can be cut to any shape. They are supplied on machine-ready rolls or on sheets. The minimum order is 250 labels, printed in 4–6 business days after proof approval.',
+         'Need stickers for packaging instead? See our [custom stickers](/shop/labels-stickers/stickers), or browse all [labels and stickers](/shop/labels-stickers). We print in Lahore and deliver across Pakistan.',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for roll labels?',
+            a: '250 labels per design, printed in 4–6 business days after you approve the proof.',
+         },
+         {
+            q: 'Which label material is waterproof?',
+            a: 'White BOPP and clear BOPP are waterproof and oil-resistant, so they suit drinks, sauces, cosmetics and fridge or freezer products. Paper and kraft labels are best for dry products.',
+         },
+         {
+            q: 'Can you supply labels for a labelling machine?',
+            a: 'Yes. Tell us your machine core size and roll direction in the quote and we will supply machine-ready rolls.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'bags/fabric-bags/cotton-drawstring-bag': {
+      title: 'Custom Cotton Drawstring Bags in Pakistan',
+      description:
+         'Custom printed cotton drawstring bags in Pakistan: screen print, full-colour DTF or embroidery, standard or large sizes. From 50 bags, made in Lahore.',
+      heading: 'Custom printed cotton drawstring bags',
+      paragraphs: [
+         'Cotton drawstring bags are one of the most useful branded items you can give away: people carry them to the gym, school, events and on trips, so your logo keeps travelling. Joji Arts makes custom drawstring bags for brands, schools, gyms, conferences, wedding favours and retail packaging.',
+         'Bags come in the standard 38 × 42 cm size, a large 45 × 50 cm size, or with a gusset for bulkier items, in natural or dyed cotton, canvas, jute or non-woven fabric. Decorate them with a 1-colour silk screen print, full-colour digital (DTF) print for photos and detailed logos, or embroidery for a premium finish. The minimum order is 50 bags, produced in 10–14 business days after proof approval.',
+         'We make every bag in Lahore and deliver across Pakistan. See all our [fabric bags](/shop/bags/fabric-bags), including [canvas totes](/shop/bags/fabric-bags/canvas-tote-bag) and [non-woven bags](/shop/bags/fabric-bags/non-woven-bag), or read our guide to [choosing paper, kraft or fabric bags](/blog/personalised-bags-pakistan).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for custom drawstring bags?',
+            a: '50 bags per design. Larger quantities lower the price per bag.',
+         },
+         {
+            q: 'Can you print a full-colour design on a drawstring bag?',
+            a: 'Yes. Full-colour digital DTF printing reproduces photos, gradients and detailed logos. For a single-colour logo on larger runs, silk screen printing is the most economical.',
+         },
+         {
+            q: 'How long do custom drawstring bags take?',
+            a: '10–14 business days after you approve your proof, plus delivery time to your city.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'food-packaging/food-boxes/custom-pizza-box': {
+      title: 'Custom Pizza Boxes in Pakistan',
+      description:
+         'Custom printed pizza boxes in Pakistan: grease-resistant corrugated boxes with your logo, small to large or custom sizes. From 100 boxes, made in Lahore.',
+      heading: 'Custom printed pizza boxes for pizzerias',
+      paragraphs: [
+         'Every pizza that leaves your kitchen is a chance to remind customers who made it. Joji Arts prints custom pizza boxes for pizzerias, restaurants, cafés and cloud kitchens, with your logo on the lid in a single colour, two colours or full colour.',
+         'Boxes are made from food-grade corrugated board in white, kraft or grease-resistant coated finishes, with a water-based barrier coating and odour-free, food-safe inks, so oil stays inside and the print stays clean. Choose small, medium or large, or a custom size made to your pizzas. The minimum order is 100 boxes, produced in 6–9 business days after proof approval.',
+         'We print in Lahore and deliver to pizzerias across Pakistan. Pair your pizza boxes with [burger boxes](/shop/food-packaging/food-boxes/branded-burger-box) and [food containers](/shop/food-packaging/food-containers), and read our guide to [custom pizza box sizes and costs](/blog/custom-pizza-boxes-pakistan).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for custom pizza boxes?',
+            a: '100 boxes per design. You can order several sizes with the same design in one quote.',
+         },
+         {
+            q: 'Are your pizza boxes grease-resistant?',
+            a: 'Yes. Choose the grease-resistant coated board for oily pizzas; all boxes use food-grade board with a water-based barrier coating and odour-free inks.',
+         },
+         {
+            q: 'How long do custom pizza boxes take?',
+            a: '6–9 business days after you approve your proof, plus delivery time to your city.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'packaging/rigid-boxes/drawer-rigid-box': {
+      title: 'Drawer Rigid Boxes in Pakistan',
+      description:
+         'Custom drawer rigid boxes in Pakistan: slide-out luxury boxes with ribbon pull, foil, emboss and velvet inserts for gifts and jewellery. From 50 boxes.',
+      heading: 'Luxury drawer rigid boxes with ribbon pull',
+      paragraphs: [
+         'A drawer rigid box slides open like a drawer, revealing the product slowly for a premium unboxing. It is a favourite for jewellery, watches, perfume, chocolates, wedding favours, corporate gifts and product launches.',
+         'Each box is built from 1.5–2.5 mm greyboard and wrapped in printed art paper, textured paper, soft-touch black or leatherette, with hand-finished corners and a ribbon pull. Add foil stamping, embossing or both, a card, foam or velvet insert shaped to your product, or a metalized gold, silver, rose-gold or holographic finish. Choose small, medium, large or a custom size. The minimum order is 50 boxes, produced in 12–15 business days after proof approval.',
+         'We make drawer boxes in Lahore and deliver across Pakistan. Compare other luxury styles in our [rigid boxes](/shop/packaging/rigid-boxes), such as the [magnetic closure box](/shop/packaging/rigid-boxes/magnetic-closure-box), or read [mailer vs corrugated vs rigid boxes](/blog/mailer-vs-corrugated-vs-rigid-box).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for drawer rigid boxes?',
+            a: '50 boxes per design, produced in 12–15 business days after you approve the proof.',
+         },
+         {
+            q: 'Can I add an insert to hold my product?',
+            a: 'Yes. Choose a card, foam or velvet and satin insert, cut to the shape of your product.',
+         },
+         {
+            q: 'What finishes are available?',
+            a: 'Printed art paper, textured paper, soft-touch black or leatherette wraps, with foil stamping, emboss or deboss, and metalized gold, silver, rose-gold or holographic finishes.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
 
    'bags/fabric-bags': {
       title: 'Custom Cotton & Drawstring Bags in Pakistan',
@@ -565,6 +705,6 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 }
 
-export function seoContentFor(departmentSlug: string, categorySlug?: string): SeoContent | undefined {
-   return SEO_CONTENT[categorySlug ? `${departmentSlug}/${categorySlug}` : departmentSlug]
+export function seoContentFor(departmentSlug: string, categorySlug?: string, productSlug?: string): SeoContent | undefined {
+   return SEO_CONTENT[[departmentSlug, categorySlug, productSlug].filter(Boolean).join('/')]
 }
