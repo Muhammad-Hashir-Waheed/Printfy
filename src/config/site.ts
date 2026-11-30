@@ -57,6 +57,8 @@ const config = {
    /** Delivery coverage, used in structured data */
    deliversNationwide: true,
    /** Social profiles: a link is hidden while its URL is empty (never links to "#") */
+   /** Google Business Profile "write a review" link, for the footer and after-order messages */
+   googleReviewUrl: 'https://g.page/r/CUBNQN0MdQHXEAE/review',
    links: {
       instagram: '',
       facebook: '',
