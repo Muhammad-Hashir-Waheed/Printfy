@@ -305,11 +305,11 @@ export function SiteFooter() {
 
                   <div className="grid gap-10 sm:grid-cols-[2fr_1fr_1fr]">
                      <div>
-                        <p className="eyebrow mb-4 text-white/40">Shop</p>
+                        <p className="eyebrow mb-4 text-white/60">Shop</p>
                         <DepartmentLinks />
                      </div>
                      <div>
-                        <p className="eyebrow mb-4 text-white/40">Help</p>
+                        <p className="eyebrow mb-4 text-white/60">Help</p>
                         <ul className="space-y-2.5 text-[15px]">
                            {HELP.map((l) => (
                               <li key={l.href}>
@@ -319,7 +319,7 @@ export function SiteFooter() {
                         </ul>
                      </div>
                      <div>
-                        <p className="eyebrow mb-4 text-white/40">Company</p>
+                        <p className="eyebrow mb-4 text-white/60">Company</p>
                         <ul className="space-y-2.5 text-[15px]">
                            {COMPANY.map((l) => (
                               <li key={l.href}>
@@ -341,7 +341,7 @@ export function SiteFooter() {
                </Link>
 
                {/* Bottom padding clears the floating WhatsApp + back-to-top stack (2 × 56px + 12px gap + 24px offset) plus 16px */}
-               <div className="flex flex-col gap-2 border-t border-white/10 pb-[10.5rem] pt-6 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between">
+               <div className="flex flex-col gap-2 border-t border-white/10 pb-[10.5rem] pt-6 text-xs text-white/60 sm:flex-row sm:items-center sm:justify-between">
                   <p>
                      © {new Date().getFullYear()} {config.name}. All rights reserved.
                   </p>

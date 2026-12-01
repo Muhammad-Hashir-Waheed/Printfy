@@ -38,7 +38,7 @@ export function QuoteBand({ title, text, image }: { title?: string; text?: strin
                         href={config.whatsappUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex h-12 items-center gap-2 rounded-full bg-[#25D366] px-7 text-[15px] font-semibold text-white transition hover:bg-[#1ebe5b]"
+                        className="inline-flex h-12 items-center gap-2 rounded-full bg-[#25D366] px-7 text-[15px] font-semibold text-[#0b2e18] transition hover:bg-[#1ebe5b]"
                      >
                         <WhatsAppIcon className="h-[18px] w-[18px]" /> WhatsApp us
                      </a>
