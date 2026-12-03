@@ -89,10 +89,11 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    'bags/fabric-bags/cotton-drawstring-bag': {
       title: 'Custom Cotton Drawstring Bags in Pakistan',
       description:
-         'Custom printed cotton drawstring bags in Pakistan: screen print, full-colour DTF or embroidery, standard or large sizes. From 50 bags, made in Lahore.',
+         'Custom printed cotton drawstring bags made by the manufacturer in Lahore: screen print, DTF or embroidery. Bulk prices for companies, from 50 bags.',
       heading: 'Custom printed cotton drawstring bags',
       paragraphs: [
          'Cotton drawstring bags are one of the most useful branded items you can give away: people carry them to the gym, school, events and on trips, so your logo keeps travelling. Joji Arts makes custom drawstring bags for brands, schools, gyms, conferences, wedding favours and retail packaging.',
+         'We manufacture every bag ourselves in our Lahore workshop, so you deal directly with the maker rather than a reseller. That keeps prices low on bulk orders for companies, schools, events and shops, and lets us match your colours, sizes and print exactly.',
          'Bags come in the standard 38 × 42 cm size, a large 45 × 50 cm size, or with a gusset for bulkier items, in natural or dyed cotton, canvas, jute or non-woven fabric. Decorate them with a 1-colour silk screen print, full-colour digital (DTF) print for photos and detailed logos, or embroidery for a premium finish. The minimum order is 50 bags, produced in 10–14 business days after proof approval.',
          'We make every bag in Lahore and deliver across Pakistan. See all our [fabric bags](/shop/bags/fabric-bags), including [canvas totes](/shop/bags/fabric-bags/canvas-tote-bag) and [non-woven bags](/shop/bags/fabric-bags/non-woven-bag), or read our guide to [choosing paper, kraft or fabric bags](/blog/personalised-bags-pakistan).',
       ],
@@ -106,8 +107,123 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
             a: 'Yes. Full-colour digital DTF printing reproduces photos, gradients and detailed logos. For a single-colour logo on larger runs, silk screen printing is the most economical.',
          },
          {
+            q: 'Do you make drawstring bags in bulk for companies?',
+            a: 'Yes. We are the manufacturer, so bulk orders for companies, schools, events and resellers are made in-house in Lahore. The price per bag drops as the quantity goes up, and every quantity tier is shown in your quote.',
+         },
+         {
             q: 'How long do custom drawstring bags take?',
             a: '10–14 business days after you approve your proof, plus delivery time to your city.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'bags/fabric-bags/canvas-tote-bag': {
+      title: 'Custom Canvas Tote Bags in Pakistan',
+      description:
+         'Custom made canvas tote bags with your logo: screen print, full-colour DTF or embroidery. Made in Lahore from 50 bags and delivered across Pakistan.',
+      heading: 'Custom made canvas tote bags',
+      paragraphs: [
+         'A heavy canvas tote is the branded bag people actually keep. It carries groceries, books, laptops and gym kit for years, so your logo is seen long after the event or sale. Joji Arts makes custom canvas tote bags for shops, brands, cafés, universities, conferences, NGOs and wedding favours.',
+         'Choose natural or dyed canvas in the standard 38 × 42 cm size, a large 45 × 50 cm size, or with a gusset for extra room. Print a 1-colour logo with silk screen printing, a full-colour design with digital DTF printing, or add embroidery for a premium finish. The minimum order is 50 bags, made in 10–14 business days after you approve the proof.',
+         'Every tote is made in our Lahore workshop and delivered across Pakistan, including Karachi, Islamabad, Multan, Dera Ghazi Khan, Quetta and Khuzdar. For lighter or cheaper options, see [cotton drawstring bags](/shop/bags/fabric-bags/cotton-drawstring-bag), [jute bags](/shop/bags/fabric-bags/jute-bag) and [non-woven bags](/shop/bags/fabric-bags/non-woven-bag), or all our [fabric bags](/shop/bags/fabric-bags).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for custom canvas tote bags?',
+            a: '50 bags per design. Larger quantities lower the price per bag.',
+         },
+         {
+            q: 'Which print method is best for a canvas tote?',
+            a: 'Silk screen printing is the most economical for a 1- or 2-colour logo. Full-colour DTF printing suits photos and detailed artwork. Embroidery gives a raised, long-lasting premium look.',
+         },
+         {
+            q: 'Can I get canvas tote bags delivered to my city?',
+            a: 'Yes. We deliver custom tote bags across Pakistan, from big cities to smaller towns such as Dera Ghazi Khan, Dera Bugti and Khuzdar. Delivery cost is included in your quote.',
+         },
+         ORDERING,
+      ],
+   },
+
+   'acrylic-plastic-packaging/acrylic-boxes/acrylic-gift-boxes': {
+      title: 'Acrylic Gift Boxes in Lahore',
+      description:
+         'Custom acrylic gift boxes, laser-cut in Lahore: clear, frosted or mirror acrylic with your logo or name. For weddings, Eid and corporate gifts. From 10 boxes.',
+      heading: 'Custom acrylic gift boxes',
+      paragraphs: [
+         'An acrylic gift box shows off what is inside and becomes part of the gift. Joji Arts laser-cuts acrylic gift boxes for wedding favours and bari, Eid gifts, chocolates and sweets, perfumes, jewellery, corporate giveaways and luxury product launches.',
+         'Boxes are made from cast acrylic in 2, 3 or 5 mm thickness, in crystal clear, frosted, coloured or mirror gold and silver, with flame-polished edges. Add a logo, a couple\'s names or a pattern with UV printing or laser engraving, and choose a lift-off or magnetic lid. Because each box is cut to order, the minimum is just 10 boxes, made in 7–10 business days after proof approval.',
+         'We make every box in Lahore and deliver across Pakistan with protective film on each panel. See all our [acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes), including [clear acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/clear-acrylic-boxes) and [acrylic display boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/acrylic-display-boxes), or [PVC and plastic packaging](/shop/acrylic-plastic-packaging/plastic-packaging) for lower-cost clear boxes.',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for acrylic gift boxes?',
+            a: 'Just 10 boxes, because every box is laser-cut to order. The price per box drops on larger quantities.',
+         },
+         {
+            q: 'Acrylic or PVC: which is better for a gift box?',
+            a: 'Acrylic is rigid, thick and crystal clear, so it feels premium and can be reused. PVC is thinner and folds flat, which makes it cheaper for large runs of light products.',
+         },
+         {
+            q: 'Can you engrave names or a logo on acrylic gift boxes?',
+            a: 'Yes. Names, logos and patterns can be laser-engraved for a frosted, permanent finish or UV-printed in full colour.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'signage-displays/sign-boards/front-lit-sign-boards': {
+      title: 'Front Lit Sign Boards in Lahore',
+      description:
+         'Front lit sign boards (front light boards) for shops in Lahore: made to size in acrylic, ACP or 3D letters, with installation. Delivered across Pakistan.',
+      heading: 'Front lit sign boards for shops and offices',
+      paragraphs: [
+         'A front lit sign board, often called a front light board, is lit from the front so your shop name stays bright and readable after dark. It is one of the most popular shop signs in Lahore because it is affordable, easy to maintain and clearly visible from the road.',
+         'We build front lit boards on ACP or acrylic with printed or cut graphics, or with raised 3D letters, and add weatherproof lighting for night-time visibility. Every board is made to your size and shopfront, with a free layout mock-up before production. Outdoor boards use UV-resistant inks and carry a warranty of up to 5 years.',
+         'Most front lit boards are ready in 5–10 business days after you approve the mock-up, and you can choose delivery only or delivery with installation. Compare them with [back-lit sign boards](/shop/signage-displays/sign-boards/back-lit-sign-boards), which glow from inside, or see all our [shop sign boards](/shop/signage-displays/sign-boards/shop-sign-boards) and our guide to [acrylic vs ACP vs 3D sign boards](/blog/acrylic-vs-acp-vs-3d-sign-boards).',
+      ],
+      faqs: [
+         {
+            q: 'What is the difference between front lit and back lit sign boards?',
+            a: 'A front lit board is lit from the front, so the whole face of the sign is evenly bright. A back lit board, or light box, is lit from inside so the graphics glow through. Front lit boards usually cost less; back lit boards give a more premium glow.',
+         },
+         {
+            q: 'Do you install front lit sign boards?',
+            a: 'Yes. Choose delivery only, or delivery and installation, when you request your quote.',
+         },
+         {
+            q: 'How long does a front lit board take?',
+            a: '5–10 business days after you approve the free mock-up, depending on the size and material.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'signage-displays/sign-boards/shop-sign-boards': {
+      title: 'Shop Sign Boards in Lahore',
+      description:
+         'Shop sign boards and signage in Lahore: acrylic, ACP, 3D, front lit and back lit shop signs made to size, with a free mock-up and installation.',
+      heading: 'Shop sign boards and shop signage made in Lahore',
+      paragraphs: [
+         'Your shop sign is the first thing customers see, and often the reason they walk in. Joji Arts designs and builds shop sign boards and full shop signage for retail stores, restaurants, cafés, salons, clinics, pharmacies and showrooms in Lahore and across Pakistan.',
+         'Choose from [acrylic sign boards](/shop/signage-displays/sign-boards/acrylic-sign-boards), tough [ACP sign boards](/shop/signage-displays/sign-boards/acp-sign-boards), [3D sign boards](/shop/signage-displays/sign-boards/3d-sign-boards) with raised letters, [front lit](/shop/signage-displays/sign-boards/front-lit-sign-boards) and [back lit sign boards](/shop/signage-displays/sign-boards/back-lit-sign-boards) for night-time visibility, or a [neon sign](/shop/signage-displays/neon-signs) for the window. Every sign is made to the size of your shopfront, with a free layout mock-up before production.',
+         'Outdoor shop signs use weatherproof UV inks and carry a warranty of up to 5 years. You can order a single new signage board, ready in 5–10 business days, and we can install it for you. For indoor signs, see [office sign boards](/shop/signage-displays/sign-boards/office-sign-boards) and [reception logo signs](/shop/signage-displays/3d-raised-letter-signs/reception-logos).',
+      ],
+      faqs: [
+         {
+            q: 'Which type of shop sign board is best?',
+            a: 'ACP is the most durable and economical for outdoor shopfronts. Acrylic looks premium and glossy. 3D raised letters stand out most, and front lit or back lit boards keep your shop visible at night.',
+         },
+         {
+            q: 'Can I order just one shop sign?',
+            a: 'Yes. Shop signs are made to order, so the minimum is one sign, with a free mock-up before production.',
+         },
+         {
+            q: 'Do you install shop signs?',
+            a: 'Yes. Choose delivery only, or delivery and installation, when you request your quote.',
          },
          ORDERING,
          DELIVERY,
