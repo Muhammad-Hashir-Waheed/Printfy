@@ -230,6 +230,173 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
 
+   'acrylic-plastic-packaging/plastic-packaging/pvc-boxes': {
+      title: 'PVC Boxes & Transparent Packaging Boxes',
+      description:
+         'Custom PVC boxes and transparent packaging boxes made in Lahore: clear, printed or with a hang tab, in any size. From 100 boxes, delivered across Pakistan.',
+      heading: 'Custom PVC boxes and transparent packaging',
+      paragraphs: [
+         'A clear PVC box shows your product while protecting it, which is why it is the go-to packaging for cosmetics, perfumes, toys, sweets, dry fruit, gifts and accessories on a shop shelf. Joji Arts makes custom PVC boxes and other transparent packaging boxes for brands, retailers and gift shops in Lahore and across Pakistan.',
+         'Boxes are made from rigid 0.25–0.5 mm PVC with crisp creases and a scratch-resistant finish, in small, medium, large or custom sizes. Order them unprinted, with a 1-colour logo or in full colour, and add a hang tab, window or insert if you need one. The minimum order is 100 boxes, produced in 8–12 business days after proof approval.',
+         'Looking for food-grade or recyclable boxes? See [PET boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pet-boxes) and [clear plastic boxes](/shop/acrylic-plastic-packaging/plastic-packaging/clear-plastic-boxes), or all our [plastic packaging](/shop/acrylic-plastic-packaging/plastic-packaging). For thicker, reusable boxes, see [acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for custom PVC boxes?',
+            a: '100 boxes per design, made in 8–12 business days after you approve the proof.',
+         },
+         {
+            q: 'Can you print my logo on a transparent PVC box?',
+            a: 'Yes. Choose unprinted, a 1-colour logo, or full-colour print on the box.',
+         },
+         {
+            q: 'PVC or PET: which transparent box should I choose?',
+            a: 'PVC is rigid and economical for retail display. PET is the clearest option and is recyclable, so it suits food and eco-conscious brands.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'acrylic-plastic-packaging/acrylic-boxes/acrylic-display-boxes': {
+      title: 'Acrylic Display Boxes in Lahore',
+      description:
+         'Custom acrylic display boxes and cases, laser-cut in Lahore for retail counters, collectibles, models and awards. Clear or coloured acrylic, from 10 boxes.',
+      heading: 'Custom acrylic display boxes and cases',
+      paragraphs: [
+         'An acrylic display box protects a product while putting it on show. Joji Arts laser-cuts acrylic display boxes and cases for shop counters, perfume and watch displays, collectibles, scale models, trophies and awards, jewellery and product launches.',
+         'Boxes are made from cast acrylic in 2, 3 or 5 mm thickness, in crystal clear, frosted, coloured or mirror gold and silver, with flame-polished edges. Add a base, a lid or a dust-cover design, and brand it with UV printing or laser engraving. Because each box is cut to order, the minimum is just 10 boxes, made in 7–10 business days after proof approval. For large display cases, 5 mm acrylic gives the strongest, most premium result.',
+         'See all our [acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes), including [acrylic gift boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/acrylic-gift-boxes) and [clear acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/clear-acrylic-boxes), or [retail display boxes](/shop/retail-packaging/display-boxes) in card for lower-cost counter displays.',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for acrylic display boxes?',
+            a: 'Just 10 boxes, because each one is laser-cut to order.',
+         },
+         {
+            q: 'Which thickness is best for a display case?',
+            a: '3 mm suits most product displays. Choose 5 mm for large cases, heavy items or a premium, rigid feel.',
+         },
+         {
+            q: 'Can you add a logo to an acrylic display box?',
+            a: 'Yes. Logos and text can be UV-printed in colour or laser-engraved for a frosted, permanent finish.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'labels-stickers/barcode-qr-labels/barcode-labels': {
+      title: 'Barcode Stickers & Labels for Inventory',
+      description:
+         'Custom barcode stickers and labels for inventory, products and warehouses: waterproof BOPP or paper, on rolls or sheets. From 250 labels, printed in Lahore.',
+      heading: 'Barcode stickers and labels for inventory and products',
+      paragraphs: [
+         'Barcode labels keep stock counts accurate and checkouts fast. Joji Arts prints custom barcode stickers for inventory, warehouses, retail products, shelf edges, files and equipment, with your barcodes, SKUs, prices and logo.',
+         'Choose white paper for dry indoor use or waterproof white BOPP for products and stock that get handled, chilled or wet, with permanent or removable adhesive. Sizes run from 25 × 25 mm to 100 × 150 mm or any custom size, on machine-ready rolls or on sheets. If every label needs its own code, send your barcode numbers or SKUs with your quote request and we will confirm the options. The minimum order is 250 labels, printed in 4–6 business days after proof approval.',
+         'For tracking equipment and stock, see [inventory labels](/shop/labels-stickers/barcode-qr-labels/inventory-labels), [asset tags](/shop/labels-stickers/barcode-qr-labels/asset-tags), [serial number labels](/shop/labels-stickers/barcode-qr-labels/serial-number-labels) and [QR code stickers](/shop/labels-stickers/barcode-qr-labels/qr-code-stickers). For product branding, see [roll labels](/shop/labels-stickers/product-labels/roll-labels).',
+      ],
+      faqs: [
+         {
+            q: 'Can each label have a different barcode?',
+            a: 'Send your codes or SKUs with your quote request and we will confirm how we can print them, including sequential or unique numbers.',
+         },
+         {
+            q: 'What is the minimum order for barcode stickers?',
+            a: '250 labels, printed in 4–6 business days after you approve the proof.',
+         },
+         {
+            q: 'Are barcode labels waterproof?',
+            a: 'Choose white BOPP for waterproof, oil-resistant labels that stay scannable. Paper labels are fine for dry, indoor stock.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'printing/office-stationery/certificates': {
+      title: 'Certificate Printing in Lahore',
+      description:
+         'Certificate printing in Lahore on premium textured paper, with foil or debossed logos. For schools, training, events and awards. From 10 certificates.',
+      heading: 'Certificate printing for schools, training and awards',
+      paragraphs: [
+         'A well-printed certificate is something people frame and keep. Joji Arts prints certificates for schools, colleges, training courses, workshops, conferences, sports events, employee awards and appreciation, with your logo, names and signatures.',
+         'Certificates are printed on premium textured paper, with your logo printed in colour, debossed, or in gold or silver foil for a formal finish. If each certificate needs a different name, send your list with your quote request and we will confirm the options. The minimum order is just 10 certificates, ready in 5–8 business days after proof approval.',
+         'We print in Lahore and deliver across Pakistan. For the rest of your stationery, see [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes) and [business cards](/shop/printing/business-cards), or all our [office stationery](/shop/printing/office-stationery).',
+      ],
+      faqs: [
+         {
+            q: 'Can each certificate have a different name?',
+            a: 'Send your list of names with your quote request and we will confirm how we can personalise each certificate.',
+         },
+         {
+            q: 'What is the minimum order for certificates?',
+            a: 'Just 10 certificates, ready in 5–8 business days after you approve the proof.',
+         },
+         {
+            q: 'Can you add gold foil to certificates?',
+            a: 'Yes. Logos and borders can be printed in colour, debossed, or stamped in gold or silver foil.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'bags/pouches/stand-up-pouch': {
+      title: 'Custom Stand-Up Pouches in Pakistan',
+      description:
+         'Custom printed stand-up pouches in small, medium and large 1 kg sizes, with zip lock and your logo. Digitally printed in Lahore from 100 pouches.',
+      heading: 'Custom printed stand-up pouches',
+      paragraphs: [
+         'Stand-up pouches stand on the shelf by themselves, reseal with a zip and look professional for snacks, tea, coffee, spices, rice, dry fruit, pet food, protein powder and cosmetics. Joji Arts prints custom stand-up pouches for brands of every size, from first runs to large orders.',
+         'Pouches are made from PET, PE or kraft laminates in matte film, kraft with an inner liner, or recyclable mono-PE, with a moisture and aroma barrier and a tear notch. Choose small (about 100 g), medium (250 g) or large (1 kg) sizes, with a zip lock, a heat seal, or a zip with a degassing valve for coffee. Digital printing means no plate costs, so the minimum is just 100 pouches, made in 10–12 business days after proof approval.',
+         'We print every pouch in Lahore and deliver across Pakistan. See also [zipper pouches](/shop/bags/pouches/zipper-pouch) and [flat-bottom pouches](/shop/bags/pouches/flat-bottom-pouch), or all our [printed pouches](/shop/bags/pouches).',
+      ],
+      faqs: [
+         {
+            q: 'Do you make large stand-up pouches?',
+            a: 'Yes. Large pouches hold about 1 kg, and we also make small (about 100 g) and medium (about 250 g) sizes. Tell us your product and fill weight and we will suggest the right size.',
+         },
+         {
+            q: 'What is the minimum order for stand-up pouches?',
+            a: '100 pouches per design, with no plate costs because they are digitally printed.',
+         },
+         {
+            q: 'Are stand-up pouches resealable?',
+            a: 'Yes, with a zip lock. You can also choose a heat seal only, or a zip with a degassing valve for fresh coffee.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'bags/pouches/zipper-pouch': {
+      title: 'Small Zip Pouches with Custom Logo',
+      description:
+         'Small zipper pouches printed with your custom logo, for snacks, samples, tea and cosmetics. Digitally printed in Lahore from 100 pouches.',
+      heading: 'Small zipper pouches with your custom logo',
+      paragraphs: [
+         'A small zip pouch with your logo is the simplest way to make snacks, samples, tea, spices, jewellery, cosmetics and accessories look branded. Joji Arts prints custom zipper pouches in Lahore for small businesses, online sellers and brands across Pakistan.',
+         'Pouches are made from PET, PE or kraft laminates with a moisture and aroma barrier and a tear notch, in small (about 100 g), medium (250 g) or large (1 kg) sizes, in matte film, kraft or recyclable mono-PE. They are digitally printed with no plate costs, so you can order just 100 pouches, made in 10–12 business days after proof approval.',
+         'Need a pouch that stands on a shelf? See [stand-up pouches](/shop/bags/pouches/stand-up-pouch). For shipping, see [custom poly mailers](/shop/bags/pouches/custom-poly-mailer), or all our [printed pouches](/shop/bags/pouches).',
+      ],
+      faqs: [
+         {
+            q: 'Can I order a small quantity of logo pouches?',
+            a: 'Yes. The minimum is 100 pouches per design, and digital printing means no plate costs on small runs.',
+         },
+         {
+            q: 'What sizes do zipper pouches come in?',
+            a: 'Small (about 100 g), medium (about 250 g) and large (about 1 kg). Tell us what you are packing and we will suggest the right size.',
+         },
+         {
+            q: 'Do you deliver custom pouches outside Lahore?',
+            a: 'Yes. We print in Lahore and deliver across Pakistan.',
+         },
+         ORDERING,
+      ],
+   },
+
    'food-packaging/food-boxes/custom-pizza-box': {
       title: 'Custom Pizza Boxes in Pakistan',
       description:
