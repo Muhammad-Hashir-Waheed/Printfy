@@ -397,6 +397,34 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
 
+   'packaging/folding-cartons/cosmetic-set-carton': {
+      title: 'Folding Cartons for Cosmetics',
+      description:
+         'Printed folding cartons for cosmetics, skincare and beauty sets: 350–400 gsm board, foil, spot UV and windows. Made in Lahore from 100 cartons.',
+      heading: 'Printed folding cartons for cosmetics and skincare',
+      paragraphs: [
+         'Cosmetic folding cartons protect creams, serums, lipsticks, oils and beauty gift sets, and make them look premium on the shelf. Joji Arts prints custom cosmetic cartons for skincare, makeup, haircare and fragrance brands across Pakistan, from new brands to established ones.',
+         'Cartons are made from 350 gsm SBS white or kraft board, premium 400 gsm board or metallic board, and printed in offset CMYK with cosmetic-safe inks. Add matte, gloss or soft-touch lamination, foil accents, spot UV or a clear PET window to show the product. They ship flat and are made in standard or custom sizes. The minimum order is 100 cartons, produced in 7–10 business days after proof approval.',
+         'See also [makeup folding cartons](/shop/packaging/folding-cartons/makeup-folding-carton), [perfume sleeve cartons](/shop/packaging/folding-cartons/perfume-sleeve-carton) and all our [folding cartons](/shop/packaging/folding-cartons). For a luxury gift set, see [rigid boxes](/shop/packaging/rigid-boxes), and add [cosmetic labels](/shop/labels-stickers/product-labels/cosmetic-labels) for jars and bottles.',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for cosmetic cartons?',
+            a: '100 cartons per design, produced in 7–10 business days after you approve the proof.',
+         },
+         {
+            q: 'Which finish looks most premium for cosmetics?',
+            a: 'Soft-touch lamination with gold or silver foil is the most popular premium finish. Spot UV adds a glossy highlight to your logo, and metallic board gives the whole carton a shine.',
+         },
+         {
+            q: 'Can you add a window to a cosmetic carton?',
+            a: 'Yes. A clear PET window lets customers see the product while the carton protects it.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
    'food-packaging/food-boxes/custom-pizza-box': {
       title: 'Custom Pizza Boxes in Pakistan',
       description:
@@ -830,6 +858,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
    'food-packaging': {
+      title: 'Food Packaging in Lahore: Boxes, Bags & Containers',
+      description:
+         'Custom food packaging in Lahore: printed pizza, burger and bakery boxes, food containers, cups and bags for restaurants and cloud kitchens. From 100 pieces.',
       heading: 'Custom food packaging in Lahore, delivered across Pakistan',
       paragraphs: [
          'Joji Arts prints branded food packaging for restaurants, cafés, cloud kitchens, bakeries and home food businesses. Choose from [pizza, burger, fries and bakery boxes](/shop/food-packaging/food-boxes), [food containers and meal trays](/shop/food-packaging/food-containers), [cups](/shop/food-packaging/cups) and [food bags](/shop/food-packaging/food-bags), all printed with your logo and made from food-safe board with odour-free inks.',
@@ -855,6 +886,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'food-packaging/food-boxes': {
+      title: 'Custom Pizza, Burger & Bakery Boxes in Lahore',
+      description:
+         'Custom printed pizza boxes, burger boxes, fries cartons and bakery boxes in Lahore, in white or kraft food board. From 100 boxes, delivered across Pakistan.',
       heading: 'Custom pizza, burger and bakery boxes',
       paragraphs: [
          'Our food boxes cover the whole takeaway menu: [custom pizza boxes](/shop/food-packaging/food-boxes/custom-pizza-box), [kraft pizza boxes](/shop/food-packaging/food-boxes/kraft-pizza-box) and [window pizza boxes](/shop/food-packaging/food-boxes/window-pizza-box), [branded burger boxes](/shop/food-packaging/food-boxes/branded-burger-box), fries and nugget cartons, noodle boxes, and bakery, cake and donut boxes.',
@@ -913,6 +947,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'acrylic-plastic-packaging/plastic-packaging': {
+      title: 'Plastic Box Packaging & Clear PVC Boxes',
+      description:
+         'Clear plastic box packaging made in Lahore: PET, PVC and PP boxes, plain or printed with your logo, plus tubs and containers. From 100 boxes.',
       heading: 'Clear plastic box packaging and containers',
       paragraphs: [
          'Clear plastic packaging lets customers see your product before they buy. Joji Arts makes [clear plastic boxes](/shop/acrylic-plastic-packaging/plastic-packaging/clear-plastic-boxes), [PET boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pet-boxes), PVC and frosted PP boxes, display boxes with hang tabs, gift boxes, and [plastic product containers](/shop/acrylic-plastic-packaging/plastic-packaging/plastic-product-containers) such as tubs and jars with lids.',
@@ -938,6 +975,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'acrylic-plastic-packaging/acrylic-boxes': {
+      title: 'Custom Acrylic Boxes in Lahore',
+      description:
+         'Custom acrylic boxes laser-cut in Lahore: clear, frosted, coloured or mirror acrylic for gifts, displays, sweets and cosmetics. From just 10 boxes.',
       heading: 'Custom acrylic boxes, laser-cut in Lahore',
       paragraphs: [
          'Acrylic boxes turn packaging into a keepsake. We laser-cut [clear acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/clear-acrylic-boxes) and [custom acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/custom-acrylic-boxes) for gifts, jewellery, cosmetics, sweets and dates, cakes, hampers and product displays, including magnetic-lid and custom-shape boxes.',
@@ -963,6 +1003,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'packaging/rigid-boxes': {
+      title: 'Luxury Rigid Boxes in Lahore: Drawer & Magnetic',
+      description:
+         'Luxury rigid boxes made in Lahore: drawer, magnetic, book-style and lift-off lid boxes for perfume, jewellery, clothing and gifts, with foil and inserts.',
       heading: 'Luxury rigid boxes: drawer, magnetic and lift-off lid',
       paragraphs: [
          'Rigid boxes are the premium end of packaging, used for perfume, jewellery, watches, clothing, wedding favours and product launches. Choose a [drawer rigid box](/shop/packaging/rigid-boxes/drawer-rigid-box) with a ribbon pull, a [magnetic closure box](/shop/packaging/rigid-boxes/magnetic-closure-box), a book-style box, a lift-off lid box, a sleeve box or a collapsible rigid box that ships flat.',
