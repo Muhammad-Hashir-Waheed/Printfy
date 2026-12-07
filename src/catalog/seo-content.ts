@@ -177,10 +177,10 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    'signage-displays/sign-boards/front-lit-sign-boards': {
       title: 'Front Lit Sign Boards in Lahore',
       description:
-         'Front lit sign boards (front light boards) for shops in Lahore: made to size in acrylic, ACP or 3D letters, with installation. Delivered across Pakistan.',
+         'Front lit sign boards (frontlit or front light boards) for shops in Lahore: made to size in acrylic, ACP or 3D letters, with installation available.',
       heading: 'Front lit sign boards for shops and offices',
       paragraphs: [
-         'A front lit sign board, often called a front light board, is lit from the front so your shop name stays bright and readable after dark. It is one of the most popular shop signs in Lahore because it is affordable, easy to maintain and clearly visible from the road.',
+         'A front lit sign board, often called a front light board or frontlit board, is lit from the front so your shop name stays bright and readable after dark. It is one of the most popular shop signs in Lahore because it is affordable, easy to maintain and clearly visible from the road.',
          'We build front lit boards on ACP or acrylic with printed or cut graphics, or with raised 3D letters, and add weatherproof lighting for night-time visibility. Every board is made to your size and shopfront, with a free layout mock-up before production. Outdoor boards use UV-resistant inks and carry a warranty of up to 5 years.',
          'Most front lit boards are ready in 5–10 business days after you approve the mock-up, and you can choose delivery only or delivery with installation. Compare them with [back-lit sign boards](/shop/signage-displays/sign-boards/back-lit-sign-boards), which glow from inside, or see all our [shop sign boards](/shop/signage-displays/sign-boards/shop-sign-boards) and our guide to [acrylic vs ACP vs 3D sign boards](/blog/acrylic-vs-acp-vs-3d-sign-boards).',
       ],
@@ -419,6 +419,89 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
          {
             q: 'Can you add a window to a cosmetic carton?',
             a: 'Yes. A clear PET window lets customers see the product while the carton protects it.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'packaging/mailer-boxes/branded-mailer-box': {
+      title: 'Custom Printed Mailer Boxes with Your Logo',
+      description:
+         'Custom and personalised mailer boxes printed with your logo, inside and out. Self-locking corrugated boxes made to your size in Lahore, from 100 boxes.',
+      heading: 'Custom branded mailer boxes with your logo',
+      paragraphs: [
+         'A branded mailer box turns every online order into an unboxing your customer remembers, and shares. Joji Arts prints custom mailer boxes for clothing, cosmetics, candles, bakery, gadget, gift and subscription brands across Pakistan.',
+         'Each box is a one-piece roll-end mailer that folds together and locks without tape. It is made from white or kraft corrugated board, or double-wall for heavier items, and printed in full colour outside, outside and inside, or with a 1-colour logo. Add a matte, gloss or soft-touch finish or foil accents, and get a size made to fit your product so courier charges stay low. The minimum order is 100 boxes, produced in 7–10 business days after proof approval.',
+         'Compare our [kraft mailer boxes](/shop/packaging/mailer-boxes/kraft-mailer-box), [rigid mailer boxes](/shop/packaging/mailer-boxes/rigid-mailer-box) and [inside-printed mailer boxes](/shop/packaging/mailer-boxes/inside-printed-mailer-box), or see all [mailer boxes](/shop/packaging/mailer-boxes). Shipping lighter items? See [custom poly mailers](/shop/bags/pouches/custom-poly-mailer), or read our guide to [mailer vs corrugated vs rigid boxes](/blog/mailer-vs-corrugated-vs-rigid-box).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for custom mailer boxes?',
+            a: '100 boxes per design and size, produced in 7–10 business days after you approve the proof.',
+         },
+         {
+            q: 'Can I personalise the inside of the box?',
+            a: 'Yes. Choose outside and inside printing to add a pattern, a thank-you message or your social handles inside the lid.',
+         },
+         {
+            q: 'Can you make a mailer box in my exact size?',
+            a: 'Yes. Every mailer can be made to fit your product, which protects it better and keeps courier charges down.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'signage-displays/neon-signs/neon-shop-signs': {
+      title: 'Neon Shop Signs & Neon Sign Boards in Lahore',
+      description:
+         'Custom neon shop signs and neon sign boards in Lahore: your shop name, logo or OPEN sign in LED neon, 50–150 cm wide, with a 2-year warranty.',
+      heading: 'Neon shop signs and neon sign boards',
+      paragraphs: [
+         'A neon sign makes your shop easy to spot from the street and gives it a modern, photo-ready look inside. Joji Arts makes neon shop signs and neon sign boards in Lahore for cafés, restaurants, salons, clothing stores, gyms and offices, from a simple OPEN sign to your full shop name and logo.',
+         'Signs are made in LED neon, which is safe, light and energy-efficient, in sizes from 50 cm to 150 cm wide. Choose a colour such as hot pink, ice blue, warm white or purple, or RGB colour-changing, and a backboard cut to shape, a clear rectangle, black acrylic or free-standing. Every sign is plug-and-play on a 12V adapter with a 2-year warranty. You can order just one sign, made in 7–10 business days after you approve the design mock-up.',
+         'See all our [custom neon signs](/shop/signage-displays/neon-signs), including [neon logo signs](/shop/signage-displays/neon-signs/neon-logo-signs) and [neon restaurant signs](/shop/signage-displays/neon-signs/neon-restaurant-signs). For the shopfront itself, see [front lit sign boards](/shop/signage-displays/sign-boards/front-lit-sign-boards) and [shop sign boards](/shop/signage-displays/sign-boards/shop-sign-boards).',
+      ],
+      faqs: [
+         {
+            q: 'Can you make a neon sign with my shop logo?',
+            a: 'Yes. Send us your logo or shop name and preferred size, and we will send a mock-up and price within one business day.',
+         },
+         {
+            q: 'Can a neon sign be used outdoors?',
+            a: 'Tell us where the sign will go when you request a quote, and we will recommend the right build and placement for it.',
+         },
+         {
+            q: 'How long does a neon shop sign take?',
+            a: '7–10 business days after you approve the mock-up, plus delivery time to your city.',
+         },
+         DELIVERY,
+      ],
+   },
+
+   'signage-displays/digital-sign-boards/electronic-message-boards': {
+      title: 'Electronic Notice Boards & Message Boards',
+      description:
+         'Electronic notice boards and message boards for schools, clinics, mosques and offices in Pakistan. Update by Wi-Fi, 4G or USB, with installation.',
+      heading: 'Electronic notice boards and message boards',
+      paragraphs: [
+         'An electronic notice board replaces paper notices with clear, bright messages you can change in seconds. Joji Arts supplies and installs electronic message boards for schools, colleges, clinics and hospitals, mosques, offices, factories and reception areas.',
+         'Boards are controlled by Wi-Fi, 4G or USB and come with content management software, so you can update announcements, timings, prayer times or queue numbers from your phone or computer. Brightness ranges from 1,500 to 6,500 nits for indoor or outdoor use. Every project starts with a free site survey and includes installation and training, with delivery in 2–4 weeks.',
+         'For advertising and menus, see [digital menu boards](/shop/signage-displays/digital-sign-boards/digital-menu-boards), [scrolling LED displays](/shop/signage-displays/digital-sign-boards/scrolling-led-displays) and all our [digital sign boards](/shop/signage-displays/digital-sign-boards).',
+      ],
+      faqs: [
+         {
+            q: 'How do I change the message on an electronic notice board?',
+            a: 'Through the included content management software, over Wi-Fi, 4G or by USB, from a phone or computer.',
+         },
+         {
+            q: 'Do you install electronic notice boards?',
+            a: 'Yes. Every project includes a free site survey, installation and training for your staff.',
+         },
+         {
+            q: 'How long does an electronic notice board take?',
+            a: 'Usually 2–4 weeks from the site survey, depending on size and location.',
          },
          ORDERING,
          DELIVERY,
@@ -778,7 +861,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    'labels-stickers': {
       title: 'Custom Stickers & Labels in Pakistan',
       description:
-         'Custom stickers and product labels printed in Lahore: waterproof vinyl, holographic, kraft and BOPP labels on rolls or sheets. From 250, delivered across Pakistan.',
+         'Custom stickers and product labels printed in Lahore: waterproof vinyl, holographic, kraft and BOPP labels on rolls or sheets. From 250, delivered nationwide.',
       heading: 'Custom stickers and product labels, printed in Lahore',
       paragraphs: [
          'Labels and stickers are the easiest way to brand jars, bottles, boxes, bags and parcels. Joji Arts prints [product labels](/shop/labels-stickers/product-labels) for food, cosmetics and drinks, [custom stickers](/shop/labels-stickers/stickers) for packaging and giveaways, [shipping labels](/shop/labels-stickers/shipping-labels), and [barcode and QR labels](/shop/labels-stickers/barcode-qr-labels).',
