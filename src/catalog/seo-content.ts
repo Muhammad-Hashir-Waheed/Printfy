@@ -120,19 +120,23 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'bags/fabric-bags/canvas-tote-bag': {
-      title: 'Custom Canvas Tote Bags in Pakistan',
+      title: 'Custom Canvas Tote & Shopping Bags in Pakistan',
       description:
-         'Custom made canvas tote bags with your logo: screen print, full-colour DTF or embroidery. Made in Lahore from 50 bags and delivered across Pakistan.',
-      heading: 'Custom made canvas tote bags',
+         'Custom canvas tote and shopping bags with your logo, made by the manufacturer in Lahore: screen print, DTF or embroidery. Bulk prices from 50 bags.',
+      heading: 'Custom canvas tote and shopping bags with your logo',
       paragraphs: [
-         'A heavy canvas tote is the branded bag people actually keep. It carries groceries, books, laptops and gym kit for years, so your logo is seen long after the event or sale. Joji Arts makes custom canvas tote bags for shops, brands, cafés, universities, conferences, NGOs and wedding favours.',
+         'A heavy canvas tote or shopping bag is the branded bag people actually keep. It carries groceries, books, laptops and gym kit for years, so your logo is seen long after the event or sale. Joji Arts makes custom canvas tote bags for shops, brands, cafés, universities, conferences, NGOs and wedding favours.',
          'Choose natural or dyed canvas in the standard 38 × 42 cm size, a large 45 × 50 cm size, or with a gusset for extra room. Print a 1-colour logo with silk screen printing, a full-colour design with digital DTF printing, or add embroidery for a premium finish. The minimum order is 50 bags, made in 10–14 business days after you approve the proof.',
-         'Every tote is made in our Lahore workshop and delivered across Pakistan, including Karachi, Islamabad, Multan, Dera Ghazi Khan, Quetta and Khuzdar. For lighter or cheaper options, see [cotton drawstring bags](/shop/bags/fabric-bags/cotton-drawstring-bag), [jute bags](/shop/bags/fabric-bags/jute-bag) and [non-woven bags](/shop/bags/fabric-bags/non-woven-bag), or all our [fabric bags](/shop/bags/fabric-bags).',
+         'Every tote is made in our Lahore workshop and delivered across Pakistan, including Karachi, Islamabad, Multan, Dera Ghazi Khan, Quetta and Khuzdar. We are the manufacturer, not a reseller: every canvas shopping bag is cut, stitched and printed in our own workshop, so companies, retailers, exporters and events get direct bulk prices and consistent quality on large runs. For lighter or cheaper options, see [cotton drawstring bags](/shop/bags/fabric-bags/cotton-drawstring-bag), [jute bags](/shop/bags/fabric-bags/jute-bag) and [non-woven bags](/shop/bags/fabric-bags/non-woven-bag), or all our [fabric bags](/shop/bags/fabric-bags).',
       ],
       faqs: [
          {
             q: 'What is the minimum order for custom canvas tote bags?',
             a: '50 bags per design. Larger quantities lower the price per bag.',
+         },
+         {
+            q: 'Do you supply canvas shopping bags in bulk?',
+            a: 'Yes. We manufacture canvas shopping and tote bags in our Lahore workshop for companies, shops and events. The price per bag drops as the quantity goes up, and every quantity tier is shown in your quote.',
          },
          {
             q: 'Which print method is best for a canvas tote?',
@@ -233,10 +237,10 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    'acrylic-plastic-packaging/plastic-packaging/pvc-boxes': {
       title: 'PVC Boxes & Transparent Packaging Boxes',
       description:
-         'Custom PVC boxes and transparent packaging boxes made in Lahore: clear, printed or with a hang tab, in any size. From 100 boxes, delivered across Pakistan.',
+         'Custom PVC and acetate boxes made in Lahore: clear transparent packaging, plain or printed, with a hang tab if needed, in any size. From 100 boxes.',
       heading: 'Custom PVC boxes and transparent packaging',
       paragraphs: [
-         'A clear PVC box shows your product while protecting it, which is why it is the go-to packaging for cosmetics, perfumes, toys, sweets, dry fruit, gifts and accessories on a shop shelf. Joji Arts makes custom PVC boxes and other transparent packaging boxes for brands, retailers and gift shops in Lahore and across Pakistan.',
+         'A clear PVC box shows your product while protecting it, which is why it is the go-to packaging for cosmetics, perfumes, toys, sweets, dry fruit, gifts and accessories on a shop shelf. Joji Arts makes custom PVC boxes (often called acetate boxes) and other transparent packaging boxes for brands, retailers and gift shops in Lahore and across Pakistan.',
          'Boxes are made from rigid 0.25–0.5 mm PVC with crisp creases and a scratch-resistant finish, in small, medium, large or custom sizes. Order them unprinted, with a 1-colour logo or in full colour, and add a hang tab, window or insert if you need one. The minimum order is 100 boxes, produced in 8–12 business days after proof approval.',
          'Looking for food-grade or recyclable boxes? See [PET boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pet-boxes) and [clear plastic boxes](/shop/acrylic-plastic-packaging/plastic-packaging/clear-plastic-boxes), or all our [plastic packaging](/shop/acrylic-plastic-packaging/plastic-packaging). For thicker, reusable boxes, see [acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes).',
       ],
@@ -508,6 +512,34 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
 
+   'retail-packaging/product-boxes/candle-box': {
+      title: 'Personalised Candle Boxes in Lahore',
+      description:
+         'Custom printed and personalised candle boxes sized for your jars: 350–400 gsm board, foil, spot UV and windows. Made in Lahore from 100 boxes.',
+      heading: 'Custom and personalised candle boxes',
+      paragraphs: [
+         'A good candle box protects the glass jar, keeps the scent in, and makes your candle ready to gift. Joji Arts prints custom candle boxes for candle makers, home fragrance brands, gift shops and corporate gifting across Pakistan.',
+         'Boxes are made to the exact size of your jar from 350 gsm SBS white or kraft board, premium 400 gsm board or metallic board, and printed in offset CMYK. Add matte, gloss or soft-touch lamination, gold or silver foil, spot UV, or a window to show the candle. They ship flat and the minimum order is 100 boxes, produced in 7–10 business days after proof approval.',
+         'For a luxury candle gift set, see our [rigid boxes](/shop/packaging/rigid-boxes), including [magnetic closure boxes](/shop/packaging/rigid-boxes/magnetic-closure-box). Add [product labels](/shop/labels-stickers/product-labels) for the jar itself, or see all our [product boxes](/shop/retail-packaging/product-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'Can you make candle boxes in my jar size?',
+            a: 'Yes. Send us your jar\'s height and diameter and we will size the box so the jar fits snugly.',
+         },
+         {
+            q: 'What is the minimum order for candle boxes?',
+            a: '100 boxes per design, produced in 7–10 business days after you approve the proof.',
+         },
+         {
+            q: 'Which finish suits candle boxes best?',
+            a: 'Kraft board gives a natural, handmade look. Soft-touch lamination with gold foil looks premium for gift candles.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
    'food-packaging/food-boxes/custom-pizza-box': {
       title: 'Custom Pizza Boxes in Pakistan',
       description:
@@ -710,7 +742,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    'signage-displays/sign-boards': {
       title: 'Sign Boards in Lahore: Acrylic, ACP & 3D',
       description:
-         'Shop and office sign boards in Lahore: acrylic, ACP, metal, PVC, 3D and lit signs, made to size with installation available. Delivered across Pakistan.',
+         'Business signs and shop sign boards in Lahore: acrylic, ACP, metal, PVC, 3D and lit signs, made to size with installation. Delivered across Pakistan.',
       heading: 'Shop and office sign boards made in Lahore',
       paragraphs: [
          'A good sign board brings customers through the door. Joji Arts designs and fabricates [shop sign boards](/shop/signage-displays/sign-boards/shop-sign-boards), [office sign boards](/shop/signage-displays/sign-boards/office-sign-boards), [acrylic sign boards](/shop/signage-displays/sign-boards/acrylic-sign-boards), [ACP sign boards](/shop/signage-displays/sign-boards/acp-sign-boards), aluminium and stainless steel boards, PVC and flex boards, [3D sign boards](/shop/signage-displays/sign-boards/3d-sign-boards), and front-lit and [back-lit sign boards](/shop/signage-displays/sign-boards/back-lit-sign-boards), plus directional, safety and parking signs.',
