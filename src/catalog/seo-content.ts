@@ -540,6 +540,174 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
 
+   'retail-packaging/product-boxes/sweet-box': {
+      title: 'Custom Mithai Boxes in Lahore',
+      description:
+         'Custom printed mithai and sweet boxes in Lahore for sweet shops, weddings and baby announcements. Window, foil and kraft options, from 100 boxes.',
+      heading: 'Custom mithai and sweet boxes',
+      paragraphs: [
+         'A beautiful mithai box makes the sweets feel like a gift before the lid is even opened. Joji Arts prints custom mithai boxes in Lahore for sweet shops and bakeries, wedding and walima mithai, baby boy and baby girl announcements, Eid gifts and corporate gifting.',
+         'Boxes are made from 300–400 gsm SBS white, kraft or metallic board with food- and cosmetic-safe inks, printed in offset CMYK. Add matte, gloss or soft-touch lamination, gold foil accents, or a clear PET window to show the sweets. They are made in standard or custom sizes to fit the amount you pack, and ship flat. The minimum order is 100 boxes, produced in 7–10 business days after proof approval.',
+         'For a premium reusable box, see [acrylic sweet boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/acrylic-sweet-boxes). For bakeries, see [cake boxes](/shop/food-packaging/food-boxes/cake-box) and [window bakery boxes](/shop/food-packaging/food-boxes/window-bakery-box), or all our [product boxes](/shop/retail-packaging/product-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'Can you make customised mithai boxes for a wedding or baby announcement?',
+            a: 'Yes. Send us the names, date or message and your colours, and we will design the box and send a proof before printing.',
+         },
+         {
+            q: 'Do you make mithai boxes wholesale for sweet shops?',
+            a: 'Yes. The minimum is 100 boxes per design, and the price per box drops as the quantity goes up, so sweet shops and bakeries get wholesale rates on larger runs.',
+         },
+         {
+            q: 'Which sizes do mithai boxes come in?',
+            a: 'We make standard and custom sizes. Tell us how much mithai each box holds and we will size the box to fit.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'food-packaging/food-boxes/cake-box': {
+      title: 'Custom Cake Boxes in Lahore & Pakistan',
+      description:
+         'Custom printed cake boxes for bakeries and home bakers in Lahore: tall, window and bento sizes in white or kraft food board. From 100 boxes.',
+      heading: 'Custom printed cake boxes for bakeries',
+      paragraphs: [
+         'A sturdy, branded cake box gets your cake home in one piece and puts your bakery name in front of every guest. Joji Arts prints custom cake boxes in Lahore for bakeries, cafés, home bakers and cake shops across Pakistan, from small bento cake boxes to tall celebration cakes.',
+         'Cake boxes are made from FDA-grade white or kraft food board with a water-based barrier, or a grease-resistant coating for creamy cakes, and printed with a 1-colour logo, 2 colours or full colour using food-safe, odour-free inks. They come in standard or custom sizes with an easy-fold lid. The minimum order is 100 boxes, produced in 6–9 business days after proof approval.',
+         'For a clear, see-through box, see [window bakery boxes](/shop/food-packaging/food-boxes/window-bakery-box) and [acrylic cake boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/acrylic-cake-boxes). See also our [mithai boxes](/shop/retail-packaging/product-boxes/sweet-box) and all our [food boxes](/shop/food-packaging/food-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'Do you make bento cake boxes?',
+            a: 'Yes. We make small boxes sized for bento and mini cakes as well as tall boxes for tiered cakes. Tell us the cake size and we will size the box.',
+         },
+         {
+            q: 'Can I get transparent cake boxes?',
+            a: 'Yes. Choose a window bakery box with a clear panel, or an acrylic cake box for a fully clear, premium look.',
+         },
+         {
+            q: 'What is the minimum order for printed cake boxes?',
+            a: '100 boxes per design, produced in 6–9 business days after you approve the proof.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'packaging/corrugated-boxes/corrugated-shipping-box': {
+      title: 'Corrugated Shipping Boxes in Lahore',
+      description:
+         'Corrugated and cardboard shipping boxes made in Lahore: single or double wall, plain or printed with your logo, in any size. From 100 boxes.',
+      heading: 'Corrugated shipping and packing boxes',
+      paragraphs: [
+         'Corrugated cardboard boxes protect your products in transit and storage, from courier parcels to factory cartons. Joji Arts makes corrugated shipping boxes and packing cartons in Lahore for online stores, manufacturers, exporters, distributors and moving and storage.',
+         'Boxes are made from white or kraft corrugated board in E, B or BC flute, or double wall for heavy items, and can be left plain or printed with your logo in full colour. Every size can be made to fit your product, which keeps courier charges and damage down. The minimum order is 100 boxes, produced in 7–10 business days after proof approval.',
+         'See also [printed corrugated boxes](/shop/packaging/corrugated-boxes/printed-corrugated-box), [heavy-duty double-wall boxes](/shop/packaging/corrugated-boxes/heavy-duty-double-wall-box) and all our [corrugated boxes](/shop/packaging/corrugated-boxes). For a branded unboxing, see [mailer boxes](/shop/packaging/mailer-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'Single wall or double wall: which do I need?',
+            a: 'Single wall suits most courier parcels and light products. Choose double wall for heavy, fragile or stacked items and long-distance shipping.',
+         },
+         {
+            q: 'Can you print my logo on shipping boxes?',
+            a: 'Yes. Boxes can be left plain or printed with your logo and branding in full colour.',
+         },
+         {
+            q: 'What is the minimum order for corrugated boxes?',
+            a: '100 boxes per size, produced in 7–10 business days after you approve the proof.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'bags/kraft-bags/kraft-shopping-bag': {
+      title: 'Kraft Paper Bags in Lahore',
+      description:
+         'Custom kraft paper bags printed with your logo in Lahore: brown kraft shoppers with twisted, flat or rope handles in three sizes. From 100 bags.',
+      heading: 'Custom kraft paper bags with your logo',
+      paragraphs: [
+         'Brown kraft paper bags look natural, feel premium and are fully recyclable, which is why boutiques, bakeries, cafés, pharmacies and gift shops choose them. Joji Arts makes custom kraft paper bags in Lahore, printed with your logo, for shops and brands across Pakistan.',
+         'Bags are made from 120–250 gsm kraft paper with a gusset for volume and reinforced handles. Choose small (18 × 8 × 22 cm), medium (26 × 12 × 32 cm) or large (32 × 14 × 42 cm), with twisted paper, flat paper, cotton rope or satin ribbon handles, and a 1-colour logo, full colour, or full colour with foil. The minimum order is 100 bags, made in 10–14 business days after proof approval.',
+         'For white or laminated bags, see [paper shopping bags](/shop/bags/paper-bags/paper-shopping-bag) and all our [paper bags](/shop/bags/paper-bags). For reusable bags, see [canvas tote bags](/shop/bags/fabric-bags/canvas-tote-bag).',
+      ],
+      faqs: [
+         {
+            q: 'Are you a paper bag manufacturer in Lahore?',
+            a: 'Yes. We make and print paper bags in Lahore, so you order directly from the maker and get bulk prices on larger quantities.',
+         },
+         {
+            q: 'What is the minimum order for kraft paper bags?',
+            a: '100 bags per design, made in 10–14 business days after you approve the proof.',
+         },
+         {
+            q: 'Which handle should I choose?',
+            a: 'Twisted paper handles are the most popular and economical. Cotton rope or satin ribbon handles give a premium boutique look.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'bags/paper-bags/paper-shopping-bag': {
+      title: 'Custom Printed Paper Bags in Pakistan',
+      description:
+         'Customised paper shopping bags printed with your logo: white or coloured paper, full colour or foil, with paper, rope or ribbon handles. From 100 bags.',
+      heading: 'Custom printed paper shopping bags',
+      paragraphs: [
+         'A printed paper bag carries your brand out of the shop and around the city. Joji Arts makes customised paper shopping bags for clothing stores, boutiques, jewellers, restaurants, events and corporate gifts across Pakistan.',
+         'Bags are made from 120–250 gsm paper with a gusset and reinforced handles, in small (18 × 8 × 22 cm), medium (26 × 12 × 32 cm) or large (32 × 14 × 42 cm) sizes. Print a 1-colour logo, full colour, or full colour with foil, and choose twisted paper, flat paper, cotton rope or satin ribbon handles. The minimum order is 100 bags, made in 10–14 business days after proof approval.',
+         'For a natural brown look, see [kraft paper bags](/shop/bags/kraft-bags/kraft-shopping-bag). See also [luxury shopper bags](/shop/bags/paper-bags/luxury-shopper-bag), [rope-handle gift bags](/shop/bags/paper-bags/rope-handle-gift-bag) and all our [paper bags](/shop/bags/paper-bags).',
+      ],
+      faqs: [
+         {
+            q: 'Can you print my logo on paper bags?',
+            a: 'Yes. Choose a 1-colour logo, full-colour print, or full colour with gold or silver foil.',
+         },
+         {
+            q: 'What is the minimum order for custom paper bags?',
+            a: '100 bags per design. Larger quantities lower the price per bag.',
+         },
+         {
+            q: 'Which paper bag size should I choose?',
+            a: 'Small suits jewellery, cosmetics and gifts, medium suits most shops and food, and large suits clothing and shoe boxes.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'packaging/specialty-boxes/luxury-perfume-box': {
+      title: 'Custom Perfume Boxes in Pakistan',
+      description:
+         'Luxury rigid perfume boxes made in Lahore: soft-touch, textured or leatherette wrap with foil, emboss and velvet or foam inserts. From 50 boxes.',
+      heading: 'Custom luxury perfume boxes',
+      paragraphs: [
+         'A perfume box is the first thing a customer touches, so it has to feel as premium as the scent inside. Joji Arts makes custom perfume boxes for attar and fragrance brands, perfume shops and gift sets across Pakistan.',
+         'Each box is a rigid presentation box made from 1.5–2.5 mm greyboard with hand-finished corners, wrapped in printed art paper, textured paper, soft-touch black or leatherette. Add foil stamping, emboss or deboss, and a card, foam or velvet and satin insert shaped to hold the bottle. The minimum order is 50 boxes, produced in 12–15 business days after proof approval.',
+         'For a lower-cost option, see [perfume sleeve cartons](/shop/packaging/folding-cartons/perfume-sleeve-carton). See also [magnetic closure boxes](/shop/packaging/rigid-boxes/magnetic-closure-box) and all our [rigid boxes](/shop/packaging/rigid-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'Can the insert be shaped to my perfume bottle?',
+            a: 'Yes. Send us the bottle size or a sample, and we will shape the foam, card or velvet insert to hold it securely.',
+         },
+         {
+            q: 'What is the minimum order for custom perfume boxes?',
+            a: '50 boxes per design, produced in 12–15 business days after you approve the proof.',
+         },
+         {
+            q: 'Rigid box or folding carton for perfume?',
+            a: 'A rigid box feels luxurious and is kept by the customer. A folding carton costs less and suits larger runs and retail shelves.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
    'food-packaging/food-boxes/custom-pizza-box': {
       title: 'Custom Pizza Boxes in Pakistan',
       description:
