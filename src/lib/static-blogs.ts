@@ -13,6 +13,137 @@ export type StaticBlogPost = {
 
 export const STATIC_BLOGS: StaticBlogPost[] = [
    {
+      slug: 'neon-sign-price-pakistan',
+      seoTitle: 'Neon Sign Board Price in Pakistan: What It Costs',
+      title: 'Neon sign board price in Pakistan: what decides the cost (and how to save)',
+      description:
+         'What decides the price of a custom neon sign board in Pakistan: size, text length, colours, backboard and installation, plus how to get an accurate quote.',
+      image: '/catalog/c/signage-displays/neon-signs.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-10T00:00:00.000Z',
+      updatedAt: '2026-12-10T00:00:00.000Z',
+      content: `"How much does a neon sign cost?" is the first question almost everyone asks. There is no single price, because every [custom neon sign](/shop/signage-displays/neon-signs) is made to order, but the cost comes down to a handful of choices. Once you know them, you can get exactly the sign you want without paying for things you don't need.
+
+## 1. Size
+
+Size has the biggest effect on price. Our neon signs run from **50 cm to 150 cm wide**. A bigger sign needs more neon flex, a bigger backboard and more build time. Measure the wall or window first: a sign that is too big for the space costs more and looks crowded.
+
+## 2. How much text or detail
+
+Neon is priced largely by the length of tube needed. A short word like "OPEN" or a simple logo uses far less neon than a long quote or a detailed logo with many lines. Shortening the text, or simplifying a logo, is the easiest way to bring the price down.
+
+## 3. Colours
+
+A single colour (hot pink, ice blue, warm white, purple and so on) is the most economical. Several colours in one sign, or **RGB colour-changing** neon, cost more because of extra channels and a controller.
+
+## 4. Backboard
+
+The backboard holds the neon. A clear rectangle is simple and affordable, a board **cut to the shape** of your text or logo looks cleaner, and black acrylic or free-standing stands add a little more.
+
+## 5. Indoor or outdoor, and installation
+
+Tell us where the sign will go. Placement affects how it is built and mounted, and installation on site is quoted separately from the sign itself.
+
+## What is always included
+
+Every Joji Arts neon sign is modern LED neon: safe, light and energy-efficient. It is **plug-and-play on a 12V adapter** and comes with a **2-year warranty**. You can order just one sign, and it is made in **7–10 business days** after you approve the mock-up.
+
+## How to get an accurate price
+
+Send us three things on WhatsApp (0315-6111181) or through the [quote form](/quote):
+
+- Your text or logo
+- The size you want (or the wall or window size)
+- The colour, and where the sign will hang
+
+We will send a mock-up and an exact price within one business day. For shop fronts, compare neon with [front lit sign boards](/shop/signage-displays/sign-boards/front-lit-sign-boards) and [3D letter signs](/shop/signage-displays/3d-raised-letter-signs), or see our guide to [sign board prices in Pakistan](/blog/sign-board-price-pakistan).`,
+   },
+   {
+      slug: 'sign-board-price-pakistan',
+      seoTitle: 'Sign Board Price in Pakistan: Acrylic, ACP & 3D',
+      title: 'Sign board price in Pakistan: acrylic, ACP, 3D and lit boards compared',
+      description:
+         'What a shop sign board costs in Pakistan depends on size, material, lighting and installation. Compare acrylic, ACP, 3D and lit boards before you get a quote.',
+      image: '/catalog/c/signage-displays/sign-boards.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-10T00:00:00.000Z',
+      updatedAt: '2026-12-10T00:00:00.000Z',
+      content: `Sign board prices vary a lot, from a simple printed board to a lit 3D letter sign, so a single "price per foot" rarely tells the whole story. Here is what actually decides the cost of a [shop sign board](/shop/signage-displays/sign-boards/shop-sign-boards) in Pakistan, so you can compare quotes fairly.
+
+## 1. Size
+
+Most sign boards are priced by area, so a wider or taller board costs more. Measure your shop front and decide how much of it the sign should cover. We make every board to your exact size, with a free layout mock-up before production.
+
+## 2. Material
+
+- **Flex and PVC** are the most economical, best for temporary signs and tight budgets.
+- **[ACP](/shop/signage-displays/sign-boards/acp-sign-boards)** (aluminium composite panel) is durable and weather-resistant, the best value for outdoor shop fronts.
+- **[Acrylic](/shop/signage-displays/sign-boards/acrylic-sign-boards)** has a glossy, premium look and costs more than ACP.
+- **[3D raised letters](/shop/signage-displays/3d-raised-letter-signs)** cost the most, because every letter is cut and built separately, but they stand out the most.
+
+Our guide to [acrylic vs ACP vs 3D sign boards](/blog/acrylic-vs-acp-vs-3d-sign-boards) compares them in detail.
+
+## 3. Lighting
+
+An unlit board is cheapest. **[Front lit boards](/shop/signage-displays/sign-boards/front-lit-sign-boards)** add lighting on the face and are a popular mid-range choice. **[Back lit boards](/shop/signage-displays/sign-boards/back-lit-sign-boards)** and lit 3D letters glow from inside and cost more, but keep your shop visible all night.
+
+## 4. Installation
+
+Height, access and wall type affect installation cost. You can choose delivery only, or delivery and installation by our team.
+
+## What you get with Joji Arts
+
+Every board is made to size in Lahore, with a free mock-up before production. Outdoor boards use weatherproof UV inks and carry a **warranty of up to 5 years**. Most boards are ready in **5–10 business days**, and you can order just one.
+
+## How to get an exact price
+
+Send a photo of your shop front, the size, your logo or shop name, and the style you like on WhatsApp (0315-6111181) or through the [quote form](/quote). We will reply with a mock-up and a fixed price. Want something eye-catching for the window too? See our [neon sign price guide](/blog/neon-sign-price-pakistan).`,
+   },
+   {
+      slug: 'acrylic-box-price-pakistan',
+      seoTitle: 'Acrylic Box Price in Pakistan: What Affects Cost',
+      title: 'Acrylic box price in Pakistan: what affects the cost of a custom acrylic box',
+      description:
+         'What decides the price of custom acrylic boxes in Pakistan: size, thickness, colour, lid, printing and quantity, plus how to get the best rate.',
+      image: '/catalog/c/acrylic-plastic-packaging/acrylic-boxes.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-10T00:00:00.000Z',
+      updatedAt: '2026-12-10T00:00:00.000Z',
+      content: `Acrylic boxes are popular for wedding favours, mithai, chocolates, perfumes and displays because they look premium and can be reused. Their price depends on a few clear choices. Here is what affects the cost of a [custom acrylic box](/shop/acrylic-plastic-packaging/acrylic-boxes) in Pakistan.
+
+## 1. Size
+
+Acrylic is priced by the amount of sheet used, so larger boxes cost more. Tell us what goes inside and we will size the box to fit, without wasted space.
+
+## 2. Thickness
+
+We cut boxes from cast acrylic in **2, 3 or 5 mm**. 2 mm suits small favour and sweet boxes, 3 mm suits most gift and display boxes, and 5 mm gives the most rigid, luxurious feel for large display cases. Thicker acrylic costs more.
+
+## 3. Colour and finish
+
+**Crystal clear** is the most common choice. Frosted, coloured and **mirror gold or silver** acrylic cost a little more but make a striking gift.
+
+## 4. Lid and style
+
+A simple lift-off lid is the most economical. [Magnetic lids](/shop/acrylic-plastic-packaging/acrylic-boxes/magnetic-acrylic-boxes) and special shapes add cost.
+
+## 5. Branding
+
+Plain boxes cost least. Adding a logo, a couple's names or a pattern with **UV printing** or **laser engraving** adds a small cost per box and makes it far more personal.
+
+## 6. Quantity
+
+Because every box is laser-cut to order, our minimum is just **10 boxes**, and the price per box drops as the quantity goes up. Boxes are made in **7–10 business days** after proof approval.
+
+## How to get the best price
+
+- Choose 2 or 3 mm unless you need a heavy display case
+- Keep one design and size across the order
+- Order the full quantity at once instead of in small batches
+
+Send your size, quantity and design on WhatsApp (0315-6111181) or through the [quote form](/quote) for an exact price. Browse [acrylic gift boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/acrylic-gift-boxes), [acrylic display boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/acrylic-display-boxes) and [acrylic sweet boxes](/shop/acrylic-plastic-packaging/acrylic-boxes/acrylic-sweet-boxes), or compare with lower-cost [PVC boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pvc-boxes).`,
+   },
+   {
       slug: 'acrylic-vs-acp-vs-3d-sign-boards',
       seoTitle: 'Acrylic vs ACP vs 3D Sign Boards: Which Is Best?',
       title: 'Acrylic, ACP or 3D letters: choosing the right sign board for your shop',

@@ -8,7 +8,7 @@ const config = {
       (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : '') ||
       'https://jojiarts.com',
    description:
-      'Custom packaging, printed boxes, business cards, labels, acrylic boxes and signage in Lahore — designed, printed and delivered across Pakistan by Joji Arts.',
+      'Joji Arts is a packaging company and printing shop in Lahore: custom boxes, bags, business cards, labels, acrylic boxes and signage, delivered across Pakistan.',
    /** Customer support inbox (shown across the site, used for mailto: links) */
    email: 'support@jojiarts.com',
    /** Main business inbox (footer, structured data) */
