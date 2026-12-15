@@ -708,6 +708,34 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
 
+   'labels-stickers/stickers': {
+      title: 'Custom Stickers Printing in Pakistan',
+      description:
+         'Custom sticker printing in Lahore: die-cut, circle, vinyl, holographic and clear stickers, waterproof and cut to any shape. From 250, delivered nationwide.',
+      heading: 'Custom sticker printing in Lahore',
+      paragraphs: [
+         'Custom stickers put your logo on packaging, bags, bottles, laptops and giveaways for very little cost per piece. Joji Arts prints stickers in Lahore for small businesses, online stores, cafés, events and brands across Pakistan.',
+         'Choose [die-cut stickers](/shop/labels-stickers/stickers/die-cut-stickers) cut to the shape of your design, [circle stickers](/shop/labels-stickers/stickers/circle-stickers), [vinyl stickers](/shop/labels-stickers/stickers/vinyl-stickers), [holographic stickers](/shop/labels-stickers/stickers/holographic-stickers), [package closure seals](/shop/labels-stickers/stickers/package-closure-seals), [sticker sheets](/shop/labels-stickers/stickers/sticker-sheets) or [window decals](/shop/labels-stickers/stickers/window-decals). Stickers are printed on gloss, matte, clear or holographic vinyl that is waterproof, UV-resistant and dishwasher-safe, in 5, 7.5 or 10 cm sizes or custom. The minimum order is 250 stickers, printed in 4–6 business days after proof approval.',
+         'For jars, bottles and product packaging, see [product labels](/shop/labels-stickers/product-labels) and [roll labels](/shop/labels-stickers/product-labels/roll-labels). Our guide on [custom stickers for small businesses](/blog/custom-stickers-small-business) has ideas for using them.',
+      ],
+      faqs: [
+         {
+            q: 'Are your vinyl stickers waterproof?',
+            a: 'Yes. Vinyl stickers are waterproof, UV-resistant and dishwasher-safe, so they suit bottles, laptops, outdoor use and packaging.',
+         },
+         {
+            q: 'Can stickers be cut to a custom shape?',
+            a: 'Yes. Die-cut stickers are cut to the exact outline of your design, or choose circles, squares or kiss-cut sheets.',
+         },
+         {
+            q: 'What is the minimum order for custom stickers?',
+            a: '250 stickers per design, printed in 4–6 business days after you approve the proof.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
    'food-packaging/food-boxes/custom-pizza-box': {
       title: 'Custom Pizza Boxes in Pakistan',
       description:
@@ -824,9 +852,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
    'packaging/corrugated-boxes': {
-      title: 'Custom Corrugated Boxes in Pakistan',
+      title: 'Corrugated & Cardboard Boxes in Lahore',
       description:
-         'Printed corrugated shipping boxes in Pakistan: single and double-wall cartons in white or kraft, made to your size. From 100 boxes, printed in Lahore.',
+         'Custom corrugated and cardboard boxes in Lahore: single and double-wall shipping cartons in white or kraft, plain or printed. From 100 boxes, made to size.',
       heading: 'Custom corrugated boxes for shipping and storage',
       paragraphs: [
          'Corrugated boxes are the workhorse of packaging: strong, light and recyclable. Joji Arts makes [corrugated shipping boxes](/shop/packaging/corrugated-boxes/corrugated-shipping-box), [heavy-duty double-wall boxes](/shop/packaging/corrugated-boxes/heavy-duty-double-wall-box), cube shipping boxes, [printed corrugated boxes](/shop/packaging/corrugated-boxes/printed-corrugated-box), tray-and-lid boxes, moving and storage boxes, and slim [E-flute retail boxes](/shop/packaging/corrugated-boxes/e-flute-retail-box).',
@@ -1087,9 +1115,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'signage-displays/neon-signs': {
-      title: 'Custom Neon Signs in Lahore',
+      title: 'Neon Signs & Neon Sign Boards in Lahore',
       description:
-         'Custom LED neon signs in Lahore: your logo, name or quote in any colour, 50–150 cm wide, plug-and-play with a 2-year warranty. Delivered across Pakistan.',
+         'Custom LED neon signs and neon sign boards in Lahore: your logo, name or quote in any colour, 50–150 cm wide, with a 2-year warranty. Delivered nationwide.',
       heading: 'Custom LED neon signs made in Lahore',
       paragraphs: [
          'Neon signs make shops, cafés, salons, offices and events instantly recognisable, and they look great in photos. Joji Arts makes [custom neon signs](/shop/signage-displays/neon-signs/custom-neon-signs), [neon logo signs](/shop/signage-displays/neon-signs/neon-logo-signs), [neon name signs](/shop/signage-displays/neon-signs/neon-name-signs) for weddings and bedrooms, neon quotes and wall signs, all with modern [LED neon](/shop/signage-displays/neon-signs/led-neon-signs) that is safe, light and energy-efficient.',
