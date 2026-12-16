@@ -744,7 +744,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'The right rack makes products easy to find and hard to ignore. Joji Arts designs and fabricates custom display racks and shop racks in Lahore for cosmetics and beauty brands, pharmacies, supermarkets and grocery stores, mobile accessory shops, snack and beverage brands, and malls across Pakistan.',
          'Choose from [cosmetic and beauty racks](/shop/display-racks/cosmetic-beauty-racks), [floor-standing racks and gondolas](/shop/display-racks/floor-standing-racks), [countertop racks](/shop/display-racks/countertop-racks) for tills and checkouts, and [wall-mounted racks](/shop/display-racks/wall-mounted-racks) including slatwall, pegboard and shelving. Every rack is designed around your products and brand, built in powder-coated metal, MDF or acrylic, and branded with a printed or LED-lit header and side panels.',
-         'We handle design, fabrication and delivery, and most racks are ready in 2–4 weeks from design approval. Each rack is quoted to your size, shelf layout and branding. For cardboard point-of-sale units, see [display boxes](/shop/retail-packaging/display-boxes).',
+         'We handle design, fabrication and delivery, and most racks are ready in 2–4 weeks from design approval. Each rack is quoted to your size, shelf layout and branding (see our [display rack price guide](/blog/display-rack-price-pakistan)). For cardboard point-of-sale units, see [display boxes](/shop/retail-packaging/display-boxes).',
       ],
       faqs: [
          {
@@ -965,7 +965,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'A branded cup travels with your customer and advertises your café with every sip. Joji Arts prints custom paper cups for coffee shops, tea stalls, restaurants, juice bars, offices and events across Pakistan.',
          'Choose [hot paper cups](/shop/food-packaging/cups/hot-paper-cup), [double-wall coffee cups](/shop/food-packaging/cups/double-wall-coffee-cup), [cold paper cups](/shop/food-packaging/cups/cold-paper-cup), [clear PET smoothie cups](/shop/food-packaging/cups/clear-pet-smoothie-cup), [ice cream cups](/shop/food-packaging/cups/ice-cream-cup) or [cup sleeves](/shop/food-packaging/cups/cup-sleeves). Cups are made from 230–300 gsm cupstock with a PE, PLA or water-based lining, in 8, 12, 16 or 20 oz, single, double or ripple wall, with full-wrap 360° printing and matching white or black lids.',
-         'The minimum order is 500 cups, produced in 10–14 business days after proof approval. Complete your takeaway set with [drink carriers](/shop/food-packaging/food-accessories) and [takeaway bags](/shop/food-packaging/food-bags).',
+         'The minimum order is 500 cups, produced in 10–14 business days after proof approval. Read our [paper cup price guide](/blog/paper-cup-price-pakistan), and complete your takeaway set with [drink carriers](/shop/food-packaging/food-accessories) and [takeaway bags](/shop/food-packaging/food-bags).',
       ],
       faqs: [
          {
@@ -1021,7 +1021,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'A sturdy, branded burger box keeps the burger hot and intact and makes your brand part of every delivery photo. Joji Arts prints custom burger boxes in Lahore for restaurants, fast-food outlets, food trucks and cloud kitchens across Pakistan.',
          'Boxes are made from FDA-grade white or kraft food board with a water-based barrier, or a grease-resistant coating for juicy burgers, and printed with a 1-colour logo, 2 colours or full colour using food-safe, odour-free inks. Compostable options are available. The minimum order is 100 boxes, produced in 6–9 business days after proof approval.',
-         'For meal deals, see the [large combo burger box](/shop/food-packaging/food-boxes/large-combo-burger-box) and [fries and nugget cartons](/shop/food-packaging/food-boxes/fries-and-nugget-carton). Complete the order with [takeaway bags](/shop/food-packaging/food-bags) and [printed cups](/shop/food-packaging/cups), or see all our [food boxes](/shop/food-packaging/food-boxes).',
+         'For meal deals, see the [large combo burger box](/shop/food-packaging/food-boxes/large-combo-burger-box) and [fries and nugget cartons](/shop/food-packaging/food-boxes/fries-and-nugget-carton). Complete the order with [takeaway bags](/shop/food-packaging/food-bags) and [printed cups](/shop/food-packaging/cups), see our [burger box price guide](/blog/burger-box-price-pakistan), or see all our [food boxes](/shop/food-packaging/food-boxes).',
       ],
       faqs: [
          {
@@ -1160,7 +1160,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'A printed shopping bag is advertising that customers carry for you. Joji Arts makes custom paper bags and shopping bags in Lahore for clothing brands, boutiques, jewellers, bakeries, pharmacies and events across Pakistan.',
          'Choose [paper shopping bags](/shop/bags/paper-bags/paper-shopping-bag), [luxury shopper bags](/shop/bags/paper-bags/luxury-shopper-bag), [laminated paper bags](/shop/bags/paper-bags/laminated-paper-bag), [rope-handle gift bags](/shop/bags/paper-bags/rope-handle-gift-bag), [white paper bags](/shop/bags/paper-bags/white-paper-bag) or [boutique ribbon bags](/shop/bags/paper-bags/boutique-ribbon-bag). Bags are made from 120–250 gsm paper with a gusset and reinforced handles, in small, medium or large, with twisted paper, flat paper, cotton rope or satin ribbon handles, printed with a 1-colour logo, full colour or full colour with foil.',
-         'The minimum order is 100 bags, made in 10–14 business days after proof approval. For a natural look, see [kraft paper bags](/shop/bags/kraft-bags), or for reusable bags see [canvas tote bags](/shop/bags/fabric-bags/canvas-tote-bag).',
+         'The minimum order is 100 bags, made in 10–14 business days after proof approval. See our [paper bag price guide](/blog/paper-bag-price-pakistan). For a natural look, see [kraft paper bags](/shop/bags/kraft-bags), or for reusable bags see [canvas tote bags](/shop/bags/fabric-bags/canvas-tote-bag).',
       ],
       faqs: [
          {
@@ -1202,6 +1202,118 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
          {
             q: 'Twisted or flat handles?',
             a: 'Twisted paper handles are strong and comfortable for shopping. Flat handles are economical and suit takeaway and grocery bags.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'display-racks/floor-standing-racks/pharmacy-display-rack': {
+      title: 'Pharmacy Display Racks in Lahore',
+      description:
+         'Custom pharmacy racks in Lahore: medicine and OTC display racks in powder-coated metal, MDF or acrylic, with your branding. Design, build and delivery.',
+      heading: 'Custom pharmacy display racks',
+      paragraphs: [
+         'Clean, well-organised shelves help customers find medicines, vitamins and personal care products, and help your staff serve faster. Joji Arts designs and builds pharmacy racks in Lahore for independent pharmacies, pharmacy chains and healthcare brands placing products in stores across Pakistan.',
+         'Every rack is designed around your space and the products you stock: OTC medicines, supplements, baby care, skincare or medical devices. Racks are built in powder-coated metal, MDF or acrylic, and can carry a printed or LED-lit header with your pharmacy name or brand.',
+         'We handle design, fabrication and delivery, usually in 2–4 weeks from design approval. See also [countertop racks](/shop/display-racks/countertop-racks) for the counter, [wall shelving](/shop/display-racks/wall-mounted-racks/wall-shelving-unit) and our [display rack price guide](/blog/display-rack-price-pakistan).',
+      ],
+      faqs: [
+         {
+            q: 'Can you design racks for my pharmacy space?',
+            a: 'Yes. Send us your shop measurements and a photo, and we design the racks to fit your walls, aisles and counter.',
+         },
+         {
+            q: 'Can the rack carry my pharmacy name?',
+            a: 'Yes. Add a printed or LED-lit header and branded side panels.',
+         },
+         {
+            q: 'How long does it take?',
+            a: 'Most racks are ready in 2–4 weeks from design approval, including fabrication, branding and delivery.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'display-racks/floor-standing-racks/supermarket-gondola-shelving': {
+      title: 'Supermarket Racks & Gondola Shelving',
+      description:
+         'Supermarket and grocery store racks in Lahore: gondola shelving in powder-coated metal with branded headers, designed for your store layout.',
+      heading: 'Supermarket and grocery store gondola shelving',
+      paragraphs: [
+         'Gondola shelving is the backbone of a supermarket: double-sided units in the centre of the store and single-sided units along the walls. Joji Arts builds supermarket and grocery store racks in Lahore for marts, general stores and brands that need branded units in retail outlets.',
+         'Gondolas are designed for your store layout and the products you stock, built in strong powder-coated metal, with MDF or acrylic parts where needed, and can carry a printed or lit header for sections or brands.',
+         'We design, fabricate and deliver, usually in 2–4 weeks from design approval. For impulse items, add [checkout counter racks](/shop/display-racks/countertop-racks/checkout-counter-rack) and [snack and beverage racks](/shop/display-racks/floor-standing-racks/snack-and-beverage-rack), and read our [display rack price guide](/blog/display-rack-price-pakistan).',
+      ],
+      faqs: [
+         {
+            q: 'Can you plan racks for a whole store?',
+            a: 'Yes. Send us the store layout or measurements and the product sections you need, and we will design the gondolas and wall units together.',
+         },
+         {
+            q: 'How is the price of supermarket racks worked out?',
+            a: 'It depends on the number of units, height, shelves, material and branding. Every project gets a fixed quote.',
+         },
+         {
+            q: 'How long does it take?',
+            a: 'Most racks are ready in 2–4 weeks from design approval, including fabrication, branding and delivery.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'display-racks/cosmetic-beauty-racks/makeup-display-stand': {
+      title: 'Makeup Display Stands & Cosmetic Racks',
+      description:
+         'Custom makeup display stands and cosmetic racks for shops and counters in Lahore: acrylic, MDF or metal, with lit headers and your brand.',
+      heading: 'Custom makeup display stands',
+      paragraphs: [
+         'A makeup stand shows every shade at a glance and turns testers into sales. Joji Arts designs makeup display stands and cosmetic racks for beauty brands, cosmetic shops, salons and pharmacy beauty counters.',
+         'Each stand is designed around your product range, with slots and trays sized to lipsticks, foundations, palettes or brushes. Stands are built in acrylic, MDF or powder-coated metal and branded with a printed or LED-lit header.',
+         'We design, fabricate and deliver, usually in 2–4 weeks from design approval. See all [cosmetic and beauty racks](/shop/display-racks/cosmetic-beauty-racks), including [nail polish racks](/shop/display-racks/cosmetic-beauty-racks/nail-polish-display-rack) and [lit beauty gondolas](/shop/display-racks/cosmetic-beauty-racks/lit-header-beauty-gondola).',
+      ],
+      faqs: [
+         {
+            q: 'Can you make slots for my exact products?',
+            a: 'Yes. Send us your product sizes and range, and we size the slots and trays to fit.',
+         },
+         {
+            q: 'Can the stand be lit?',
+            a: 'Yes. An LED-lit header makes your logo and products stand out.',
+         },
+         {
+            q: 'How long does it take?',
+            a: 'Most racks are ready in 2–4 weeks from design approval, including fabrication, branding and delivery.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'display-racks/wall-mounted-racks/slatwall-display-panel': {
+      title: 'Slatwall Display Panels in Lahore',
+      description:
+         'Custom slatwall display panels in Lahore for shops: wall panels with shelves, hooks and baskets for mobile accessories, clothing and retail.',
+      heading: 'Slatwall display panels for shops',
+      paragraphs: [
+         'Slatwall turns a plain wall into flexible selling space. Shelves, hooks and baskets slot into the grooves and move whenever your stock changes. It is popular in mobile accessory shops, clothing stores, hardware shops and showrooms.',
+         'Panels are made to your wall size, with branding on headers or panels, and paired with the shelves, hooks or baskets you need.',
+         'Most wall racks are ready in 2–4 weeks from design approval. Compare with [pegboard displays](/shop/display-racks/wall-mounted-racks/pegboard-display) and [wall shelving units](/shop/display-racks/wall-mounted-racks/wall-shelving-unit), or read our [display rack price guide](/blog/display-rack-price-pakistan).',
+      ],
+      faqs: [
+         {
+            q: 'Slatwall or pegboard?',
+            a: 'Slatwall looks more finished and holds shelves and baskets as well as hooks. Pegboard is economical for hanging products on hooks.',
+         },
+         {
+            q: 'Can you make it to my wall size?',
+            a: 'Yes. Send us your wall measurements and the products you sell.',
+         },
+         {
+            q: 'How long does it take?',
+            a: 'Most racks are ready in 2–4 weeks from design approval, including fabrication, branding and delivery.',
          },
          ORDERING,
          DELIVERY,
@@ -1536,7 +1648,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'A good business card, or visiting card as most people in Pakistan call it, is still the quickest way to leave a lasting impression. Joji Arts prints [standard business cards](/shop/printing/business-cards/standard-business-cards), [premium matte cards](/shop/printing/business-cards/premium-matte-business-cards), [spot UV cards](/shop/printing/business-cards/spot-uv-business-cards), [foil business cards](/shop/printing/business-cards/foil-business-cards), recycled [kraft business cards](/shop/printing/business-cards/kraft-business-cards) and rounded-corner cards.',
          'Choose 350 gsm silk, 400 gsm matte or thick 600 gsm luxe paper, or recycled kraft, printed on one or both sides at the standard 85 × 55 mm size. Finish with matte, gloss, soft-touch or spot UV, with square or rounded corners. Cards start from 100 and are printed in 3–5 business days, with a free design check and Pantone-accurate colour.',
-         'Pick up from our studio at Lakshmi Chowk, Lahore, or have your cards delivered anywhere in Pakistan. Matching [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes) and [flyers](/shop/printing/flyers) are available in the same style.',
+         'Pick up from our studio at Lakshmi Chowk, Lahore, or have your cards delivered anywhere in Pakistan. Matching [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes) and [flyers](/shop/printing/flyers) are available in the same style. See our [visiting card price guide](/blog/visiting-card-price-pakistan).',
       ],
       faqs: [
          {
