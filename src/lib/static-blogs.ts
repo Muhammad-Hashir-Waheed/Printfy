@@ -13,6 +13,254 @@ export type StaticBlogPost = {
 
 export const STATIC_BLOGS: StaticBlogPost[] = [
    {
+      slug: 'visiting-card-price-pakistan',
+      seoTitle: 'Visiting Card Price in Pakistan: What It Costs',
+      title: 'Visiting card price in Pakistan: what decides the cost of business cards',
+      description:
+         'What decides visiting card and business card prices in Pakistan: quantity, card stock, finish, sides and foil or spot UV, plus how to get the best rate.',
+      image: '/catalog/c/printing/business-cards.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-16T00:00:00.000Z',
+      updatedAt: '2026-12-16T00:00:00.000Z',
+      content: `Visiting cards are one of the cheapest ways to promote a business, but prices vary a lot from shop to shop. The difference almost always comes from five choices. Once you know them, you can get [premium visiting cards](/shop/printing/business-cards) without overpaying.
+
+## 1. Quantity
+
+Printing has setup costs, so the price **per card** drops sharply as the quantity rises. Our cards start from **100 per design**, but 500 or 1,000 cards usually cost only a little more in total. If your details won't change soon, ordering more is the best value.
+
+## 2. Card stock
+
+- **350 gsm silk**: the everyday standard, smooth and sturdy
+- **400 gsm matte**: thicker, with a modern, non-shiny feel
+- **600 gsm luxe**: very thick and premium, and noticeably heavier in the hand
+- **Recycled kraft**: natural brown look for eco and craft brands
+
+Thicker stock costs more, but it is the single biggest upgrade in how a card feels.
+
+## 3. One side or both
+
+Printing on both sides costs slightly more than one side. It is worth it if you want your logo on the back, a QR code, or details in both English and Urdu.
+
+## 4. Finish
+
+Matte and gloss are economical. **Soft-touch** lamination feels velvety and premium. **Spot UV** adds a glossy highlight to your logo, and **foil** (gold, silver or rose gold) adds shine. Each special finish adds to the price, so use one well rather than all of them at once.
+
+## 5. Corners and extras
+
+Square corners are standard. Rounded corners add a small cost and give a softer, modern look.
+
+## Typical choices
+
+- **Lowest cost, clean look:** [Standard cards](/shop/printing/business-cards/standard-business-cards), 350 gsm
+- **Modern and professional:** [Premium matte cards](/shop/printing/business-cards/premium-matte-business-cards)
+- **Logo that stands out:** [Spot UV cards](/shop/printing/business-cards/spot-uv-business-cards)
+- **Luxury brand:** [Foil cards](/shop/printing/business-cards/foil-business-cards) on 600 gsm
+- **Eco brand:** [Kraft cards](/shop/printing/business-cards/kraft-business-cards)
+
+## Turnaround
+
+Cards are printed in **3–5 business days** after you approve the proof. You can pick them up at our studio at Lakshmi Chowk, Lahore, or get them delivered anywhere in Pakistan. Every order includes a free design check.
+
+## How to get an exact price
+
+Send us your card details, quantity and preferred finish on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day. Matching [letterheads](/shop/printing/letterheads) and [envelopes](/shop/printing/envelopes) are available in the same style.`,
+   },
+   {
+      slug: 'display-rack-price-pakistan',
+      seoTitle: 'Display Rack Price in Pakistan: Shop Racks Guide',
+      title: 'Display rack price in Pakistan: what shop, pharmacy and supermarket racks cost',
+      description:
+         'What decides the price of display racks and shop racks in Pakistan: size, shelves, metal, MDF or acrylic, lit headers and branding. Get an exact quote.',
+      image: '/catalog/c/display-racks/floor-standing-racks.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-16T00:00:00.000Z',
+      updatedAt: '2026-12-16T00:00:00.000Z',
+      content: `Whether you run a pharmacy, a supermarket, a cosmetics counter or a mobile shop, racks decide how much stock you can show and how easily customers find it. Custom [display racks](/shop/display-racks) are quoted per project, and the price comes down to the choices below.
+
+## 1. Type and size
+
+A small [countertop stand](/shop/display-racks/countertop-racks) costs far less than a full [floor-standing rack or gondola](/shop/display-racks/floor-standing-racks). Height, width, depth and the number of units are the biggest cost drivers. Measure your space first and decide how many racks you really need.
+
+## 2. Number of shelves and fittings
+
+More shelves, hooks, dividers, baskets or trays mean more material and labour. [Pharmacy racks](/shop/display-racks/floor-standing-racks/pharmacy-display-rack) and [supermarket gondolas](/shop/display-racks/floor-standing-racks/supermarket-gondola-shelving) usually need several adjustable shelves. [Slatwall](/shop/display-racks/wall-mounted-racks/slatwall-display-panel) and [pegboard](/shop/display-racks/wall-mounted-racks/pegboard-display) panels need hooks.
+
+## 3. Material
+
+- **Powder-coated metal**: strong, durable and best for heavy stock
+- **MDF**: a warm, finished retail look, often used for branded units
+- **Acrylic**: clean and premium, ideal for [cosmetic racks](/shop/display-racks/cosmetic-beauty-racks) and counter displays
+
+Many racks combine materials, such as a metal frame with MDF or acrylic shelves.
+
+## 4. Branding and lighting
+
+A printed header with your logo is the economical option. An **LED-lit header** costs more but stands out in a busy shop, which is why beauty brands often use it. Branded side panels add a little more.
+
+## 5. Quantity
+
+Brands placing the same rack in many outlets get a lower price per rack than a one-off unit.
+
+## Cardboard or permanent rack?
+
+For short promotions, cardboard [display boxes](/shop/retail-packaging/display-boxes) cost much less, start from 25 units and ship flat. For long-term use, metal, MDF or acrylic racks last for years.
+
+## Timeline
+
+We design, fabricate and deliver. Most racks are ready in **2–4 weeks** from design approval.
+
+## How to get an exact price
+
+Send us your space measurements, the products you sell, a photo of the shop if possible and your logo on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day.`,
+   },
+   {
+      slug: 'paper-cup-price-pakistan',
+      seoTitle: 'Paper Cup Price in Pakistan: Printed Cups Guide',
+      title: 'Paper cup price in Pakistan: what printed coffee and tea cups cost',
+      description:
+         'What decides printed paper cup prices in Pakistan: cup size, single or double wall, print, lining, lids and quantity. Custom cups from 500 pieces.',
+      image: '/catalog/c/food-packaging/cups.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-16T00:00:00.000Z',
+      updatedAt: '2026-12-16T00:00:00.000Z',
+      content: `A branded cup is advertising that travels with your customer. If you run a café, tea stall, juice bar or office, these are the choices that decide what your [printed paper cups](/shop/food-packaging/cups) cost.
+
+## 1. Quantity
+
+Custom cups start from **500 pieces per design**. Printing has setup costs, so the price per cup falls as the quantity grows. Most cafés save by ordering a few months' stock at once.
+
+## 2. Size
+
+We make **8, 12, 16 and 20 oz** cups. Bigger cups use more cupstock, so they cost slightly more per piece. Many cafés print one design across two or three sizes.
+
+## 3. Single, double or ripple wall
+
+- **Single wall**: the most economical, for cold drinks and quick tea
+- **Double wall**: an insulating layer, so hot coffee is comfortable to hold without a sleeve
+- **Ripple wall**: textured outer wall, the best grip and insulation
+
+Double and ripple wall cost more, but they can save you buying [cup sleeves](/shop/food-packaging/cups/cup-sleeves).
+
+## 4. Print
+
+Cups are printed with **full-wrap 360° printing**, so your design can run all the way around.
+
+## 5. Lining and lids
+
+Choose a **PE** lining, a plant-based **PLA** lining or a water-based (aqueous) lining. PLA and aqueous linings are greener options and usually cost a little more. Matching **white or black lids** are available, or order cups only.
+
+## Which cup to choose
+
+- **Tea and coffee:** [Hot paper cups](/shop/food-packaging/cups/hot-paper-cup) or [double-wall coffee cups](/shop/food-packaging/cups/double-wall-coffee-cup)
+- **Cold drinks and juices:** [Cold paper cups](/shop/food-packaging/cups/cold-paper-cup)
+- **Smoothies and iced coffee:** [Clear PET cups](/shop/food-packaging/cups/clear-pet-smoothie-cup)
+- **Ice cream and desserts:** [Ice cream cups](/shop/food-packaging/cups/ice-cream-cup)
+
+## Turnaround
+
+Printed cups are produced in **10–14 business days** after proof approval, and we deliver across Pakistan.
+
+## How to get an exact price
+
+Send us your logo, cup size, wall type, lid choice and quantity on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day. Complete the order with [takeaway bags](/shop/food-packaging/food-bags).`,
+   },
+   {
+      slug: 'burger-box-price-pakistan',
+      seoTitle: 'Burger Box Price in Pakistan: Custom Boxes Guide',
+      title: 'Burger box price in Pakistan: what custom printed burger and fries boxes cost',
+      description:
+         'What decides custom burger box and fries box prices in Pakistan: size, food board, grease resistance, print colours and quantity. From 100 boxes.',
+      image: '/catalog/c/food-packaging/food-boxes.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-16T00:00:00.000Z',
+      updatedAt: '2026-12-16T00:00:00.000Z',
+      content: `For a burger joint or cloud kitchen, the box is part of the meal: it keeps the burger intact and puts your brand in every delivery photo. These are the choices that decide what [custom burger boxes](/shop/food-packaging/food-boxes/branded-burger-box) cost.
+
+## 1. Quantity
+
+Custom burger boxes start from **100 boxes per design**. The price per box drops quickly as quantities rise, so restaurants with steady sales save by ordering larger runs.
+
+## 2. Size
+
+A single burger box uses less board than a [large combo box](/shop/food-packaging/food-boxes/large-combo-burger-box) that holds a burger, fries and a drink. Tell us your burger size and we will suggest the right box.
+
+## 3. Board
+
+- **White food board**: bright and clean, so colours print best
+- **Kraft food board**: natural brown look, popular for gourmet and organic brands
+- **Grease-resistant coated board**: for juicy, saucy burgers and fried food
+
+All our food boxes use **FDA-grade food board with a water-based barrier** and food-safe, odour-free inks. Compostable options are also available.
+
+## 4. Print colours
+
+A **1-colour logo** is the most economical choice. **2 colours** or **full colour** cost more. A bold single-colour logo on kraft board looks premium and keeps the cost low.
+
+## 5. Matching items
+
+Ordering [fries and nugget cartons](/shop/food-packaging/food-boxes/fries-and-nugget-carton), [takeaway bags](/shop/food-packaging/food-bags) and [printed cups](/shop/food-packaging/cups) in the same design gives a complete branded order.
+
+## Turnaround
+
+Burger boxes are produced in **6–9 business days** after proof approval, and we deliver across Pakistan.
+
+## How to get an exact price
+
+Send us your logo, burger size, board choice and quantity on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day. For pizza, see our guide to [custom pizza boxes](/blog/custom-pizza-boxes-pakistan).`,
+   },
+   {
+      slug: 'paper-bag-price-pakistan',
+      seoTitle: 'Paper Bag Price in Pakistan: Shopping Bags Guide',
+      title: 'Paper bag price in Pakistan: what printed shopping bags cost',
+      description:
+         'What decides printed paper bag and shopping bag prices in Pakistan: size, paper weight, handles, print, foil and quantity. Custom bags from 100.',
+      image: '/catalog/c/bags/paper-bags.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-16T00:00:00.000Z',
+      updatedAt: '2026-12-16T00:00:00.000Z',
+      content: `A printed shopping bag is advertising that your customers carry around the city. Clothing brands, boutiques, jewellers, bakeries and pharmacies all use them, and the cost depends on the choices below.
+
+## 1. Quantity
+
+Custom bags start from **100 bags per design**. Like all printing, the price per bag falls as the quantity grows.
+
+## 2. Size
+
+Small, medium and large bags use different amounts of paper. Choose the size your products need: a large bag for a small item costs more and looks empty.
+
+## 3. Paper
+
+Bags are made from **120–250 gsm** paper. Lighter paper suits takeaway and pharmacy bags. Heavier paper feels sturdy and premium for clothing and gifts. Choose white, coloured, [kraft](/shop/bags/kraft-bags) or [laminated](/shop/bags/paper-bags/laminated-paper-bag) paper.
+
+## 4. Handles
+
+- **Flat paper handles**: the most economical
+- **Twisted paper handles**: strong and comfortable
+- **Cotton rope handles**: premium boutique look
+- **Satin ribbon handles**: luxury and gift bags
+
+All handles are reinforced, and the bags are gusseted so they stand up and hold more.
+
+## 5. Print and foil
+
+A **1-colour logo** is the most economical. **Full colour** suits photos and patterns, and **full colour with foil** gives the most premium finish.
+
+## Which bag to choose
+
+- **Clothing and boutiques:** [Luxury shopper bags](/shop/bags/paper-bags/luxury-shopper-bag) or [boutique ribbon bags](/shop/bags/paper-bags/boutique-ribbon-bag)
+- **Gifts:** [Rope-handle gift bags](/shop/bags/paper-bags/rope-handle-gift-bag)
+- **Bakery, café or takeaway:** [Kraft bags](/shop/bags/kraft-bags) or [food bags](/shop/food-packaging/food-bags)
+- **Everyday retail:** [Paper shopping bags](/shop/bags/paper-bags/paper-shopping-bag)
+
+## Turnaround
+
+Printed bags are made in **10–14 business days** after proof approval and delivered across Pakistan.
+
+## How to get an exact price
+
+Send us your logo, bag size, handle type and quantity on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day. For reusable bags, see [canvas tote bags](/shop/bags/fabric-bags/canvas-tote-bag).`,
+   },
+   {
       slug: 'neon-sign-price-pakistan',
       seoTitle: 'Neon Sign Board Price in Pakistan: What It Costs',
       title: 'Neon sign board price in Pakistan: what decides the cost (and how to save)',
