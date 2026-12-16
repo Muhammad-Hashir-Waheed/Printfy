@@ -1,17 +1,21 @@
 import { ChevronRight } from 'lucide-react'
 import Link from 'next/link'
 
+import config from '@/config/site'
+
 export type Crumb = { href?: string; label: string }
 
 export function Breadcrumbs({ items, inverted }: { items: Crumb[]; inverted?: boolean }) {
    const jsonLd = {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
-      itemListElement: items.map((item, i) => ({
+      // Google needs absolute URLs in `item`; Home is shown visually, so include it as position 1
+      itemListElement: [{ label: 'Home', href: '/' } as Crumb, ...items].map((item, i, all) => ({
          '@type': 'ListItem',
          position: i + 1,
          name: item.label,
-         item: item.href,
+         // the last crumb is the current page and may omit `item`
+         ...(item.href && i < all.length - 1 ? { item: new URL(item.href, config.url).toString() } : {}),
       })),
    }
 
