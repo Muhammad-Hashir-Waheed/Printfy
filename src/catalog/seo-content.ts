@@ -1320,6 +1320,146 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
 
+   'printing/envelopes': {
+      title: 'Envelope Printing in Lahore',
+      description:
+         'Custom printed envelopes in Lahore: DL, C5 and C4, window, kraft and invitation envelopes with your logo. Peel and seal or gummed. From 100 envelopes.',
+      heading: 'Custom printed envelopes',
+      paragraphs: [
+         'A printed envelope makes every invoice, cheque, offer letter and invitation look professional before it is even opened. Joji Arts prints envelopes in Lahore for companies, banks, schools, clinics, law firms and wedding planners.',
+         'Choose [DL envelopes](/shop/printing/envelopes/dl-envelopes), [C5 envelopes](/shop/printing/envelopes/c5-envelopes), [C4 document envelopes](/shop/printing/envelopes/c4-document-envelopes), [window envelopes](/shop/printing/envelopes/window-envelopes), [kraft envelopes](/shop/printing/envelopes/kraft-envelopes) or [invitation envelopes](/shop/printing/envelopes/invitation-envelopes). Envelopes are made on 100 gsm white, 120 gsm premium or kraft paper with a peel and seal or gummed closure, printed with a front logo, front and flap, or full colour inside.',
+         'The minimum order is 100 envelopes, printed in 4–6 business days after proof approval. Match them with [letterheads](/shop/printing/letterheads) and [visiting cards](/shop/printing/business-cards) for a complete stationery set.',
+      ],
+      faqs: [
+         {
+            q: 'What envelope sizes do you print?',
+            a: 'DL for folded A4 letters, C5 for A5 or A4 folded once, and C4 for flat A4 documents. Window envelopes are available too.',
+         },
+         {
+            q: 'What is the minimum order for printed envelopes?',
+            a: '100 envelopes per design, printed in 4–6 business days after you approve the proof.',
+         },
+         {
+            q: 'Can you print inside the envelope?',
+            a: 'Yes. Choose full colour inside for a pattern or brand colour that shows when it is opened.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'printing/office-stationery': {
+      title: 'Office Stationery Printing in Lahore',
+      description:
+         'Branded office stationery in Lahore: notepads, notebooks, ID cards, desk calendars, stamps, certificates, shields and file covers. From 10 pieces.',
+      heading: 'Branded office stationery',
+      paragraphs: [
+         'Branded stationery keeps your name in front of staff and clients every working day. Joji Arts makes office stationery in Lahore for companies, schools, hospitals, real estate offices, societies and events.',
+         'Choose [branded notepads](/shop/printing/office-stationery/branded-notepads), [notebooks](/shop/printing/office-stationery/branded-notebooks), [compliment slips](/shop/printing/office-stationery/compliment-slips), [desk calendars](/shop/printing/office-stationery/desk-calendars), [ID cards](/shop/printing/office-stationery/id-cards), [self-inking stamps](/shop/printing/office-stationery/self-inking-stamps), [certificates](/shop/printing/office-stationery/certificates), [award shields](/shop/printing/office-stationery/award-shields), [file covers](/shop/printing/office-stationery/file-covers) and [society maps](/shop/printing/office-stationery/society-maps). Branding can be a printed logo, debossing or foil, in your brand colour, black, white or kraft.',
+         'Minimums start from just 10 pieces, with most items ready in 5–8 business days after proof approval. Complete the set with [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes) and [visiting cards](/shop/printing/business-cards).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for office stationery?',
+            a: 'From 10 pieces, so small offices and teams can order exactly what they need.',
+         },
+         {
+            q: 'Can you print desk calendars for the new year?',
+            a: 'Yes. Send us your logo and photos, and order early so calendars are ready before January.',
+         },
+         {
+            q: 'Do you make ID cards for staff and students?',
+            a: 'Yes. Send us the design and staff or student details with your quote request and we will confirm the format.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'food-packaging/food-accessories': {
+      title: 'Printed Napkins, Drink Carriers & Food Seals',
+      description:
+         'Branded food accessories for restaurants and cafés: drink carriers, printed napkins, greaseproof tray liners, cutlery pouches and food seals. From 100.',
+      heading: 'Branded food-service accessories',
+      paragraphs: [
+         'The small extras finish a branded takeaway order. Joji Arts makes food-service accessories for restaurants, cafés, bakeries, caterers and cloud kitchens across Pakistan.',
+         'Choose [4-cup](/shop/food-packaging/food-accessories/4-cup-drink-carrier) and [2-cup drink carriers](/shop/food-packaging/food-accessories/2-cup-drink-carrier), [bottle carriers](/shop/food-packaging/food-accessories/4-bottle-carrier), [printed napkins](/shop/food-packaging/food-accessories/printed-napkins), [greaseproof tray liners](/shop/food-packaging/food-accessories/greaseproof-tray-liners), [cutlery pouches](/shop/food-packaging/food-accessories/cutlery-pouch) and [branded food seals](/shop/food-packaging/food-accessories/branded-food-seals). Made from kraft, white or recycled paperboard and tissue, with a 1-colour logo, full colour or unprinted.',
+         'The minimum order is 100 pieces, produced in 6–9 business days after proof approval. Match them with [printed cups](/shop/food-packaging/cups), [burger boxes](/shop/food-packaging/food-boxes/branded-burger-box) and [takeaway bags](/shop/food-packaging/food-bags).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for printed napkins or tray liners?',
+            a: '100 pieces per design, produced in 6–9 business days after you approve the proof.',
+         },
+         {
+            q: 'Do food seals stop tampering?',
+            a: 'Branded seals close bags and boxes so customers can see the order has not been opened.',
+         },
+         {
+            q: 'Can I order carriers unprinted?',
+            a: 'Yes. Unprinted carriers cost less, or add a 1-colour logo.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'retail-packaging/inserts': {
+      title: 'Thank-You Cards & Packaging Inserts',
+      description:
+         'Custom thank-you cards and packaging inserts: care cards, promo cards, product leaflets and fragrance cards on 350–400 gsm stock. From 100 pieces.',
+      heading: 'Thank-you cards and packaging inserts',
+      paragraphs: [
+         'A small card inside the box turns a delivery into a brand moment and brings customers back. Joji Arts prints packaging inserts for online stores, clothing brands, skincare and perfume brands across Pakistan.',
+         'Choose [thank-you cards](/shop/retail-packaging/inserts/thank-you-insert-card), [product care cards](/shop/retail-packaging/inserts/product-care-insert), [promo cards](/shop/retail-packaging/inserts/promo-insert-card) with a discount code or QR code, [product leaflets](/shop/retail-packaging/inserts/product-leaflet) and [fragrance cards](/shop/retail-packaging/inserts/fragrance-cards). Cards are printed in A7, A6 or A5 on 350 gsm silk, 400 gsm matte or kraft, single or double-sided. We also make [cardboard](/shop/retail-packaging/inserts/cardboard-box-insert) and [foam inserts](/shop/retail-packaging/inserts/foam-insert) that hold products in place.',
+         'The minimum order is 100 pieces, printed in 4–6 business days after proof approval. Pair them with [mailer boxes](/shop/packaging/mailer-boxes/branded-mailer-box) and [custom tissue paper](/shop/retail-packaging/specialty-packaging) for a full unboxing.',
+      ],
+      faqs: [
+         {
+            q: 'What should a thank-you card say?',
+            a: 'A short thank-you, your social handles, and a reason to return such as a discount code or QR code.',
+         },
+         {
+            q: 'What is the minimum order for thank-you cards?',
+            a: '100 pieces per design, printed in 4–6 business days after you approve the proof.',
+         },
+         {
+            q: 'Can you add a QR code?',
+            a: 'Yes. QR codes are welcome on any insert.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'retail-packaging/specialty-packaging': {
+      title: 'Custom Tissue Paper, Hang Tags & Ribbons',
+      description:
+         'Custom printed tissue paper, wrapping paper, hang tags and logo ribbons for brands in Pakistan. Logo repeat patterns, from 100 sheets.',
+      heading: 'Custom tissue paper, wrapping paper, tags and ribbons',
+      paragraphs: [
+         'Branded wrapping makes the unboxing feel premium. Joji Arts makes custom tissue paper, wrapping paper, hang tags and ribbons for clothing brands, boutiques, gift shops and online stores.',
+         'Choose [custom tissue paper](/shop/retail-packaging/specialty-packaging/custom-tissue-paper), [pattern tissue paper](/shop/retail-packaging/specialty-packaging/pattern-tissue-paper), [custom wrapping paper](/shop/retail-packaging/specialty-packaging/custom-wrapping-paper), [kraft wrapping paper](/shop/retail-packaging/specialty-packaging/kraft-wrapping-paper), [hang tags](/shop/retail-packaging/specialty-packaging/custom-hang-tags), [kraft hang tags](/shop/retail-packaging/specialty-packaging/kraft-hang-tags), [fold-over tags](/shop/retail-packaging/specialty-packaging/fold-over-product-tags) and [logo ribbons](/shop/retail-packaging/specialty-packaging/logo-ribbons). Tissue and wrap come in 50 × 70 cm, 70 × 100 cm or 10 m rolls, printed with a 1-colour or 2-colour logo repeat or full colour.',
+         'The minimum order is 100 sheets, made in 7–10 business days after proof approval. Complete the look with [thank-you cards](/shop/retail-packaging/inserts) and [paper shopping bags](/shop/bags/paper-bags).',
+      ],
+      faqs: [
+         {
+            q: 'What is the minimum order for custom tissue paper?',
+            a: '100 sheets per design, made in 7–10 business days after you approve the proof.',
+         },
+         {
+            q: 'What sizes does tissue paper come in?',
+            a: '50 × 70 cm, 70 × 100 cm, or 10 m rolls.',
+         },
+         {
+            q: 'Do you make clothing hang tags?',
+            a: 'Yes. Choose printed or kraft hang tags, or fold-over product tags.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
    'food-packaging/food-boxes/custom-pizza-box': {
       title: 'Custom Pizza Boxes in Pakistan',
       description:
@@ -1551,12 +1691,12 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'printing/flyers': {
-      title: 'Flyer Printing in Lahore',
+      title: 'Flyer & Pamphlet Printing in Lahore',
       description:
-         'Flyer printing in Lahore: A6, A5, A4 and DL flyers, menus, door hangers and rack cards on 150–350 gsm paper. From 100, printed in 2–4 days.',
+         'Flyer and pamphlet printing in Lahore: A6, A5, A4 and DL flyers, menus, door hangers and rack cards on 150–350 gsm. From 100, printed in 2–4 days.',
       heading: 'Fast flyer printing in Lahore',
       paragraphs: [
-         'Flyers are still one of the cheapest ways to reach local customers. Joji Arts prints [standard flyers](/shop/printing/flyers/standard-flyers), [premium flyers](/shop/printing/flyers/premium-flyers), [folded flyers](/shop/printing/flyers/folded-flyers), [menu flyers](/shop/printing/flyers/menu-flyers) for restaurants and takeaways, [door hangers](/shop/printing/flyers/door-hangers) and rack cards.',
+         'Flyers and pamphlets are still one of the cheapest ways to reach local customers. Joji Arts prints [standard flyers](/shop/printing/flyers/standard-flyers), [premium flyers](/shop/printing/flyers/premium-flyers), [folded flyers](/shop/printing/flyers/folded-flyers), [menu flyers](/shop/printing/flyers/menu-flyers) for restaurants and takeaways, [door hangers](/shop/printing/flyers/door-hangers) and rack cards.',
          'Choose A6, A5, A4 or DL size on 150 gsm gloss, 250 gsm silk or 350 gsm matte paper, printed in vivid full colour on one or both sides. The minimum order is 100 flyers, printed in 2–4 business days after you approve the proof, with volume discounts on larger runs.',
          'Collect from our studio at Lakshmi Chowk, Lahore, or get delivery anywhere in Pakistan. Need more room? See our [brochures](/shop/printing/brochures), and match your flyers with [business cards](/shop/printing/business-cards).',
       ],
@@ -1810,7 +1950,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    bags: {
-      title: 'Printed & Personalised Bags in Pakistan',
+      title: 'Cheap Printed & Personalised Bags in Pakistan',
       description:
          'Affordable printed and personalised bags delivered across Pakistan: paper, kraft, non-woven, cotton and jute bags with your logo. From 50 bags, made in Lahore.',
       heading: 'Personalised bags printed in Lahore, delivered across Pakistan',
