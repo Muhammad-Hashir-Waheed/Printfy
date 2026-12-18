@@ -1075,7 +1075,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
          'Printing services in Lahore: visiting cards, letterheads, envelopes, flyers, brochures and office stationery on premium stock, with fast turnaround.',
       heading: 'Printing services in Lahore',
       paragraphs: [
-         'Joji Arts is a printing studio at Lakshmi Chowk, Lahore, printing everything a business needs to look professional, for shops, offices, schools, clinics and brands across Pakistan.',
+         'Joji Arts is a printing shop and printing company at Lakshmi Chowk, Lahore, printing everything a business needs to look professional, for shops, offices, schools, clinics and brands across Pakistan.',
          'We print [business cards and visiting cards](/shop/printing/business-cards), [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes), [flyers and pamphlets](/shop/printing/flyers), [brochures and catalogues](/shop/printing/brochures) and [office stationery](/shop/printing/office-stationery) such as notepads, ID cards, certificates and desk calendars, on premium paper with matte, gloss, soft-touch, foil and spot UV finishes.',
          'Most printing is ready in 2–7 business days after proof approval, and every order gets a free artwork check. For packaging, see our [custom packaging boxes](/shop/packaging), or read about [what affects sign board prices](/blog/sign-board-price-pakistan) if you also need a shop sign.',
       ],
@@ -1355,7 +1355,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       heading: 'Branded office stationery',
       paragraphs: [
          'Branded stationery keeps your name in front of staff and clients every working day. Joji Arts makes office stationery in Lahore for companies, schools, hospitals, real estate offices, societies and events.',
-         'Choose [branded notepads](/shop/printing/office-stationery/branded-notepads), [notebooks](/shop/printing/office-stationery/branded-notebooks), [compliment slips](/shop/printing/office-stationery/compliment-slips), [desk calendars](/shop/printing/office-stationery/desk-calendars), [ID cards](/shop/printing/office-stationery/id-cards), [self-inking stamps](/shop/printing/office-stationery/self-inking-stamps), [certificates](/shop/printing/office-stationery/certificates), [award shields](/shop/printing/office-stationery/award-shields), [file covers](/shop/printing/office-stationery/file-covers) and [society maps](/shop/printing/office-stationery/society-maps). Branding can be a printed logo, debossing or foil, in your brand colour, black, white or kraft.',
+         'Choose [branded notepads](/shop/printing/office-stationery/branded-notepads), [notebooks](/shop/printing/office-stationery/branded-notebooks), [compliment slips](/shop/printing/office-stationery/compliment-slips), [desk calendars for 2027](/shop/printing/office-stationery/desk-calendars), [PVC ID cards](/shop/printing/office-stationery/id-cards), [self-inking stamps](/shop/printing/office-stationery/self-inking-stamps), [certificates](/shop/printing/office-stationery/certificates), [award shields](/shop/printing/office-stationery/award-shields), [file covers](/shop/printing/office-stationery/file-covers) and [society maps](/shop/printing/office-stationery/society-maps). Branding can be a printed logo, debossing or foil, in your brand colour, black, white or kraft.',
          'Minimums start from just 10 pieces, with most items ready in 5–8 business days after proof approval. Complete the set with [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes) and [visiting cards](/shop/printing/business-cards).',
       ],
       faqs: [
@@ -1405,13 +1405,13 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'retail-packaging/inserts': {
-      title: 'Thank-You Cards & Packaging Inserts',
+      title: 'Packaging Inserts, Care & Promo Cards',
       description:
          'Custom thank-you cards and packaging inserts: care cards, promo cards, product leaflets and fragrance cards on 350–400 gsm stock. From 100 pieces.',
       heading: 'Thank-you cards and packaging inserts',
       paragraphs: [
          'A small card inside the box turns a delivery into a brand moment and brings customers back. Joji Arts prints packaging inserts for online stores, clothing brands, skincare and perfume brands across Pakistan.',
-         'Choose [thank-you cards](/shop/retail-packaging/inserts/thank-you-insert-card), [product care cards](/shop/retail-packaging/inserts/product-care-insert), [promo cards](/shop/retail-packaging/inserts/promo-insert-card) with a discount code or QR code, [product leaflets](/shop/retail-packaging/inserts/product-leaflet) and [fragrance cards](/shop/retail-packaging/inserts/fragrance-cards). Cards are printed in A7, A6 or A5 on 350 gsm silk, 400 gsm matte or kraft, single or double-sided. We also make [cardboard](/shop/retail-packaging/inserts/cardboard-box-insert) and [foam inserts](/shop/retail-packaging/inserts/foam-insert) that hold products in place.',
+         'Choose [thank you cards for business](/shop/retail-packaging/inserts/thank-you-insert-card), [product care cards](/shop/retail-packaging/inserts/product-care-insert), [promo cards](/shop/retail-packaging/inserts/promo-insert-card) with a discount code or QR code, [product leaflets](/shop/retail-packaging/inserts/product-leaflet) and [fragrance cards](/shop/retail-packaging/inserts/fragrance-cards). Cards are printed in A7, A6 or A5 on 350 gsm silk, 400 gsm matte or kraft, single or double-sided. We also make [cardboard](/shop/retail-packaging/inserts/cardboard-box-insert) and [foam inserts](/shop/retail-packaging/inserts/foam-insert) that hold products in place.',
          'The minimum order is 100 pieces, printed in 4–6 business days after proof approval. Pair them with [mailer boxes](/shop/packaging/mailer-boxes/branded-mailer-box) and [custom tissue paper](/shop/retail-packaging/specialty-packaging) for a full unboxing.',
       ],
       faqs: [
@@ -1454,6 +1454,174 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
          {
             q: 'Do you make clothing hang tags?',
             a: 'Yes. Choose printed or kraft hang tags, or fold-over product tags.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'food-packaging/food-containers/hinged-food-container': {
+      title: 'Clamshell Food Containers in Lahore',
+      description:
+         'Branded hinged clamshell food containers for takeaway and delivery in Lahore: leak-resistant food board, white or kraft, with your logo. From 100.',
+      heading: 'Hinged clamshell food containers',
+      paragraphs: [
+         'A hinged clamshell keeps takeaway food closed, hot and intact on the way to the customer, with no separate lid to lose. Joji Arts supplies branded clamshell food containers for restaurants, fast-food outlets, cafés, caterers and cloud kitchens across Pakistan.',
+         'Containers are leak-resistant, made from FDA-grade food board with a water-based barrier in white, kraft or grease-resistant coated finishes, and printed with a 1-colour logo, 2 colours or full colour using food-safe, odour-free inks. Compostable options are available. The minimum order is 100 pieces, produced in 6–9 business days after proof approval.',
+         'For rice and curry meals, see [compartment containers](/shop/food-packaging/food-containers/compartmented-container) and [kraft meal trays](/shop/food-packaging/food-containers/kraft-meal-tray-with-lid), or see all our [disposable food containers](/shop/food-packaging/food-containers). Complete the order with [takeaway bags](/shop/food-packaging/food-bags).',
+      ],
+      faqs: [
+         {
+            q: 'Are clamshell containers leak-proof?',
+            a: 'They are leak-resistant, with a water-based barrier coating. For very liquid dishes, choose soup containers or grease-resistant coated board.',
+         },
+         {
+            q: 'What is the minimum order?',
+            a: '100 pieces per design, produced in 6–9 business days after you approve the proof.',
+         },
+         {
+            q: 'Can I get them with my logo?',
+            a: 'Yes. Print a 1-colour logo for the lowest cost, or 2 colours or full colour.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'food-packaging/food-containers/kraft-meal-tray-with-lid': {
+      title: 'Kraft Meal Boxes & Meal Trays with Lid',
+      description:
+         'Kraft meal boxes and compartment meal trays with lids for restaurants, caterers and offices in Pakistan. Food-grade board with your logo. From 100.',
+      heading: 'Kraft meal boxes and meal trays with lids',
+      paragraphs: [
+         'A meal box keeps a full meal neat and separated, from rice bowls and combo meals to office lunches and event catering. Joji Arts supplies kraft meal trays with lids for restaurants, cloud kitchens, caterers and corporate events.',
+         'Trays have compartments for bowls and combos and are made from FDA-grade kraft or white food board with a water-based barrier, printed with a 1-colour logo, 2 colours or full colour. The minimum order is 100 pieces, produced in 6–9 business days after proof approval.',
+         'For large events, see [catering meal trays](/shop/food-packaging/food-containers/catering-meal-tray). For single dishes, see [clamshell containers](/shop/food-packaging/food-containers/hinged-food-container), or browse all [disposable food containers](/shop/food-packaging/food-containers).',
+      ],
+      faqs: [
+         {
+            q: 'Can meal boxes be printed for a corporate event?',
+            a: 'Yes. Print your company or event logo on the lid. Send the date with your quote request so we can plan delivery.',
+         },
+         {
+            q: 'What is the minimum order for meal boxes?',
+            a: '100 pieces per design, produced in 6–9 business days after you approve the proof.',
+         },
+         {
+            q: 'Do meal trays have compartments?',
+            a: 'Yes. The tray is designed with compartments for bowls and combo meals.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'printing/office-stationery/desk-calendars': {
+      title: 'Desk Calendar Printing in Lahore for 2027',
+      description:
+         'Custom desk calendar printing in Lahore for 2027: tent-style calendars with your logo and photos, for clients and staff. From 10 pieces, ready in 5–8 days.',
+      heading: 'Custom desk calendars for 2027',
+      paragraphs: [
+         'A branded desk calendar sits on the desks of your clients all year, which makes it one of the best-value corporate gifts for the new year. Joji Arts prints tent-style desk calendars in Lahore for companies, banks, pharma brands, schools, real estate offices and shops.',
+         'Each calendar is printed with your brand, with your logo, products or photos on every month. Choose a printed logo, debossing or foil, in your brand colour, black, white or kraft. Orders start from just 10 pieces, so small offices can order exactly what they need, and bulk orders get lower prices per calendar.',
+         'Most orders are ready in 5–8 business days after proof approval, so order early in December to have calendars ready for January. Pair them with branded [notebooks](/shop/printing/office-stationery/branded-notebooks) and [notepads](/shop/printing/office-stationery/branded-notepads), or see all [office stationery](/shop/printing/office-stationery).',
+      ],
+      faqs: [
+         {
+            q: 'How much does desk calendar printing cost?',
+            a: 'It depends on quantity, branding and finish. Bulk orders lower the price per calendar, and every quantity tier is shown in your quote.',
+         },
+         {
+            q: 'When should I order calendars for the new year?',
+            a: 'As early as possible in December. Most orders take 5–8 business days after you approve the proof, plus delivery.',
+         },
+         {
+            q: 'Can each month show a different photo?',
+            a: 'Yes. Send your photos or product images with your quote request and we will lay out each month.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'printing/office-stationery/id-cards': {
+      title: 'PVC ID Card Printing in Lahore',
+      description:
+         'PVC ID card printing in Lahore for staff, students and events: photo, name and barcode cards with your logo. From 10 cards, ready in 5–8 days.',
+      heading: 'PVC ID card printing',
+      paragraphs: [
+         'A proper ID card looks professional and makes it easy to know who is who. Joji Arts prints PVC ID cards in Lahore for companies, factories, schools, hospitals, security firms and events.',
+         'Cards are PVC, printed with your logo, the photo and name of each person, and a barcode. Send the card design and the list of names and photos with your quote request, and we will confirm the layout and any extras such as lanyards or card holders.',
+         'Orders start from just 10 cards, ready in 5–8 business days after proof approval. Pair them with [visiting cards](/shop/printing/business-cards) and other [office stationery](/shop/printing/office-stationery).',
+      ],
+      faqs: [
+         {
+            q: 'What details can go on an ID card?',
+            a: 'Your logo, the photo and name of the person, and a barcode. Send any other details with your quote request and we will confirm.',
+         },
+         {
+            q: 'What is the minimum order for ID cards?',
+            a: 'From 10 cards, ready in 5–8 business days after you approve the proof.',
+         },
+         {
+            q: 'Can you print ID cards for students?',
+            a: 'Yes. Send us the student list and photos and we will prepare a proof.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'printing/flyers/menu-flyers': {
+      title: 'Menu Card Printing in Lahore',
+      description:
+         'Menu card and takeaway menu printing in Lahore for restaurants and cafés: A6, A5, A4 or DL on 150–350 gsm, one or both sides. From 100, in 2–4 days.',
+      heading: 'Menu card and takeaway menu printing',
+      paragraphs: [
+         'A takeaway menu that lives on the fridge brings repeat orders for weeks. Joji Arts prints menu cards and takeaway menus in Lahore for restaurants, cafés, fast-food outlets, bakeries and cloud kitchens.',
+         'Choose A6, A5, A4 or DL size on 150 gsm gloss, 250 gsm silk or 350 gsm matte paper, printed in full colour on one or both sides. 350 gsm matte is card-like and best for table menus. The minimum order is 100, printed in 2–4 business days after proof approval.',
+         'Complete your restaurant branding with [burger boxes](/shop/food-packaging/food-boxes/branded-burger-box), [printed cups](/shop/food-packaging/cups) and [takeaway bags](/shop/food-packaging/food-bags), or see all [flyer printing](/shop/printing/flyers).',
+      ],
+      faqs: [
+         {
+            q: 'How much does menu card printing cost?',
+            a: 'It depends on size, paper, sides and quantity. Larger quantities lower the price per menu, and every tier is shown in your quote.',
+         },
+         {
+            q: 'Which paper is best for a menu card?',
+            a: '350 gsm matte feels like card and lasts longer on tables. 150 gsm gloss is economical for takeaway menus.',
+         },
+         {
+            q: 'How fast can you print menus?',
+            a: '2–4 business days after you approve the proof.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'retail-packaging/inserts/thank-you-insert-card': {
+      title: 'Thank You Cards for Business in Pakistan',
+      description:
+         'Custom thank you cards for small businesses and online stores in Pakistan: A7, A6 or A5 on 350–400 gsm or kraft, with QR codes. From 100 cards.',
+      heading: 'Thank you cards for your business',
+      paragraphs: [
+         'A thank-you card in every order makes customers feel valued, and it is one of the cheapest ways to earn reviews and repeat orders. Joji Arts prints thank you cards for online stores, clothing brands, home bakers, skincare and perfume brands across Pakistan.',
+         'Cards are printed in A7, A6 or A5 on 350 gsm silk, 400 gsm matte or kraft, single or double-sided. Add your social handles, a discount code or a QR code that links to your review page. The minimum order is 100 cards, printed in 4–6 business days after proof approval.',
+         'Pair them with [custom tissue paper](/shop/retail-packaging/specialty-packaging/custom-tissue-paper) and [mailer boxes](/shop/packaging/mailer-boxes/branded-mailer-box), or see all [packaging inserts](/shop/retail-packaging/inserts).',
+      ],
+      faqs: [
+         {
+            q: 'What should I write on a business thank you card?',
+            a: 'A short thank-you, your social handles, and a reason to come back, such as a discount code or a QR code.',
+         },
+         {
+            q: 'What is the minimum order for thank you cards?',
+            a: '100 cards per design, printed in 4–6 business days after you approve the proof.',
+         },
+         {
+            q: 'Can I add a QR code?',
+            a: 'Yes. QR codes are welcome.',
          },
          ORDERING,
          DELIVERY,
@@ -1696,7 +1864,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
          'Flyer and pamphlet printing in Lahore: A6, A5, A4 and DL flyers, menus, door hangers and rack cards on 150–350 gsm. From 100, printed in 2–4 days.',
       heading: 'Fast flyer printing in Lahore',
       paragraphs: [
-         'Flyers and pamphlets are still one of the cheapest ways to reach local customers. Joji Arts prints [standard flyers](/shop/printing/flyers/standard-flyers), [premium flyers](/shop/printing/flyers/premium-flyers), [folded flyers](/shop/printing/flyers/folded-flyers), [menu flyers](/shop/printing/flyers/menu-flyers) for restaurants and takeaways, [door hangers](/shop/printing/flyers/door-hangers) and rack cards.',
+         'Flyers and pamphlets are still one of the cheapest ways to reach local customers. Joji Arts prints [standard flyers](/shop/printing/flyers/standard-flyers), [premium flyers](/shop/printing/flyers/premium-flyers), [folded flyers](/shop/printing/flyers/folded-flyers), [menu cards](/shop/printing/flyers/menu-flyers) for restaurants and takeaways, [door hangers](/shop/printing/flyers/door-hangers) and rack cards.',
          'Choose A6, A5, A4 or DL size on 150 gsm gloss, 250 gsm silk or 350 gsm matte paper, printed in vivid full colour on one or both sides. The minimum order is 100 flyers, printed in 2–4 business days after you approve the proof, with volume discounts on larger runs.',
          'Collect from our studio at Lakshmi Chowk, Lahore, or get delivery anywhere in Pakistan. Need more room? See our [brochures](/shop/printing/brochures), and match your flyers with [business cards](/shop/printing/business-cards).',
       ],
@@ -1871,9 +2039,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'food-packaging/food-containers': {
-      title: 'Custom Food Containers & Meal Trays',
+      title: 'Disposable Food Containers in Pakistan',
       description:
-         'Branded food containers for restaurants and caterers in Pakistan: clamshells, compartment boxes, salad bowls, meal trays and soup containers. From 100.',
+         'Branded disposable food containers for restaurants and caterers in Pakistan: clamshells, compartment boxes, meal trays and soup containers. From 100.',
       heading: 'Food containers for delivery and catering',
       paragraphs: [
          'Delivery food has to arrive hot, sealed and looking good. Joji Arts supplies branded [hinged food containers](/shop/food-packaging/food-containers/hinged-food-container) (clamshells), [compartment containers](/shop/food-packaging/food-containers/compartmented-container) for rice and curry meals, [salad bowls](/shop/food-packaging/food-containers/salad-bowl-container), [kraft meal trays with lids](/shop/food-packaging/food-containers/kraft-meal-tray-with-lid), [catering meal trays](/shop/food-packaging/food-containers/catering-meal-tray) and soup containers.',
