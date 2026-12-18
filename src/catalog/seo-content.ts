@@ -2235,6 +2235,36 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 }
 
+/** Homepage guide and FAQs: targets packaging company / printing shop / custom boxes in Lahore. */
+export const HOME_SEO: SeoContent = {
+   heading: 'Packaging company and printing shop in Lahore',
+   paragraphs: [
+      'Joji Arts is a custom packaging company and printing shop at Lakshmi Chowk, Lahore. We design, print and make everything a brand needs under one roof, for shops, restaurants, offices, online stores and factories, and deliver across Pakistan.',
+      '**Packaging:** [custom boxes](/shop/packaging) of every kind, from [mailer boxes](/shop/packaging/mailer-boxes) and [corrugated shipping boxes](/shop/packaging/corrugated-boxes) to [rigid gift boxes](/shop/packaging/rigid-boxes), printed [product boxes](/shop/retail-packaging/product-boxes) and [display boxes](/shop/retail-packaging/display-boxes). **Food packaging:** [burger boxes](/shop/food-packaging/food-boxes/branded-burger-box), [pizza boxes](/shop/food-packaging/food-boxes/custom-pizza-box), [mithai boxes](/shop/retail-packaging/product-boxes/sweet-box), [disposable food containers](/shop/food-packaging/food-containers), [paper cups](/shop/food-packaging/cups) and [takeaway bags](/shop/food-packaging/food-bags). **Bags:** [paper shopping bags](/shop/bags/paper-bags), [kraft bags](/shop/bags/kraft-bags) and [cheap printed bags](/shop/bags) in bulk.',
+      '**Printing:** [visiting cards and business cards](/shop/printing/business-cards), [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes), [flyers and pamphlets](/shop/printing/flyers), [brochures](/shop/printing/brochures) and [office stationery](/shop/printing/office-stationery). **Retail displays:** custom [display racks and shop racks](/shop/display-racks) for pharmacies, supermarkets and cosmetic counters. We also make [acrylic boxes](/shop/acrylic-plastic-packaging) and [sign boards](/shop/signage-displays).',
+      'Every order gets a free artwork check and a proof before printing. Business cards and letterheads take 3–5 business days, most boxes 6–10 business days, and racks 2–4 weeks. Visit us Monday to Saturday, 11 am to 9 pm, or send your details on WhatsApp for a quote.',
+   ],
+   faqs: [
+      {
+         q: 'Where is Joji Arts located?',
+         a: 'Office #5, Second Floor, ESA Musa Center, Royal Park, Lakshmi Chowk, Lahore. We are open Monday to Saturday, 11 am to 9 pm.',
+      },
+      {
+         q: 'What is the minimum order?',
+         a: 'It depends on the product: from 10 pieces for office stationery, 25 for display boxes, and 100 for business cards, most boxes and bags. Every product page shows its minimum.',
+      },
+      {
+         q: 'Do you make custom packaging for small businesses?',
+         a: 'Yes. Low minimums, a free artwork check and help with design make custom boxes, bags and cards practical for home businesses and new brands.',
+      },
+      {
+         q: 'How do I get a price?',
+         a: 'Send your product, size and quantity through the quote form or on WhatsApp at 0315-6111181. You get a fixed price, with every quantity tier, within one business day.',
+      },
+      DELIVERY,
+   ],
+}
+
 export function seoContentFor(departmentSlug: string, categorySlug?: string, productSlug?: string): SeoContent | undefined {
    return SEO_CONTENT[[departmentSlug, categorySlug, productSlug].filter(Boolean).join('/')]
 }
