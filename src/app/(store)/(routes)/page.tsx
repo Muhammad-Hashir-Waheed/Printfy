@@ -16,6 +16,8 @@ import { CatalogImage } from '@/components/store/catalog-image'
 import { HeroVideo } from '@/components/store/hero-video'
 import { CountUp, Magnetic, Marquee, Reveal, RotatingWords } from '@/components/store/motion'
 import { QuoteBand } from '@/components/store/quote-band'
+import { SeoContentSection } from '@/components/store/seo-content'
+import { HOME_SEO } from '@/catalog/seo-content'
 import { ReviewsSection } from '@/components/store/reviews-section'
 import { SignatureCard, type SignatureCardData } from '@/components/store/signature'
 import { SIGNATURE_CONTENT } from '@/components/store/signature-flagship'
@@ -46,17 +48,17 @@ function Hero() {
 
          <div className="page-shell relative w-full pb-20 pt-8 sm:pb-24 sm:pt-12 lg:pb-24 lg:pt-12">
             <div className="text-on-dark-film max-w-2xl">
-               <p className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-[13px] font-medium text-ink shadow-sm animate-in fade-in-0 slide-in-from-bottom-2 duration-700">
+               <h1 className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 font-sans text-[13px] font-medium text-ink shadow-sm animate-in fade-in-0 slide-in-from-bottom-2 duration-700">
                   <span className="relative flex h-2 w-2">
                      <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-60" />
                      <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
                   </span>
-                  Packaging · Printing · Signage — Lahore, Pakistan
-               </p>
-               {/* The H1 is exactly "Make your brand stand out." for screen readers and search engines.
-                   The rotating second line sits outside it and is visual only. */}
+                  Custom packaging, printing & signage in Lahore
+               </h1>
+               {/* The H1 is the keyword pill above. This headline reads "Make your brand stand out." for
+                   screen readers; the rotating second line sits outside it and is visual only. */}
                <div className="hero-title mt-5 font-display font-extrabold tracking-[-0.035em]">
-                  <h1>
+                  <p className="[text-shadow:none]">
                      <span className="word-rise block">
                         {['Make', 'your', 'brand'].map((w, i) => (
                            <Fragment key={w}>
@@ -66,7 +68,7 @@ function Hero() {
                         ))}
                      </span>
                      <span className="sr-only"> stand out.</span>
-                  </h1>
+                  </p>
                   <span aria-hidden="true" className="word-rise block">
                      <span style={{ animationDelay: '420ms' }} className="relative text-coral">
                         <RotatingWords words={['unboxable.', 'unforgettable.', 'luxe.', 'stand out.']} interval={2600} />
@@ -612,6 +614,7 @@ export default async function HomePage() {
          <HowItWorks />
          <Industries />
          <ReviewsSection data={reviews} />
+         <SeoContentSection content={HOME_SEO} />
          <QuoteBand image="/catalog/c/packaging/mailer-boxes.jpg" />
       </>
    )
