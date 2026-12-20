@@ -31,7 +31,7 @@ const DELIVERY: SeoFaq = {
 export const SEO_CONTENT: Record<string, SeoContent> = {
    // ── Product pages (keyed department/category/product) ──────────────────────
    'bags/pouches/custom-poly-mailer': {
-      title: 'Custom Poly Mailers in Pakistan',
+      title: 'Custom Poly Mailers & Polymailer Bags in Pakistan',
       description:
          'Custom printed poly mailer bags in Pakistan: waterproof, full-colour courier bags with your logo for online stores. From 100 mailers, printed in Lahore.',
       heading: 'Custom printed poly mailers for online stores',
@@ -1628,6 +1628,90 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
 
+   'packaging/corrugated-boxes/heavy-duty-double-wall-box': {
+      title: 'Double Wall Corrugated Boxes in Lahore',
+      description:
+         'Heavy-duty double wall corrugated boxes in Lahore for fragile and heavy goods: white or kraft, plain or printed with your logo. From 100 boxes.',
+      heading: 'Heavy-duty double wall corrugated boxes',
+      paragraphs: [
+         'When a single-wall carton is not strong enough, a double wall corrugated box protects fragile, heavy and high-value goods in transit and storage. Joji Arts makes double wall boxes in Lahore for manufacturers, exporters, electronics and appliance sellers, crockery and glassware brands, and online stores shipping across Pakistan.',
+         'Boxes are made to your size in double-wall corrugated board, in white or kraft, and can be left plain or printed with your logo in digital or litho-laminated print with full-colour CMYK and Pantone matching. Every order includes a free structural and artwork check. The minimum order is 100 boxes, produced in 7–10 business days after proof approval.',
+         'For lighter parcels, see [single-wall corrugated shipping boxes](/shop/packaging/corrugated-boxes/corrugated-shipping-box). For branded unboxing, see [printed corrugated boxes](/shop/packaging/corrugated-boxes/printed-corrugated-box) and [mailer boxes](/shop/packaging/mailer-boxes), or browse all [corrugated and cardboard boxes](/shop/packaging/corrugated-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'Single wall or double wall: which do I need?',
+            a: 'Single wall suits most parcels and light goods. Double wall is stronger and stiffer, for heavy, fragile or stacked goods and long-distance shipping.',
+         },
+         {
+            q: 'Can you make double wall boxes in my size?',
+            a: 'Yes. Send us the inside dimensions and weight of your product and we will check the structure before production.',
+         },
+         {
+            q: 'What is the minimum order?',
+            a: '100 boxes, produced in 7–10 business days after you approve the proof.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'packaging/kraft-boxes/kraft-gift-box': {
+      title: 'Kraft Gift Boxes in Pakistan',
+      description:
+         'Custom kraft gift boxes for boutique brands, weddings and corporate gifts in Pakistan: natural kraft board with your logo, optional window. From 100.',
+      heading: 'Custom kraft gift boxes',
+      paragraphs: [
+         'A natural kraft gift box looks handmade, eco-friendly and premium at the same time. Joji Arts makes kraft gift boxes for boutique brands, bakers, candle and soap makers, wedding favours and corporate gifts across Pakistan.',
+         'Boxes are made from 350 gsm kraft board, printed in offset CMYK or with a simple 1-colour logo, with matte, gloss or soft-touch coating, spot UV or foil, and an optional clear PET window. They ship flat to save space. The minimum order is 100 boxes, produced in 7–10 business days after proof approval.',
+         'See also [kraft pillow boxes](/shop/packaging/kraft-boxes/kraft-pillow-box) for small favours, [kraft window boxes](/shop/packaging/kraft-boxes/kraft-window-box), and premium [rigid gift boxes](/shop/packaging/rigid-boxes). Browse all [kraft boxes](/shop/packaging/kraft-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'Can I print my logo on kraft gift boxes?',
+            a: 'Yes. A 1-colour logo looks great on natural kraft, or choose full colour, foil or spot UV.',
+         },
+         {
+            q: 'What is the minimum order for kraft gift boxes?',
+            a: '100 boxes per design, produced in 7–10 business days after you approve the proof.',
+         },
+         {
+            q: 'Can I add a window?',
+            a: 'Yes. A clear PET window shows the gift inside.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
+   'packaging/kraft-boxes/kraft-pillow-box': {
+      title: 'Kraft Pillow Boxes in Pakistan',
+      description:
+         'Custom kraft pillow boxes for small gifts, jewellery, wedding favours and soaps in Pakistan: natural kraft board with your logo. From 100 boxes.',
+      heading: 'Custom kraft pillow boxes',
+      paragraphs: [
+         'Pillow boxes are curved, quick to fold and perfect for small gifts. Joji Arts makes kraft pillow boxes for jewellery brands, wedding and event favours, soaps, sweets and online stores across Pakistan.',
+         'Boxes are made from 350 gsm kraft board, printed in offset CMYK or with a 1-colour logo, with optional spot UV or foil. They ship flat and fold in seconds. The minimum order is 100 boxes, produced in 7–10 business days after proof approval.',
+         'For printed white pillow boxes, see the [specialty pillow box](/shop/packaging/specialty-boxes/pillow-box). See also [kraft gift boxes](/shop/packaging/kraft-boxes/kraft-gift-box), [kraft soap boxes](/shop/packaging/kraft-boxes/kraft-soap-box) and all [kraft boxes](/shop/packaging/kraft-boxes).',
+      ],
+      faqs: [
+         {
+            q: 'What are pillow boxes used for?',
+            a: 'Small gifts, jewellery, wedding favours, soaps, sweets and samples.',
+         },
+         {
+            q: 'What is the minimum order for pillow boxes?',
+            a: '100 boxes per design, produced in 7–10 business days after you approve the proof.',
+         },
+         {
+            q: 'Do pillow boxes arrive flat?',
+            a: 'Yes. They ship flat and fold into shape in seconds.',
+         },
+         ORDERING,
+         DELIVERY,
+      ],
+   },
+
    'food-packaging/food-boxes/custom-pizza-box': {
       title: 'Custom Pizza Boxes in Pakistan',
       description:
@@ -2179,7 +2263,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'acrylic-plastic-packaging/acrylic-boxes': {
-      title: 'Custom Acrylic Boxes in Lahore',
+      title: 'Acrylic Box Maker in Lahore: Custom Acrylic Boxes',
       description:
          'Custom acrylic boxes laser-cut in Lahore: clear, frosted, coloured or mirror acrylic for gifts, displays, sweets and cosmetics. From just 10 boxes.',
       heading: 'Custom acrylic boxes, laser-cut in Lahore',
