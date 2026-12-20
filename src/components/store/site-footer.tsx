@@ -21,7 +21,7 @@ const HELP = [
 
 const COMPANY = [
    { href: '/about', label: 'About Joji Arts' },
-   { href: '/blog', label: 'Ideas & guides' },
+   { href: '/blog', label: 'Blog & price guides' },
    { href: '/credits', label: 'Photo credits' },
    { href: '/privacy', label: 'Privacy policy' },
    { href: '/terms', label: 'Terms of service' },

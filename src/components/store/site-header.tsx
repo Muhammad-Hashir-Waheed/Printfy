@@ -5,7 +5,7 @@ import config from '@/config/site'
 import { SITE_STATS } from '@/config/stats'
 import { cn } from '@/lib/utils'
 import { useCart } from '@/state/cart-store'
-import { ArrowRight, ArrowUpRight, ChevronDown, Menu, Phone, Search, ShoppingBag, Sparkles, Star } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, BookOpen, ChevronDown, Menu, Phone, Search, ShoppingBag, Sparkles, Star } from 'lucide-react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
@@ -19,6 +19,7 @@ import { SearchOverlay } from './search-overlay'
 const ANNOUNCEMENTS: { text: string; href?: string }[] = [
    { text: `Call / WhatsApp ${config.phone}`, href: config.whatsappUrl },
    { text: 'Free artwork check on every order' },
+   { text: 'Price guides: what custom packaging & printing cost in Pakistan', href: '/blog' },
    { text: `Custom sizes & shapes — quotes within ${SITE_STATS.quoteTurnaround}` },
    { text: 'Signage designed, fabricated & installed' },
    { text: 'Neon · Acrylic · Packaging · Print — one studio' },
@@ -435,8 +436,7 @@ export function SiteHeader() {
                            {href ? (
                               <a
                                  href={href}
-                                 target="_blank"
-                                 rel="noopener noreferrer"
+                                 {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                                  tabIndex={copy === 1 || i >= ANNOUNCEMENTS.length ? -1 : undefined}
                                  className="underline-offset-2 hover:underline"
                               >
@@ -528,6 +528,17 @@ export function SiteHeader() {
                         <Phone className="h-[20px] w-[20px]" />
                      </a>
                      <BestsellersMenu />
+                     <Link
+                        href="/blog"
+                        aria-current={pathname?.startsWith('/blog') ? 'page' : undefined}
+                        className={cn(
+                           'hidden items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2 text-sm font-semibold transition hover:bg-ink/5 lg:inline-flex',
+                           pathname?.startsWith('/blog') && 'bg-ink/5'
+                        )}
+                     >
+                        <BookOpen className="h-4 w-4 text-primary" />
+                        Guides
+                     </Link>
                      <a
                         href={config.phoneHref}
                         className="hidden items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-2 text-sm font-semibold tabular-nums transition hover:bg-ink/5 xl:inline-flex"
@@ -573,6 +584,15 @@ export function SiteHeader() {
                            </Link>
                         </li>
                      ))}
+                     <li>
+                        <Link
+                           href="/blog"
+                           className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-ink/10 bg-white px-3.5 py-1.5 text-sm font-medium transition hover:-translate-y-0.5 hover:border-ink"
+                        >
+                           <BookOpen className="h-3.5 w-3.5 text-primary" />
+                           Guides
+                        </Link>
+                     </li>
                   </ul>
                </nav>
 
