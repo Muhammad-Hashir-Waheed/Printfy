@@ -13,6 +13,54 @@ export type StaticBlogPost = {
 
 export const STATIC_BLOGS: StaticBlogPost[] = [
    {
+      slug: 'pvc-box-price-pakistan',
+      seoTitle: 'PVC Box Price in Pakistan: Clear Box Guide',
+      title: 'PVC box price in Pakistan: what clear plastic boxes cost',
+      description:
+         'What decides PVC box and clear plastic box prices in Pakistan: size, thickness, print, hang tabs, windows and quantity. Custom PVC boxes from 100.',
+      image: '/catalog/c/acrylic-plastic-packaging/plastic-packaging.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-20T00:00:00.000Z',
+      updatedAt: '2026-12-20T00:00:00.000Z',
+      content: `Clear PVC boxes (often called acetate boxes) show your product while protecting it, which makes them popular for cosmetics, perfumes, toys, sweets, dry fruit and gifts. These are the choices that decide what [custom PVC boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pvc-boxes) cost.
+
+## 1. Quantity
+
+Custom PVC boxes start from **100 boxes per design**. Setup costs are shared across the order, so the price per box falls as the quantity grows.
+
+## 2. Size
+
+Small, medium, large or custom sizes use different amounts of sheet. Measure your product and choose the smallest box that fits it well.
+
+## 3. Thickness
+
+Boxes are made from rigid **0.25–0.5 mm PVC**. Thinner sheet suits light items such as accessories and sweets. Thicker sheet is stiffer and feels more premium for perfumes and gift sets.
+
+## 4. Print
+
+- **Unprinted**: the lowest cost, with the product doing the talking
+- **1-colour logo**: an economical way to brand the box
+- **Full colour**: for detailed designs and patterns
+
+## 5. Extras
+
+A **hang tab** lets the box hang on a retail hook, and an **insert** holds the product in place. Each extra adds a little to the price.
+
+## PVC, PET or acrylic?
+
+- **PVC**: rigid and economical for retail display
+- **[PET boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pet-boxes)**: the clearest option and recyclable, suited to food and eco brands
+- **[Acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes)**: thick, reusable and premium, from just 10 boxes
+
+## Turnaround
+
+PVC boxes are produced in **8–12 business days** after proof approval and delivered across Pakistan.
+
+## How to get an exact price
+
+Send us your product size, quantity and print choice on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day.`,
+   },
+   {
       slug: 'visiting-card-price-pakistan',
       seoTitle: 'Visiting Card Price in Pakistan: What It Costs',
       title: 'Visiting card price in Pakistan: what decides the cost of business cards',
