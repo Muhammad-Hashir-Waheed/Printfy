@@ -134,7 +134,7 @@ export function MobileMenu({ trigger }: { trigger: ReactNode }) {
                            { href: '/quote', label: 'Request a quote', icon: MessageSquareQuote },
                            { href: '/contact', label: 'Help & contact', icon: HelpCircle },
                            { href: '/about', label: 'About Joji Arts', icon: Info },
-                           { href: '/blog', label: 'Ideas & guides', icon: Newspaper },
+                           { href: '/blog', label: 'Blog & price guides', icon: Newspaper },
                         ].map(({ href, label, icon: Icon }) => (
                            <li key={href}>
                               <Link href={href} className="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-muted">
