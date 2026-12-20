@@ -242,7 +242,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'A clear PVC box shows your product while protecting it, which is why it is the go-to packaging for cosmetics, perfumes, toys, sweets, dry fruit, gifts and accessories on a shop shelf. Joji Arts makes custom PVC boxes (often called acetate boxes) and other transparent packaging boxes for brands, retailers and gift shops in Lahore and across Pakistan.',
          'Boxes are made from rigid 0.25–0.5 mm PVC with crisp creases and a scratch-resistant finish, in small, medium, large or custom sizes. Order them unprinted, with a 1-colour logo or in full colour, and add a hang tab, window or insert if you need one. The minimum order is 100 boxes, produced in 8–12 business days after proof approval.',
-         'Looking for food-grade or recyclable boxes? See [PET boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pet-boxes) and [clear plastic boxes](/shop/acrylic-plastic-packaging/plastic-packaging/clear-plastic-boxes), or all our [plastic packaging](/shop/acrylic-plastic-packaging/plastic-packaging). For thicker, reusable boxes, see [acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes).',
+         'Looking for food-grade or recyclable boxes? See [PET boxes](/shop/acrylic-plastic-packaging/plastic-packaging/pet-boxes) and [clear plastic boxes](/shop/acrylic-plastic-packaging/plastic-packaging/clear-plastic-boxes), or all our [plastic packaging](/shop/acrylic-plastic-packaging/plastic-packaging). For thicker, reusable boxes, see [acrylic boxes](/shop/acrylic-plastic-packaging/acrylic-boxes), and read our [PVC box price guide](/blog/pvc-box-price-pakistan).',
       ],
       faqs: [
          {
