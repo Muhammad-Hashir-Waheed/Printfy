@@ -179,7 +179,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'signage-displays/sign-boards/front-lit-sign-boards': {
-      title: 'Front Lit Sign Boards in Lahore',
+      title: 'Front Light Boards & Frontlit Sign Boards in Lahore',
       description:
          'Front lit sign boards (frontlit or front light boards) for shops in Lahore: made to size in acrylic, ACP or 3D letters, with installation available.',
       heading: 'Front lit sign boards for shops and offices',
@@ -207,7 +207,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'signage-displays/sign-boards/shop-sign-boards': {
-      title: 'Shop Sign Boards in Lahore',
+      title: 'Shop Signage & Shop Sign Boards in Lahore',
       description:
          'Shop sign boards and signage in Lahore: acrylic, ACP, 3D, front lit and back lit shop signs made to size, with a free mock-up and installation.',
       heading: 'Shop sign boards and shop signage made in Lahore',
@@ -235,7 +235,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'acrylic-plastic-packaging/plastic-packaging/pvc-boxes': {
-      title: 'PVC Boxes & Transparent Packaging Boxes',
+      title: 'PVC Boxes & Clear Plastic Packaging Boxes in Lahore',
       description:
          'Custom PVC and acetate boxes made in Lahore: clear transparent packaging, plain or printed, with a hang tab if needed, in any size. From 100 boxes.',
       heading: 'Custom PVC boxes and transparent packaging',
@@ -263,7 +263,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'acrylic-plastic-packaging/acrylic-boxes/acrylic-display-boxes': {
-      title: 'Acrylic Display Boxes in Lahore',
+      title: 'Acrylic Display Boxes & Display Cases in Lahore',
       description:
          'Custom acrylic display boxes and cases, laser-cut in Lahore for retail counters, collectibles, models and awards. Clear or coloured acrylic, from 10 boxes.',
       heading: 'Custom acrylic display boxes and cases',
