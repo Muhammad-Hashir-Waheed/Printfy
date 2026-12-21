@@ -13,6 +13,104 @@ export type StaticBlogPost = {
 
 export const STATIC_BLOGS: StaticBlogPost[] = [
    {
+      slug: 'letterhead-size-printing-guide',
+      seoTitle: 'Letterhead Size & Printing Guide for Pakistan',
+      title: 'Letterhead size and printing guide: A4, paper and file setup',
+      description:
+         'Standard letterhead size (A4 in mm and inches), paper choices, file setup with bleed, and what to include on a company letterhead printed in Pakistan.',
+      image: '/catalog/c/printing/letterheads.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-21T00:00:00.000Z',
+      updatedAt: '2026-12-21T00:00:00.000Z',
+      content: `A printed letterhead makes every invoice, quotation and letter look official. Before you order [letterhead printing](/shop/printing/letterheads), here is what to get right.
+
+## Standard letterhead size
+
+- **A4:** 210 × 297 mm (8.27 × 11.69 inches). This is the standard in Pakistan for offices, schools and companies
+- **US Letter:** 8.5 × 11 inches (216 × 279 mm), for companies that work with US clients
+
+We print both sizes.
+
+## Paper choices
+
+- **100 gsm uncoated:** the everyday choice for letters and invoices
+- **120 gsm premium:** thicker and more substantial for proposals and formal letters
+- **Textured or laid:** a classic, premium feel
+
+All our letterheads are **laser and inkjet printer safe**, so you can print on them in the office.
+
+## What to include
+
+- **Header:** logo and company name
+- **Contact details:** address, phone, email and website, in the header or footer
+- **Registration details:** NTN or registration number if your business needs them
+- **Space:** leave plenty of room for the letter itself. A busy letterhead looks cluttered
+
+Choose **front only**, or **front and back** if you want a pattern or details on the reverse. For multi-page letters, add matching [continuation sheets](/shop/printing/letterheads/continuation-sheets) with just a small logo.
+
+## How to set up your file
+
+- **Bleed:** add **3 mm** on every edge if your design touches the edge of the page
+- **Safe area:** keep text at least **3 mm inside** the trim line
+- **Resolution:** **300 DPI**, with fonts converted to outlines
+- **Format:** a print-ready **PDF** is best
+
+Every order gets a free artwork check before printing.
+
+## Order your letterheads
+
+Letterheads start from **100 sheets**, ready in **3–5 business days** after proof approval. Match them with [envelopes](/shop/printing/envelopes) and [visiting cards](/shop/printing/business-cards) for a complete stationery set, and see our [visiting card size guide](/blog/visiting-card-size-pakistan). Send your design on WhatsApp (0315-6111181) or through the [quote form](/quote).`,
+   },
+   {
+      slug: 'visiting-card-size-pakistan',
+      seoTitle: 'Visiting Card Size in Pakistan (mm & Inches)',
+      title: 'Visiting card size in Pakistan: mm, inches and file setup',
+      description:
+         'Standard visiting card size in Pakistan in mm and inches, print-ready file setup with bleed, and design tips for business cards that look professional.',
+      image: '/catalog/c/printing/business-cards.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-21T00:00:00.000Z',
+      updatedAt: '2026-12-21T00:00:00.000Z',
+      content: `Getting the size and file setup right is the difference between a crisp visiting card and one with white edges or cut-off text. Here is everything you need before you send your design for [visiting card printing](/shop/printing/business-cards).
+
+## Standard visiting card size
+
+- **Standard size we print:** 85 × 55 mm, which is about **3.35 × 2.17 inches**
+- **US size:** 3.5 × 2 inches (88.9 × 50.8 mm). Some designers use this size, so check your file before you print
+
+If your design is made at 3.5 × 2 inches, tell us and we will check it fits, or resize it for you.
+
+## How to set up your file
+
+- **Bleed:** add **3 mm** of background on every edge. For an 85 × 55 mm card, the file should be **91 × 61 mm**
+- **Safe area:** keep text and logos at least **3 mm inside** the trim line, so nothing gets cut off
+- **Resolution:** **300 DPI** at final size. Never enlarge a small logo
+- **Fonts:** convert text to outlines, or send the fonts with your file
+- **Format:** a print-ready **PDF** is best. AI, PSD and high-resolution PNG or JPG also work
+
+Every order gets a free artwork check, so we will point out anything that will not print well before printing.
+
+## Design tips for a professional card
+
+- **Keep it simple:** your name, role, phone, email, website and logo are enough
+- **Use the back:** put your logo, a QR code or an Urdu version on the back
+- **Make the phone number easy to read:** at least 8 pt, in a clear font
+- **Mind thin lines:** very thin lines and tiny text can fill in, especially on [kraft cards](/shop/printing/business-cards/kraft-business-cards)
+
+## Choosing stock and finish
+
+- **350 gsm silk:** the everyday standard, as on our [standard cards](/shop/printing/business-cards/standard-business-cards)
+- **400 gsm matte:** thicker and modern, as on our [premium matte cards](/shop/printing/business-cards/premium-matte-business-cards)
+- **600 gsm luxe:** very thick and premium
+- **Finishes:** soft-touch, [spot UV](/shop/printing/business-cards/spot-uv-business-cards) or [gold foil](/shop/printing/business-cards/foil-business-cards) on the logo
+
+For costs, read our [visiting card price guide](/blog/visiting-card-price-pakistan).
+
+## Order your cards
+
+Cards start from **100**, printed in **3–5 business days**. Pick them up at Lakshmi Chowk, Lahore, or get delivery anywhere in Pakistan. Send your design on WhatsApp (0315-6111181) or through the [quote form](/quote). If you do not have a design yet, our team can lay one out for you.`,
+   },
+   {
       slug: 'pvc-box-price-pakistan',
       seoTitle: 'PVC Box Price in Pakistan: Clear Box Guide',
       title: 'PVC box price in Pakistan: what clear plastic boxes cost',
@@ -111,7 +209,7 @@ Cards are printed in **3–5 business days** after you approve the proof. You ca
 
 ## How to get an exact price
 
-Send us your card details, quantity and preferred finish on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day. Matching [letterheads](/shop/printing/letterheads) and [envelopes](/shop/printing/envelopes) are available in the same style.`,
+Send us your card details, quantity and preferred finish on WhatsApp (0315-6111181) or through the [quote form](/quote). You get a fixed price, with every quantity tier shown, within one business day. For sizes and file setup, see our [visiting card size guide](/blog/visiting-card-size-pakistan). Matching [letterheads](/shop/printing/letterheads) and [envelopes](/shop/printing/envelopes) are available in the same style.`,
    },
    {
       slug: 'display-rack-price-pakistan',

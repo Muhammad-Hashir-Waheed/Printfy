@@ -1104,7 +1104,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'A printed letterhead makes every invoice, quotation and letter look official. Joji Arts prints letterheads in Lahore for companies, schools, clinics, law firms, NGOs and shops.',
          'Choose a [standard letterhead](/shop/printing/letterheads/standard-letterhead), [premium textured letterhead](/shop/printing/letterheads/premium-textured-letterhead), [two-sided letterhead](/shop/printing/letterheads/two-sided-letterhead) or matching [continuation sheets](/shop/printing/letterheads/continuation-sheets). Letterheads are printed on 100 gsm uncoated, 120 gsm premium or textured laid paper in A4 or US Letter, and are laser and inkjet printer safe, so you can print on them in the office.',
-         'The minimum order is 100 sheets, ready in 3–5 business days after proof approval. Match them with [business cards](/shop/printing/business-cards) and [envelopes](/shop/printing/envelopes) for a complete stationery set.',
+         'The minimum order is 100 sheets, ready in 3–5 business days after proof approval. Match them with [business cards](/shop/printing/business-cards) and [envelopes](/shop/printing/envelopes) for a complete stationery set. See our [letterhead size and printing guide](/blog/letterhead-size-printing-guide).',
       ],
       faqs: [
          {
@@ -2040,7 +2040,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'A good business card, or visiting card as most people in Pakistan call it, is still the quickest way to leave a lasting impression. Joji Arts prints [standard business cards](/shop/printing/business-cards/standard-business-cards), [premium matte cards](/shop/printing/business-cards/premium-matte-business-cards), [spot UV cards](/shop/printing/business-cards/spot-uv-business-cards), [foil business cards](/shop/printing/business-cards/foil-business-cards), recycled [kraft business cards](/shop/printing/business-cards/kraft-business-cards) and rounded-corner cards.',
          'Choose 350 gsm silk, 400 gsm matte or thick 600 gsm luxe paper, or recycled kraft, printed on one or both sides at the standard 85 × 55 mm size. Finish with matte, gloss, soft-touch or spot UV, with square or rounded corners. Cards start from 100 and are printed in 3–5 business days, with a free design check and Pantone-accurate colour.',
-         'Pick up from our studio at Lakshmi Chowk, Lahore, or have your cards delivered anywhere in Pakistan. Matching [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes) and [flyers](/shop/printing/flyers) are available in the same style. See our [visiting card price guide](/blog/visiting-card-price-pakistan).',
+         'Pick up from our studio at Lakshmi Chowk, Lahore, or have your cards delivered anywhere in Pakistan. Matching [letterheads](/shop/printing/letterheads), [envelopes](/shop/printing/envelopes) and [flyers](/shop/printing/flyers) are available in the same style. See our [visiting card price guide](/blog/visiting-card-price-pakistan) and [visiting card size and file setup guide](/blog/visiting-card-size-pakistan).',
       ],
       faqs: [
          {
