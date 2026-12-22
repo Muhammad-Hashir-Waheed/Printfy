@@ -485,9 +485,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'signage-displays/digital-sign-boards/electronic-message-boards': {
-      title: 'Electronic Notice Boards & Message Boards',
+      title: 'Electronic & Digital Message Boards in Pakistan',
       description:
-         'Electronic notice boards and message boards for schools, clinics, mosques and offices in Pakistan. Update by Wi-Fi, 4G or USB, with installation.',
+         'Electronic and digital message boards and notice boards for schools, clinics, mosques and offices in Pakistan. Update by Wi-Fi, 4G or USB, installed.',
       heading: 'Electronic notice boards and message boards',
       paragraphs: [
          'An electronic notice board replaces paper notices with clear, bright messages you can change in seconds. Joji Arts supplies and installs electronic message boards for schools, colleges, clinics and hospitals, mosques, offices, factories and reception areas.',
@@ -820,10 +820,10 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'display-racks/countertop-racks': {
-      title: 'Countertop Display Stands & Counter Racks',
+      title: 'Counter Display Stands & Countertop Stands in Lahore',
       description:
-         'Countertop display stands for checkouts and counters: acrylic, tiered and rotating displays, checkout racks and brochure holders, made in Lahore.',
-      heading: 'Countertop display stands and checkout racks',
+         'Counter display stands and countertop stands for shops and checkouts: acrylic, tiered and rotating counter stands and brochure holders, made in Lahore.',
+      heading: 'Counter display stands and countertop stands',
       paragraphs: [
          'The checkout counter is where impulse buys happen. Joji Arts makes countertop displays for shops, pharmacies, cafés, salons and brands placing products at the till.',
          'Choose an [acrylic countertop display](/shop/display-racks/countertop-racks/acrylic-countertop-display), a [checkout counter rack](/shop/display-racks/countertop-racks/checkout-counter-rack), a [tiered countertop stand](/shop/display-racks/countertop-racks/tiered-countertop-stand), a [rotating countertop display](/shop/display-racks/countertop-racks/rotating-countertop-display) or a [brochure and card holder](/shop/display-racks/countertop-racks/brochure-and-card-holder). Stands are made in acrylic, MDF or powder-coated metal and branded with your logo.',
