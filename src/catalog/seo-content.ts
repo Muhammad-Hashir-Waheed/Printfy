@@ -87,9 +87,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'bags/fabric-bags/cotton-drawstring-bag': {
-      title: 'Custom Cotton Drawstring Bags in Pakistan',
+      title: 'Custom Drawstring Bags & Cotton Pouches in Pakistan',
       description:
-         'Custom printed cotton drawstring bags made by the manufacturer in Lahore: screen print, DTF or embroidery. Bulk prices for companies, from 50 bags.',
+         'Custom printed cotton drawstring bags and drawstring pouches made in Lahore: screen print, DTF or embroidery. Bulk prices for companies, from 50.',
       heading: 'Custom printed cotton drawstring bags',
       paragraphs: [
          'Cotton drawstring bags are one of the most useful branded items you can give away: people carry them to the gym, school, events and on trips, so your logo keeps travelling. Joji Arts makes custom drawstring bags for brands, schools, gyms, conferences, wedding favours and retail packaging.',
@@ -402,9 +402,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'packaging/folding-cartons/cosmetic-set-carton': {
-      title: 'Folding Cartons for Cosmetics',
+      title: 'Cosmetic Folding Carton Printing in Pakistan',
       description:
-         'Printed folding cartons for cosmetics, skincare and beauty sets: 350–400 gsm board, foil, spot UV and windows. Made in Lahore from 100 cartons.',
+         'Cosmetic folding carton printing for beauty and personal care brands: 350–400 gsm board, foil, spot UV and windows. Made in Lahore from 100 cartons.',
       heading: 'Printed folding cartons for cosmetics and skincare',
       paragraphs: [
          'Cosmetic folding cartons protect creams, serums, lipsticks, oils and beauty gift sets, and make them look premium on the shelf. Joji Arts prints custom cosmetic cartons for skincare, makeup, haircare and fragrance brands across Pakistan, from new brands to established ones.',
@@ -1769,9 +1769,9 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'bags/fabric-bags': {
-      title: 'Custom Cotton & Drawstring Bags in Pakistan',
+      title: 'Custom Tote Bags & Fabric Bags in Pakistan',
       description:
-         'Custom printed cotton drawstring bags, canvas totes, jute and non-woven bags in Pakistan. Screen print, full-colour DTF or embroidery. From 50 bags.',
+         'Custom tote bags and fabric bags in Pakistan: printed canvas totes, cotton drawstring bags, jute and non-woven bags. Screen print, DTF or embroidery.',
       heading: 'Custom cotton, canvas, jute and drawstring bags',
       paragraphs: [
          'Reusable fabric bags carry your logo for months, not minutes, which makes them one of the best-value branded items you can order. Joji Arts makes [custom cotton drawstring bags](/shop/bags/fabric-bags/cotton-drawstring-bag), [canvas tote bags](/shop/bags/fabric-bags/canvas-tote-bag), [jute bags](/shop/bags/fabric-bags/jute-bag), [non-woven bags](/shop/bags/fabric-bags/non-woven-bag), [foldable shopping bags](/shop/bags/fabric-bags/foldable-shopping-bag) and [velvet pouches](/shop/bags/fabric-bags/velvet-pouch) for jewellery and gifts.',
