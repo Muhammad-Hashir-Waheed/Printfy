@@ -77,7 +77,14 @@ export default async function CategoryPage(props: Params) {
                            </span>
                         ) : null}
                      </p>
-                     <h1 className={cn('display-xl mt-3', dark && 'neon-text')}>{category.name}</h1>
+                     <h1 className={cn('display-xl mt-3', dark && 'neon-text')}>
+                        {category.name}
+                        {seo?.title ? (
+                           <span className={cn('mt-3 block font-sans text-lg font-semibold leading-snug tracking-normal [text-shadow:none] sm:text-xl', dark ? 'text-white/80' : 'text-ink/70')}>
+                              {seo.title}
+                           </span>
+                        ) : null}
+                     </h1>
                      {signature ? (
                         <p className="mt-3 bg-[linear-gradient(100deg,#B8892B,#D9AE4F_45%,#A8792A)] bg-clip-text font-display text-2xl font-bold italic text-transparent sm:text-3xl">
                            {signature.promise}

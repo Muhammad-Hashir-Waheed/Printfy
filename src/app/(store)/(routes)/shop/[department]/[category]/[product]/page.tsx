@@ -129,6 +129,11 @@ export default async function ProductPage(props: Params) {
                </p>
                <h1 className="mt-2 font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.03em] sm:text-5xl">
                   {product.name}
+                  {productSeo?.title ? (
+                     <span className="mt-3 block font-sans text-base font-semibold leading-snug tracking-normal text-ink/70 sm:text-lg">
+                        {productSeo.title}
+                     </span>
+                  ) : null}
                </h1>
                <p className="mt-4 text-[17px] leading-relaxed text-muted-foreground">{product.summary}</p>
                <PriceTag product={product} className="mt-3 text-base" />
