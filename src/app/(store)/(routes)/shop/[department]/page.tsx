@@ -78,7 +78,14 @@ export default async function DepartmentPage(props: Params) {
                   <p className="eyebrow mt-10" style={{ color: dark ? '#ff7ab8' : dept.accent }}>
                      {dept.categories.length} categories · {dept.productCount} products
                   </p>
-                  <h1 className={cn('display-xl mt-4', dark ? 'neon-text animate-flicker' : 'animate-in fade-in-0 slide-in-from-bottom-4 duration-700')}>{dept.name}</h1>
+                  <h1 className={cn('display-xl mt-4', dark ? 'neon-text animate-flicker' : 'animate-in fade-in-0 slide-in-from-bottom-4 duration-700')}>
+                     {dept.name}
+                     {seo?.title ? (
+                        <span className={cn('mt-3 block font-sans text-lg font-semibold leading-snug tracking-normal [text-shadow:none] [animation:none] sm:text-xl', dark ? 'text-white/80' : 'text-ink/70')}>
+                           {seo.title}
+                        </span>
+                     ) : null}
+                  </h1>
                   <p className={cn('mt-3 font-display text-2xl font-semibold tracking-tight', dark ? 'text-white/90' : 'text-ink/80')}>
                      {dept.tagline}
                   </p>
