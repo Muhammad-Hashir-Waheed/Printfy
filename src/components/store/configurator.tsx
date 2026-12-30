@@ -13,6 +13,7 @@ import { useRouter } from 'next/navigation'
 import { METALLIC_IMAGE_KEY } from '@/catalog/presets'
 import { useEffect, useMemo, useState } from 'react'
 
+import { WhatsAppIcon } from './brand-icons'
 import { useProductFinish } from './product-finish'
 
 const METAL_SWATCH: Record<string, string> = {
@@ -45,6 +46,13 @@ export function Configurator({ productKey }: { productKey: string }) {
    const designFee = mode === 'design' ? DESIGN_SERVICE_FEE : 0
    const listName = config.showPrices ? 'cart' : 'quote list'
    const total = Math.round((price.total + designFee) * 100) / 100
+
+   // Quote-only products (racks, LED…) have no options or quantity to pick, so only the name goes in
+   const picked = Object.values(selections).join(', ')
+   const waText = product.quote
+      ? `Hi Joji Arts, I'd like a quote for ${product.name}.`
+      : `Hi Joji Arts, I'd like a quote for ${units(qty, preset.unit)} of ${product.name}${picked ? ` (${picked})` : ''}.`
+   const waHref = `${config.whatsappUrl.split('?')[0]}?text=${encodeURIComponent(waText)}`
 
    function addToCart(goToCart: boolean) {
       if (mode === 'upload' && uploading) {
@@ -129,6 +137,14 @@ export function Configurator({ productKey }: { productKey: string }) {
                >
                   <MessageSquareQuote className="h-5 w-5" /> Request a quote
                </Link>
+               <a
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-flex h-14 w-full items-center justify-center gap-2 rounded-full bg-[#25D366] text-base font-semibold text-white transition hover:bg-[#1ebe5b]"
+               >
+                  <WhatsAppIcon className="h-5 w-5" /> Ask on WhatsApp
+               </a>
             </div>
          </div>
       )
@@ -405,6 +421,14 @@ export function Configurator({ productKey }: { productKey: string }) {
                   >
                      Request a quote <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </button>
+                  <a
+                     href={waHref}
+                     target="_blank"
+                     rel="noopener noreferrer"
+                     className="inline-flex h-14 items-center justify-center gap-2 rounded-full bg-[#25D366] text-base font-semibold text-white transition hover:bg-[#1ebe5b] sm:col-span-2"
+                  >
+                     <WhatsAppIcon className="h-5 w-5" /> Ask on WhatsApp
+                  </a>
                </div>
                <p className="relative mt-4 flex items-center gap-2 text-xs text-white/60">
                   <Clock className="h-3.5 w-3.5" /> Pricing within 1 business day · production {preset.leadTime}
@@ -421,6 +445,15 @@ export function Configurator({ productKey }: { productKey: string }) {
                      {config.showPrices ? money(total) : product.name}
                   </p>
                </div>
+               <a
+                  href={waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Ask about this product on WhatsApp"
+                  className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#25D366] text-white transition hover:bg-[#1ebe5b]"
+               >
+                  <WhatsAppIcon className="h-6 w-6" />
+               </a>
                <button
                   type="button"
                   onClick={() => addToCart(false)}

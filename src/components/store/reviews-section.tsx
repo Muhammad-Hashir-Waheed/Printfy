@@ -53,12 +53,17 @@ export function ReviewsSection({ data }: { data: ReviewsData | null }) {
             </div>
          </div>
 
-         <ul className="no-scrollbar -mx-4 mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 md:mx-0 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible md:px-0 md:pb-0">
+         <ul
+            className={cn(
+               'no-scrollbar -mx-4 mt-8 flex snap-x snap-mandatory items-start gap-4 overflow-x-auto px-4 pb-2 md:mx-0 md:grid md:gap-5 md:overflow-visible md:px-0 md:pb-0',
+               reviews.length === 4 ? 'md:grid-cols-2 lg:grid-cols-4' : 'md:grid-cols-3'
+            )}
+         >
             {reviews.map((r, i) => (
                <li key={`${r.author}-${i}`} className="w-[85%] max-w-[360px] shrink-0 snap-start md:w-auto md:max-w-none">
-                  <article className="flex h-full flex-col rounded-3xl border bg-white p-6 shadow-sm">
+                  <article className="flex flex-col rounded-3xl border bg-white p-6 shadow-sm">
                      <Stars rating={r.rating} />
-                     <p className="mt-4 line-clamp-5 flex-1 text-[15px] leading-relaxed text-foreground/85">{r.text}</p>
+                     <p className={cn('mt-4 text-[15px] leading-relaxed text-foreground/85', data.source === 'google-api' && 'line-clamp-5')}>{r.text}</p>
                      <footer className="mt-5 flex items-center gap-3 border-t pt-4">
                         {r.photo ? (
                            // eslint-disable-next-line @next/next/no-img-element -- Google's photo URL, shown as returned

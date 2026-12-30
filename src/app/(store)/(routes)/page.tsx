@@ -450,12 +450,12 @@ function Industries() {
 
 function PackagingBento() {
    const keys = [
+      'food-packaging/food-boxes',
+      'display-racks/floor-standing-racks',
       'retail-packaging/product-boxes',
-      'packaging/folding-cartons',
-      'food-packaging/cups',
-      'labels-stickers/stickers',
       'bags/paper-bags',
-      'bags/fabric-bags',
+      'printing/business-cards',
+      'food-packaging/cups',
    ]
    return (
       <section className="page-shell py-12 sm:py-16">
@@ -607,13 +607,13 @@ export default async function HomePage() {
          <SignatureThree />
          <DepartmentRail />
          <Popular />
+         <ReviewsSection data={reviews} />
+         <PackagingBento />
          <KineticBand />
          <SignageFeature />
-         <PackagingBento />
          <AcrylicSpotlight />
          <HowItWorks />
          <Industries />
-         <ReviewsSection data={reviews} />
          <SeoContentSection content={HOME_SEO} />
          <QuoteBand image="/catalog/c/packaging/mailer-boxes.jpg" />
       </>

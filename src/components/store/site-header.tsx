@@ -57,7 +57,7 @@ function CartButton() {
                </span>
             ) : null}
          </span>
-         <span className="hidden text-sm font-semibold xl:inline">{label}</span>
+         <span className="hidden whitespace-nowrap text-sm font-semibold xl:inline">{label}</span>
       </Link>
    )
 }
@@ -504,11 +504,11 @@ export function SiteHeader() {
                   <button
                      type="button"
                      onClick={() => setSearchOpen(true)}
-                     className="group mx-auto hidden h-12 max-w-xl flex-1 items-center gap-3 rounded-full border border-ink/10 bg-white/90 pl-4 pr-2 text-left text-[15px] text-muted-foreground shadow-[inset_0_1px_0_rgba(255,255,255,.8),0_1px_2px_rgba(30,20,10,.06)] transition hover:border-ink/30 hover:shadow-[0_10px_30px_-15px_rgba(30,20,10,.35)] md:flex"
+                     className="group mx-auto hidden h-12 min-w-0 max-w-xl flex-1 items-center gap-3 rounded-full border border-ink/10 bg-white/90 pl-4 pr-2 text-left text-[15px] text-muted-foreground shadow-[inset_0_1px_0_rgba(255,255,255,.8),0_1px_2px_rgba(30,20,10,.06)] transition hover:border-ink/30 hover:shadow-[0_10px_30px_-15px_rgba(30,20,10,.35)] md:flex"
                   >
                      <Search className="h-[18px] w-[18px] transition group-hover:scale-110 group-hover:text-primary" />
                      <span className="flex-1 truncate">Search boxes, cards, neon signs…</span>
-                     <kbd className="hidden rounded-full bg-muted px-2.5 py-1 font-sans text-xs font-semibold text-foreground/60 lg:inline">Ctrl K</kbd>
+                     <kbd className={cn('hidden rounded-full bg-muted px-2.5 py-1 font-sans text-xs font-semibold text-foreground/60', !compact && 'lg:inline')}>Ctrl K</kbd>
                   </button>
 
                   <div className="ml-auto flex items-center gap-1 md:ml-0">
@@ -564,7 +564,7 @@ export function SiteHeader() {
                <div
                   className={cn(
                      'hidden overflow-hidden transition-all duration-500 [transition-timing-function:cubic-bezier(.2,.7,.2,1)] lg:block',
-                     compact ? 'max-h-0 opacity-0' : 'max-h-16 opacity-100'
+                     compact ? 'pointer-events-none invisible max-h-0 opacity-0' : 'max-h-16 opacity-100'
                   )}
                >
                   <DepartmentRow openSlug={openSlug} onOpen={openSoon} onClose={closeAll} />

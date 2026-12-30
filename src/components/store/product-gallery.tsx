@@ -41,8 +41,8 @@ export function ProductGallery({
    }, [metallic])
 
    return (
-      <div className="lg:sticky lg:top-[150px]">
-         <div className={cn('relative aspect-square overflow-hidden rounded-[2rem] sm:aspect-[5/4]', dark ? 'bg-[#140d18]' : 'bg-muted')}>
+      <div className="lg:sticky lg:top-[100px] lg:self-start">
+         <div className={cn('relative aspect-square overflow-hidden rounded-[2rem] sm:aspect-[5/4] lg:max-h-[calc(100vh-300px)]', dark ? 'bg-[#140d18]' : 'bg-muted')}>
             <CatalogImage
                key={showMetal ? `metal-${metallic}` : index}
                image={showMetal ? metalImage : current?.image ?? null}

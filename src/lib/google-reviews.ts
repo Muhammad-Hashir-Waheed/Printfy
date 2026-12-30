@@ -97,7 +97,7 @@ function fromManualFile(): ReviewsData | null {
       count: MANUAL_SUMMARY?.count ?? null,
       reviews: MANUAL_REVIEWS.slice(0, 6).map((r) => ({ author: r.author, photo: r.photo, rating: r.rating, text: r.text, date: r.date })),
       mapsUrl,
-      writeReviewUrl: placeId ? `https://search.google.com/local/writereview?placeid=${encodeURIComponent(placeId)}` : mapsUrl,
+      writeReviewUrl: placeId ? `https://search.google.com/local/writereview?placeid=${encodeURIComponent(placeId)}` : config.googleReviewUrl || mapsUrl,
    }
 }
 

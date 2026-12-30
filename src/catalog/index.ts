@@ -311,18 +311,18 @@ export function isSignature(product: Pick<Product, 'departmentSlug' | 'categoryS
 export const BUNDLE_KEY = 'custom-packaging/custom-printing/brand-launch-kit'
 
 export const POPULAR_KEYS = [
-   'packaging/rigid-boxes/magnetic-closure-box',
+   'food-packaging/food-boxes/branded-burger-box',
+   'display-racks/floor-standing-racks/pharmacy-display-rack',
+   'printing/business-cards/standard-business-cards',
+   'bags/paper-bags/paper-shopping-bag',
+   'retail-packaging/product-boxes/cosmetic-product-box',
+   'food-packaging/cups/hot-paper-cup',
+   'display-racks/cosmetic-beauty-racks/makeup-display-stand',
    'packaging/mailer-boxes/branded-mailer-box',
-   'printing/business-cards/foil-business-cards',
-   'packaging/rigid-boxes/drawer-rigid-box',
-   'packaging/mailer-boxes/kraft-mailer-box',
-   'printing/business-cards/spot-uv-business-cards',
-   'packaging/rigid-boxes/premium-rigid-box',
-   'printing/business-cards/premium-matte-business-cards',
-   'signage-displays/neon-signs/custom-neon-signs',
-   'acrylic-plastic-packaging/acrylic-boxes/acrylic-gift-boxes',
-   'labels-stickers/stickers/die-cut-stickers',
-   'food-packaging/food-boxes/custom-pizza-box',
+   'bags/fabric-bags/cotton-drawstring-bag',
+   'food-packaging/food-boxes/fries-and-nugget-carton',
+   'packaging/rigid-boxes/magnetic-closure-box',
+   'display-racks/countertop-racks/tiered-countertop-stand',
 ]
 
 export function popularProducts() {
@@ -331,9 +331,25 @@ export function popularProducts() {
 
 /* ─────────────────────────── Search ─────────────────────────── */
 
+/** Local / everyday words → catalog words. Phrases first, then single words. */
+const SEARCH_SYNONYMS: [RegExp, string][] = [
+   [/\bvisiting\s*cards?\b/g, 'business card'],
+   [/\bletter\s*pads?\b/g, 'letterhead'],
+   [/\bpana\s*flex\b/g, 'flex'],
+   [/\bflex\s*banners?\b/g, 'banner'],
+   [/\bpamphlets?\b/g, 'flyer'],
+   [/\bstandees?\b/g, 'roll-up'],
+   [/\bmithai\b/g, 'sweet'],
+]
+
+function normalizeQuery(query: string) {
+   let q = query.toLowerCase()
+   for (const [re, to] of SEARCH_SYNONYMS) q = q.replace(re, to)
+   return q
+}
+
 export function searchProducts(query: string, limit = 60) {
-   const terms = query
-      .toLowerCase()
+   const terms = normalizeQuery(query)
       .replace(/&/g, ' and ')
       .split(/[^a-z0-9]+/)
       .filter((t) => t.length > 1)
@@ -365,7 +381,7 @@ export function searchProducts(query: string, limit = 60) {
 }
 
 export function searchCategories(query: string, limit = 6) {
-   const q = query.trim().toLowerCase()
+   const q = normalizeQuery(query).trim()
    if (q.length < 2) return []
    return CATALOG.categories
       .filter((c) => !c.external && (c.name.toLowerCase().includes(q) || c.departmentName.toLowerCase().includes(q)))

@@ -20,7 +20,17 @@ export type ManualReview = {
    photo?: string
 }
 
-export const MANUAL_REVIEWS: ManualReview[] = []
+export const MANUAL_REVIEWS: ManualReview[] = [
+   {
+      author: 'Ali Ammar',
+      rating: 5,
+      text: 'Great experience with JOJI ARTS! They offer a wide variety of high-quality packaging solutions, including custom boxes, luxury packaging, food boxes, shopping bags, and much more. Excellent designs, premium quality, and professional service. Highly recommended for anyone looking for customized packaging!',
+      date: 'November 2026',
+   },
+   { author: 'Moazan', rating: 5, text: 'Great experience, will definitely order again', date: 'November 2026' },
+   { author: 'ABDULQAYYUM HAFIZ', rating: 5, text: 'Good Printing and Good Work Best Service, Best Quality', date: 'November 2026' },
+   { author: 'Hassan Israr', rating: 5, text: 'Good printing', date: 'November 2026' },
+]
 
 /** The overall rating and total count shown on the listing, copied by hand. Leave null to hide the summary line. */
-export const MANUAL_SUMMARY: { rating: number; count: number } | null = null
+export const MANUAL_SUMMARY: { rating: number; count: number } | null = { rating: 5, count: 5 }

@@ -3,7 +3,7 @@
 import { DEPARTMENTS, getCategory, SIGNATURE_CATEGORIES, type Department } from '@/catalog'
 import config from '@/config/site'
 import { cn } from '@/lib/utils'
-import { ArrowUp, ArrowUpRight, Facebook, Instagram, Mail, MapPin, Phone, Sparkle, Star } from 'lucide-react'
+import { ArrowUp, ArrowUpRight, Clock, Facebook, Instagram, Mail, MapPin, Phone, Sparkle, Star } from 'lucide-react'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 
@@ -161,7 +161,7 @@ const SOCIALS = [
    { label: 'Instagram', href: config.links.instagram, icon: Instagram },
    { label: 'Facebook', href: config.links.facebook, icon: Facebook },
    { label: 'TikTok', href: config.links.tiktok, icon: TikTokIcon },
-   { label: 'Google Maps', href: config.links.googleMaps, icon: MapPin },
+   { label: 'Get directions', href: config.links.googleMaps, icon: MapPin, showLabel: true },
 ].filter((l) => l.href)
 
 /** Phone, WhatsApp and both inboxes, each with a matching icon (the address follows below). */
@@ -172,6 +172,22 @@ const CONTACT_LINES = [
    { icon: Mail, label: config.email, href: `mailto:${config.email}`, hint: '', external: false },
    { icon: Star, label: 'Review us on Google', href: config.googleReviewUrl, hint: '', external: true },
 ]
+
+const WEEK = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
+
+/** "21:00" → "9 pm" */
+function clock(time: string) {
+   const [h, m] = time.split(':').map(Number)
+   return `${h % 12 || 12}${m ? `:${String(m).padStart(2, '0')}` : ''} ${h < 12 ? 'am' : 'pm'}`
+}
+
+/** "Mon–Sat, 11 am – 9 pm · Sunday closed", from config.hours (an unbroken run of days) */
+function openingHours() {
+   const { days, opens, closes } = config.hours
+   const closed = WEEK.filter((d) => !days.includes(d))
+   const range = `${days[0].slice(0, 3)}–${days[days.length - 1].slice(0, 3)}`
+   return `${range}, ${clock(opens)} – ${clock(closes)}${closed.length ? ` · ${closed.join(', ')} closed` : ''}`
+}
 
 export function SiteFooter() {
    return (
@@ -283,9 +299,13 @@ export function SiteFooter() {
                            {config.address.line2}, {config.address.city}, {config.address.country}
                         </address>
                      </a>
+                     <p className="mt-3 flex items-start gap-2.5 text-sm leading-relaxed text-white/60">
+                        <Clock className="mt-0.5 h-4 w-4 shrink-0 text-white/50" />
+                        {openingHours()}
+                     </p>
                      {SOCIALS.length ? (
                         <ul className="mt-6 flex flex-wrap gap-2" aria-label="Joji Arts on social media">
-                           {SOCIALS.map(({ label, href, icon: Icon }) => (
+                           {SOCIALS.map(({ label, href, icon: Icon, showLabel }) => (
                               <li key={label}>
                                  <a
                                     href={href}
@@ -293,9 +313,13 @@ export function SiteFooter() {
                                     rel="noopener noreferrer"
                                     aria-label={label}
                                     title={label}
-                                    className="grid h-10 w-10 place-items-center rounded-full border border-white/15 text-white/75 transition hover:border-white hover:bg-white hover:text-ink"
+                                    className={cn(
+                                       'inline-flex h-10 items-center justify-center gap-2 rounded-full border border-white/15 text-sm font-medium text-white/75 transition hover:border-white hover:bg-white hover:text-ink',
+                                       showLabel ? 'px-4' : 'w-10'
+                                    )}
                                  >
                                     <Icon className="h-[18px] w-[18px]" />
+                                    {showLabel ? label : null}
                                  </a>
                               </li>
                            ))}
@@ -345,7 +369,7 @@ export function SiteFooter() {
                   <p>
                      © {new Date().getFullYear()} {config.name}. All rights reserved.
                   </p>
-                  <p>Crafted with care · Photos via Pixabay · Video via Pexels</p>
+                  <p>Crafted with care in Lahore</p>
                </div>
             </div>
          </Spotlight>

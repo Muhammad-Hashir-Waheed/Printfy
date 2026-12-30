@@ -20,8 +20,8 @@ function prefersReducedMotion() {
 const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect
 
 /** Reveals start this far below the screen edge, so content is in place before it scrolls in. */
-const REVEAL_MARGIN = '0px 0px 15% 0px'
-const REVEAL_MS = 420
+const REVEAL_MARGIN = '0px 0px 60% 0px'
+const REVEAL_MS = 300
 const MAX_Y = 16
 const MAX_STAGGER = 60
 const MAX_GROUP_DELAY = 300
@@ -32,7 +32,7 @@ type RevealState = 'shown' | 'hidden' | 'revealed'
  * Progressive reveal. Content is visible in the server HTML and stays visible if JS never runs.
  * After hydration, only elements still well below the screen are hidden; each one fades back in
  * just before it scrolls into view. Elements already on (or near) the screen are never hidden,
- * and reduced-motion visitors get no reveal at all.
+ * and reduced-motion, phone and touch-screen visitors get no reveal at all.
  */
 function useReveal<T extends Element>() {
    const ref = useRef<T>(null)
@@ -41,6 +41,7 @@ function useReveal<T extends Element>() {
    useIsoLayoutEffect(() => {
       const node = ref.current
       if (!node || prefersReducedMotion() || !('IntersectionObserver' in window)) return
+      if (window.matchMedia('(max-width: 767px)').matches || window.matchMedia('(pointer: coarse)').matches) return
       // Before paint, so nothing on screen ever blinks out
       if (node.getBoundingClientRect().top < window.innerHeight * 1.15) return
       setState('hidden')

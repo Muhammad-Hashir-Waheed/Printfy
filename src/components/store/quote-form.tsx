@@ -11,6 +11,8 @@ import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useMemo, useState } from 'react'
 
+import { WhatsAppIcon } from './brand-icons'
+
 type Form = {
    name: string
    email: string
@@ -209,11 +211,24 @@ export function QuoteForm() {
 
    return (
       <form onSubmit={submit} noValidate className="rounded-[2rem] border bg-white p-5 sm:p-8">
+         <p className="mb-5 text-sm">
+            <strong>Prefer WhatsApp?</strong>{' '}
+            <a
+               href={config.whatsappUrl}
+               target="_blank"
+               rel="noopener noreferrer"
+               className="font-semibold text-emerald-700 underline underline-offset-2 hover:text-emerald-800"
+            >
+               <WhatsAppIcon className="mr-1 inline h-4 w-4 align-[-3px]" />
+               Message us on {config.phoneIntl.replace('+92-', '0')}
+            </a>{' '}
+            and we&apos;ll quote you there.
+         </p>
          <div className="grid gap-4 sm:grid-cols-2">
             {field('name', 'Your name *', { autoComplete: 'name' })}
             {field('company', 'Company', { autoComplete: 'organization' })}
             {field('email', 'Email *', { type: 'email', autoComplete: 'email' })}
-            {field('phone', 'Phone', { type: 'tel', autoComplete: 'tel' })}
+            {field('phone', 'Phone / WhatsApp', { type: 'tel', autoComplete: 'tel' })}
 
             <div>
                <label htmlFor="department" className="mb-1.5 block text-sm font-medium">
@@ -303,7 +318,8 @@ export function QuoteForm() {
             {uploading ? 'Uploading files…' : sending ? 'Sending…' : 'Send quote request'}
          </button>
          <p className="mt-3 text-xs text-muted-foreground">
-            Your request and files go straight to our design team — we reply by email within one business day.
+            Your request and files go straight to our design team. We reply within one business day, on WhatsApp if you add your
+            number, otherwise by email.
          </p>
       </form>
    )
