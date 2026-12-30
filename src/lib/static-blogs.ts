@@ -13,6 +13,65 @@ export type StaticBlogPost = {
 
 export const STATIC_BLOGS: StaticBlogPost[] = [
    {
+      slug: 'drawstring-bags-bulk-pakistan',
+      seoTitle: 'Drawstring Bags in Bulk in Pakistan: Order Guide',
+      title: 'Drawstring bags in bulk: sizes, printing and bulk pricing in Pakistan',
+      description:
+         'How to order custom drawstring bags and tote bags in bulk in Pakistan: sizes, fabrics, screen print vs DTF vs embroidery, quantity tiers and lead times.',
+      image: '/catalog/c/bags/fabric-bags.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-30T00:00:00.000Z',
+      updatedAt: '2026-12-30T00:00:00.000Z',
+      content: `Drawstring bags and tote bags are among the most popular bulk orders for companies, schools, gyms, events and wedding favours, because people keep using them for months. This guide covers everything you need to decide before you order [custom drawstring bags](/shop/bags/fabric-bags/cotton-drawstring-bag) in bulk.
+
+## Buy direct from the manufacturer
+
+Joji Arts makes every fabric bag in its own workshop in Lahore. Ordering from the manufacturer instead of a reseller means:
+
+- **Lower bulk prices**, because there is no middleman margin
+- **Exact colours and sizes**, matched to your brand
+- **One contact** for design, proof, production and delivery across Pakistan
+
+## Sizes
+
+- **Standard:** 38 × 42 cm, the everyday size for gym kit, books and giveaways
+- **Large:** 45 × 50 cm, for bigger items and shoes
+- **With gusset:** extra depth for bulkier contents
+
+## Fabrics
+
+- **Cotton:** soft, natural or dyed, the classic drawstring bag
+- **Canvas:** heavier and stronger, best for [canvas tote bags](/shop/bags/fabric-bags/canvas-tote-bag)
+- **Jute:** natural, eco look, see our [jute bags](/shop/bags/fabric-bags/jute-bag)
+- **Non-woven:** the lowest cost for large event runs, see our [non-woven bags](/shop/bags/fabric-bags/non-woven-bag)
+
+## Printing: screen print, DTF or embroidery
+
+- **1-colour silk screen print:** the most economical choice for a simple logo on a large run
+- **Full-colour DTF print:** for photos, gradients and detailed logos
+- **Embroidery:** a premium, long-lasting finish for corporate gifts and staff bags
+
+## How bulk pricing works
+
+The price per bag drops as the quantity goes up. Our quantity tiers are **50, 100, 250, 500 and 1,000+ bags**, and at 1,000 bags the price per bag is about **a third lower** than at 50. Every tier is shown in your quote, so you can compare before you decide.
+
+To keep the cost down on a big order:
+
+- Use a **1-colour logo** with screen printing
+- Keep **one size and one fabric** for the whole run
+- Order **all your events for the year together** instead of in small batches
+
+## Minimum order and lead time
+
+- **Minimum order:** 50 bags per design
+- **Production:** 10–14 business days after you approve the proof
+- **Delivery:** anywhere in Pakistan, or collect from Lakshmi Chowk, Lahore
+
+## Order your bags
+
+Send your logo, quantity, size and fabric on WhatsApp (0315-6111181) or through the [quote form](/quote), and we will send a proof and a price for every quantity tier. See all our [custom tote bags and fabric bags](/shop/bags/fabric-bags), or compare paper, kraft and fabric in our guide to [personalised bags in Pakistan](/blog/personalised-bags-pakistan).`,
+   },
+   {
       slug: 'letterhead-size-printing-guide',
       seoTitle: 'Letterhead Size & Printing Guide for Pakistan',
       title: 'Letterhead size and printing guide: A4, paper and file setup',
