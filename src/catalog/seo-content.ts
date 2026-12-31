@@ -409,7 +409,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'Cosmetic folding cartons protect creams, serums, lipsticks, oils and beauty gift sets, and make them look premium on the shelf. Joji Arts prints custom cosmetic cartons for skincare, makeup, haircare and fragrance brands across Pakistan, from new brands to established ones.',
          'Cartons are made from 350 gsm SBS white or kraft board, premium 400 gsm board or metallic board, and printed in offset CMYK with cosmetic-safe inks. Add matte, gloss or soft-touch lamination, foil accents, spot UV or a clear PET window to show the product. They ship flat and are made in standard or custom sizes. The minimum order is 100 cartons, produced in 7–10 business days after proof approval.',
-         'See also [makeup folding cartons](/shop/packaging/folding-cartons/makeup-folding-carton), [perfume sleeve cartons](/shop/packaging/folding-cartons/perfume-sleeve-carton) and all our [folding cartons](/shop/packaging/folding-cartons). For a luxury gift set, see [rigid boxes](/shop/packaging/rigid-boxes), and add [cosmetic labels](/shop/labels-stickers/product-labels/cosmetic-labels) for jars and bottles.',
+         'See also [makeup folding cartons](/shop/packaging/folding-cartons/makeup-folding-carton), [perfume sleeve cartons](/shop/packaging/folding-cartons/perfume-sleeve-carton) and all our [folding cartons](/shop/packaging/folding-cartons). For a luxury gift set, see [rigid boxes](/shop/packaging/rigid-boxes), and add [cosmetic labels](/shop/labels-stickers/product-labels/cosmetic-labels) for jars and bottles. Choosing a carton style and finish? Read our guide to [folding cartons for cosmetics](/blog/cosmetic-folding-cartons-pakistan).',
       ],
       faqs: [
          {
@@ -1863,7 +1863,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       paragraphs: [
          'Folding cartons are the boxes you see on shop shelves: light, sharp and printed in rich detail. Joji Arts prints [tuck-end cartons](/shop/packaging/folding-cartons/tuck-end-carton), [cosmetic set cartons](/shop/packaging/folding-cartons/cosmetic-set-carton), [perfume sleeve cartons](/shop/packaging/folding-cartons/perfume-sleeve-carton), makeup cartons, [pharmaceutical cartons](/shop/packaging/folding-cartons/pharmaceutical-carton), auto-lock bottom cartons and gable boxes.',
          'Cartons are made from 350 gsm SBS white or kraft board, premium 400 gsm board or metallic board, and printed in offset CMYK with food- and cosmetic-safe inks. Finish them with matte, gloss or soft-touch lamination, foil accents or spot UV, and add a clear PET window to show the product. They ship flat to save space and are made in standard or custom sizes. The minimum order is 100 cartons, produced in 7–10 business days after proof approval.',
-         'Cosmetics, skincare, perfume, pharmaceutical and small food brands across Pakistan use our cartons. For a heavier, luxury feel, see our [rigid boxes](/shop/packaging/rigid-boxes), and pair cartons with [product labels](/shop/labels-stickers/product-labels).',
+         'Cosmetics, skincare, perfume, pharmaceutical and small food brands across Pakistan use our cartons. For a heavier, luxury feel, see our [rigid boxes](/shop/packaging/rigid-boxes), and pair cartons with [product labels](/shop/labels-stickers/product-labels). Beauty brand? Read our guide to [folding cartons for cosmetics and personal care](/blog/cosmetic-folding-cartons-pakistan).',
       ],
       faqs: [
          {
