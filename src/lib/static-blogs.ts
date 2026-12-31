@@ -13,6 +13,59 @@ export type StaticBlogPost = {
 
 export const STATIC_BLOGS: StaticBlogPost[] = [
    {
+      slug: 'cosmetic-folding-cartons-pakistan',
+      seoTitle: 'Folding Cartons for Cosmetics in Pakistan: Guide',
+      title: 'Folding cartons for cosmetics, beauty and personal care brands in Pakistan',
+      description:
+         'How to choose printed folding cartons for skincare, makeup, perfume and personal care: carton styles, board, foil, spot UV, windows, minimums and lead times.',
+      image: '/catalog/c/packaging/folding-cartons.jpg',
+      author: { name: 'Joji Arts Team' },
+      createdAt: '2026-12-31T00:00:00.000Z',
+      updatedAt: '2026-12-31T00:00:00.000Z',
+      content: `For a beauty or personal care brand, the carton is often the first thing a customer touches. This guide covers how to choose [cosmetic folding cartons](/shop/packaging/folding-cartons/cosmetic-set-carton) that look premium on the shelf and protect the product inside.
+
+## Which carton style fits your product
+
+- **Cosmetic set carton:** for creams, serums and beauty gift sets, see [cosmetic set cartons](/shop/packaging/folding-cartons/cosmetic-set-carton)
+- **Makeup folding carton:** a tuck-top carton for palettes and makeup kits, see [makeup folding cartons](/shop/packaging/folding-cartons/makeup-folding-carton)
+- **Perfume sleeve carton:** a tall slip sleeve for fragrance bottles, see [perfume sleeve cartons](/shop/packaging/folding-cartons/perfume-sleeve-carton)
+- **Tuck-end carton:** the everyday shelf carton for lotions, soaps and oils, see [tuck-end cartons](/shop/packaging/folding-cartons/tuck-end-carton)
+- **Auto-lock bottom carton:** a crash-lock base for heavier glass jars and bottles, see [auto-lock bottom cartons](/shop/packaging/folding-cartons/auto-lock-bottom-carton)
+
+## Choosing the board
+
+- **350 gsm SBS white board:** the standard for crisp, bright colour
+- **Kraft board:** a natural look for organic and handmade brands
+- **Premium 400 gsm board:** sturdier and more luxurious in the hand
+- **Metallic board:** a shine across the whole carton, popular for perfume and gift sets
+
+## Finishes that make a carton feel premium
+
+- **Soft-touch lamination:** a velvety feel, the most popular premium base
+- **Gold or silver foil:** for your logo and product name
+- **Spot UV:** a glossy highlight on a matte carton
+- **Matte or gloss lamination:** protects the print and sets the overall look
+- **Clear PET window:** lets customers see the product while the carton protects it
+
+Every carton is printed in offset CMYK with cosmetic-safe inks, ships flat to save space, and can be made in a standard or custom size.
+
+## Minimum order and lead time
+
+- **Minimum order:** 100 cartons per design
+- **Production:** 7–10 business days after you approve the proof
+- **Delivery:** anywhere in Pakistan, or collect from Lakshmi Chowk, Lahore
+
+## Complete the look
+
+- For a luxury gift set, step up to [rigid boxes](/shop/packaging/rigid-boxes)
+- Add [cosmetic labels](/shop/labels-stickers/product-labels/cosmetic-labels) for jars and bottles
+- Show products in store on [cosmetic and beauty display racks](/shop/display-racks/cosmetic-beauty-racks)
+
+## Get a quote
+
+Send your product size, quantity and design (or just your logo) on WhatsApp (0315-6111181) or through the [quote form](/quote). We check every file for free and send a digital proof before printing. See all our [folding cartons](/shop/packaging/folding-cartons).`,
+   },
+   {
       slug: 'drawstring-bags-bulk-pakistan',
       seoTitle: 'Drawstring Bags in Bulk in Pakistan: Order Guide',
       title: 'Drawstring bags in bulk: sizes, printing and bulk pricing in Pakistan',
