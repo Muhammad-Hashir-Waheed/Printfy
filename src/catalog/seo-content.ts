@@ -541,7 +541,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'retail-packaging/product-boxes/sweet-box': {
-      title: 'Custom Mithai Boxes in Lahore',
+      title: 'Custom Mithai & Sweet Boxes in Lahore',
       description:
          'Custom printed mithai and sweet boxes in Lahore for sweet shops, weddings and baby announcements. Window, foil and kraft options, from 100 boxes.',
       heading: 'Custom mithai and sweet boxes',
@@ -930,7 +930,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
    },
 
    'retail-packaging/display-boxes': {
-      title: 'Display Boxes & POS Displays in Lahore',
+      title: 'Custom Display Boxes & POS Displays in Lahore',
       description:
          'Custom printed display boxes in Lahore: counter displays, shelf-ready trays, window and POS display boxes that ship flat. From 25 displays.',
       heading: 'Custom display boxes and point-of-sale displays',
@@ -1828,7 +1828,7 @@ export const SEO_CONTENT: Record<string, SeoContent> = {
       ],
    },
    'packaging/corrugated-boxes': {
-      title: 'Corrugated & Cardboard Boxes in Lahore',
+      title: 'Custom Corrugated & Cardboard Boxes in Lahore',
       description:
          'Custom corrugated and cardboard boxes in Lahore: single and double-wall shipping cartons in white or kraft, plain or printed. From 100 boxes, made to size.',
       heading: 'Custom corrugated boxes for shipping and storage',
